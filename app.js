@@ -928,6 +928,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['2.11','2026-11-29',{az:["Cihazda Koreya dili səsi yoxdursa (məs. bəzi Windows brauzerləri) tətbiq artıq qəribə səs çıxarmır, avtomatik olaraq Google-un Koreya dili səsindən istifadə edir"],ko:['기기에 한국어 음성이 없으면(일부 윈도우 브라우저 등) 이상한 소리 대신 자동으로 Google 한국어 음성 사용']}],
  ['2.10','2026-11-29',{az:["iPhone-da Hangıl dərsində oxunuş artıq təmiz və sürətlidir: dərs zamanı fon musiqisi və effekt səsləri susur, siyahıya qayıdanda musiqi geri gəlir"],ko:['아이폰에서 한글 레슨 음성 끊김·지연 개선: 레슨 중에는 배경음악과 효과음을 멈추고, 목록으로 나오면 음악이 다시 나옴']}],
  ['2.9','2026-11-29',{az:['Hangıl: bu gün eyni oxunan saitlər (ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ) səs suallarında artıq birlikdə çıxmır','ㅐ/ㅔ və ㅙ/ㅞ/ㅚ üçün yeni sual: mənasına bax, düzgün yazılışı seç (개 it / 게 krab); ㅒ/ㅖ fərqləndirmə sualı yoxdur; öyrənmə kartında müqayisə sözləri, diktədə sait ipucu'],ko:['한글: 소리가 같은 모음(ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ)은 소리 문제에서 함께 나오지 않음','ㅐ/ㅔ, ㅙ/ㅞ/ㅚ는 뜻을 보고 철자 고르기 문제(개/게)로 연습(ㅒ/ㅖ 구별 문제는 없음), 배우기 카드에 비교 단어, 받아쓰기에 모음 힌트']}],
  ['2.8','2026-11-29',{az:['YENİ: A0 · Hangıl! 40 hərf (saitlər və samitlər), hər hərfin oxunuşu, azərbaycanca tələffüz ipucları və 192 nümunə söz','Hər hərf üçün mini test: dinlə → hərfi seç, səs-hərf cütləşdirmə (əvvəlcə səsi dinlə), sözü oxu → düzgün tələffüzü seç, eşitdiyin hecanı barmağınla yaz; bölmə testləri və ulduzlar','Yazı: hərfi xətt-xətt düzgün ardıcıllıqla yazanda hərf tamamlanır','Yeni fon musiqisi: "Apardı selər Saranı" ilə yanaşı Koreya xalq mahnıları "Arirang", "Miryang Arirang" və "Doraji Taryeong" təsadüfi ardıcıllıqla çalır; lobbidə indi çalan mahnı görünür, toxunanda mahnı haqqında məlumat və çal / dayandır / növbəti düymələri','Bitki dostunun adı artıq lobbidə: 덩이-yə və ya kartdakı adına toxun, istədiyin vaxt adını dəyiş','Səs çalanda dinamik düyməsi işıldayır; növbəti sualların səsləri əvvəlcədən yüklənir, səs daha tez çıxır'],ko:['새 기능: A0 · 한글! 40글자(모음·자음), 글자 이름, 아제르바이잔어 발음 팁, 예시 단어 192개','글자별 미니 퀴즈(듣고 글자 고르기, 소리 먼저 듣고 짝 맞추기, 단어 읽고 발음 고르기, 받아쓰기)와 단원 테스트·별','쓰기: 획순대로 쓰면 글자가 완성돼요','새 배경음악: 「Apardı selər Saranı」와 한국 민요 아리랑·밀양아리랑·도라지타령 랜덤 재생, 로비에 지금 곡 표시 + 곡 설명/재생·일시정지·다음 곡','식물 친구 이름을 로비에서 바로 변경','소리 재생 중 스피커 버튼 표시, 다음 문제 음성 미리 받기']}],
@@ -1342,7 +1343,8 @@ let gtUnlocked=false;
 // Google ses önbelleği: sıradaki sesleri önceden indir, dokununca hemen çal
 const GTC=new Map();let GTcur=GTA;
 const gtSrc=t=>'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ko&q='+encodeURIComponent(String(t).slice(0,190));
-function gtPre(list,max){try{if(S.voice!=='gt'||navigator.onLine===false)return;
+function noKoVoice(){try{return speechSynthesis.getVoices().length>0&&!KOV.length||!('speechSynthesis' in window)}catch(e){return true}}
+function gtPre(list,max){try{if((S.voice!=='gt'&&!noKoVoice())||navigator.onLine===false)return;
  [...new Set((list||[]).filter(Boolean).map(String))].slice(0,max||14).forEach((t,i)=>{const src=gtSrc(t);if(GTC.has(src)){const a=GTC.get(src);GTC.delete(src);GTC.set(src,a);return}
   const a=new Audio();a.preload='auto';try{a.referrerPolicy='no-referrer'}catch(e){}GTC.set(src,a);setTimeout(()=>{if(GTC.get(src)!==a)return;a.src=src;try{a.load()}catch(e){}},i*60);
   while(GTC.size>90){const k=GTC.keys().next().value,o=GTC.get(k);if(o===GTcur)break;GTC.delete(k);try{o.removeAttribute('src');o.load()}catch(e){}}})}catch(e){}}
@@ -1371,7 +1373,7 @@ function speakDevice(text,male){
 function speakGT(text){
  try{if(speechSynthesis.speaking)speechSynthesis.cancel()}catch(e){}
  const src=gtSrc(text),r=+S.rate||1;let done=false;
- const fail=()=>{if(done)return;done=true;BGM.duck(false);try{speakDevice(text,false)}catch(e){}};
+ const fail=()=>{if(done)return;done=true;BGM.duck(false);if(noKoVoice())return;try{speakDevice(text,false)}catch(e){}};
  const playOn=(a,onFail)=>{GTcur=a;a.onended=()=>{done=true;BGM.duck(false)};a.onerror=onFail;
   try{a.preservesPitch=true;a.playbackRate=Math.max(.35,r)}catch(e){}try{a.currentTime=0}catch(e){}
   BGM.duck(true);const p=a.play();if(p&&p.catch)p.catch(onFail)};
@@ -1382,7 +1384,8 @@ function speakGT(text){
 function speak(text,force){
  if(!S.auto&&!force)return;lastSpeak=performance.now();
  try{try{GTA.pause();if(GTcur!==GTA)GTcur.pause()}catch(e){}
-  if(S.voice==='gt'&&navigator.onLine!==false)speakGT(text);else speakDevice(text,S.voice==='male')}catch(e){}
+  // cihazda Korece ses yoksa (ör. Windows'ta Firefox) yabancı ses Hangıl'ı garip okur → Google sesine geç
+  if((S.voice==='gt'||noKoVoice())&&navigator.onLine!==false)speakGT(text);else speakDevice(text,S.voice==='male')}catch(e){}
 }
 
 // ---------- uygulama içi tarayıcı → Chrome ----------
