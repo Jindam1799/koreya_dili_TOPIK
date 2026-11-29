@@ -544,7 +544,7 @@ function optionsFor(e){
 // ---------- test ----------
 let state=null,deck=null,timer=null;
 const SECONDS=12,BONUS_EXTRA=2,BASE=5,BONUS=3,STREAK_EVERY=5,STREAK_XP=3;
-function show(id){['home','game','cards','prog','review','result','hangul','hlesson'].forEach(s=>$(s).hidden=s!==id);try{BGM.study(['game','cards','review','hlesson'].includes(id));if(IOSA)BGM.hush(id==='hlesson')}catch(e){}}
+function show(id){['home','game','cards','prog','review','result','hangul','hlesson'].forEach(s=>$(s).hidden=s!==id);try{BGM.study(['game','cards','review','hlesson'].includes(id));BGM.hush(id==='hlesson'||id==='hangul',IOSA)}catch(e){}}
 function buildQueue(){
  const score=w=>{const m=S.mem[w.id];return (m?m.c*2-m.w:-1)+Math.random()*1.5};
  // önce zayıf ve yeni kelimeler seçilir, sonra seçilen 10 kelimenin sırası tamamen karıştırılır
@@ -928,6 +928,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['2.12','2026-11-29',{az:["Hangıl (A0) ekranlarında fon musiqisi artıq tamamilə bağlıdır; lobbiyə qayıdanda musiqi geri gəlir"],ko:['A0 한글 화면에서는 배경음악을 끔 (로비로 나오면 다시 재생)']}],
  ['2.11','2026-11-29',{az:["Cihazda Koreya dili səsi yoxdursa (məs. bəzi Windows brauzerləri) tətbiq artıq qəribə səs çıxarmır, avtomatik olaraq Google-un Koreya dili səsindən istifadə edir"],ko:['기기에 한국어 음성이 없으면(일부 윈도우 브라우저 등) 이상한 소리 대신 자동으로 Google 한국어 음성 사용']}],
  ['2.10','2026-11-29',{az:["iPhone-da Hangıl dərsində oxunuş artıq təmiz və sürətlidir: dərs zamanı fon musiqisi və effekt səsləri susur, siyahıya qayıdanda musiqi geri gəlir"],ko:['아이폰에서 한글 레슨 음성 끊김·지연 개선: 레슨 중에는 배경음악과 효과음을 멈추고, 목록으로 나오면 음악이 다시 나옴']}],
  ['2.9','2026-11-29',{az:['Hangıl: bu gün eyni oxunan saitlər (ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ) səs suallarında artıq birlikdə çıxmır','ㅐ/ㅔ və ㅙ/ㅞ/ㅚ üçün yeni sual: mənasına bax, düzgün yazılışı seç (개 it / 게 krab); ㅒ/ㅖ fərqləndirmə sualı yoxdur; öyrənmə kartında müqayisə sözləri, diktədə sait ipucu'],ko:['한글: 소리가 같은 모음(ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ)은 소리 문제에서 함께 나오지 않음','ㅐ/ㅔ, ㅙ/ㅞ/ㅚ는 뜻을 보고 철자 고르기 문제(개/게)로 연습(ㅒ/ㅖ 구별 문제는 없음), 배우기 카드에 비교 단어, 받아쓰기에 모음 힌트']}],
@@ -964,7 +965,7 @@ const BGM=(()=>{
  // Rastgele sırayla çalınan xalq mahnıları (WebAudio ile üretilir):
  //  · Azərbaycan xalq mahnısı "Apardı selər Saranı" (3/8) — balaban, kamança, tar, qanun, qaval, Xəzər dalğaları
  //  · "아리랑 (Arirang)", "밀양아리랑 (Miryang Arirang)", "도라지타령 (Doraji Taryeong)" — Kore xalq mahnıları: daegeum, gayageum, janggu
- let hushOn=false,hushWas=false,hushT=null,studyOn=false,duckWatch=null,ctx=null,master=null,duckG=null,bus=null,timer=null,next=0,on=false,noise=null,waves=null,pass=0,song=null,fi=0,lastSong=-1;
+ let hushSfx=false,hushOn=false,hushWas=false,hushT=null,studyOn=false,duckWatch=null,ctx=null,master=null,duckG=null,bus=null,timer=null,next=0,on=false,noise=null,waves=null,pass=0,song=null,fi=0,lastSong=-1;
  const E=0.42,S16=E/2;// Saranı: səkkizlik 0,42 san
  const BAR=6;
  const N=m=>440*Math.pow(2,(m-69)/12);
@@ -1187,7 +1188,7 @@ const BGM=(()=>{
    clearInterval(duckWatch);if(d){let n=0;duckWatch=setInterval(()=>{n++;if(n>2&&!voiceBusy()||n>40)BGM.duck(false)},400)}else this.wake()},
   wake(){if(hushOn)return;if(ctx&&on&&!document.hidden&&ctx.state!=='running'&&!voiceBusy()&&performance.now()-lastSpeak>2500)try{ctx.resume().catch(()=>{})}catch(e){}},
   // efekt sesleri: doğru = kanun ile Hicaz'da parlak çıkış (띠리링), yanlış = bağlamada inen iki tel (또롱)
-  sfx(kind){if(S.sfx===false||hushOn)return;try{if(!ctx)init();if(ctx.state!=='running'){if(voiceBusy())return;ctx.resume()}
+  sfx(kind){if(S.sfx===false||hushOn&&hushSfx)return;try{if(!ctx)init();if(ctx.state!=='running'){if(voiceBusy())return;ctx.resume()}
    const t0=ctx.currentTime+.02,out=ctx.createGain();out.gain.value=.9;out.connect(ctx.destination);
    const pl=(m,t,v,len,bright,tri)=>{const f=ctx.createBiquadFilter();f.type='lowpass';f.Q.value=2;f.frequency.setValueAtTime(bright,t);f.frequency.exponentialRampToValueAtTime(bright*.25,t+len*.6);
     const g=ctx.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.004);g.gain.exponentialRampToValueAtTime(.0005,t+len);
@@ -1200,8 +1201,8 @@ const BGM=(()=>{
     const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(110,t0+.17);o.frequency.exponentialRampToValueAtTime(55,t0+.4);g.gain.setValueAtTime(.18,t0+.17);g.gain.exponentialRampToValueAtTime(.001,t0+.45);o.connect(g);g.connect(out);o.start(t0+.17);o.stop(t0+.5)}
   }catch(e){}},
   // iOS Hangıl dersi: müziği ve web sesini tamamen sustur (okuma temiz ve hızlı çıksın), çıkınca geri aç
-  hush(v){if(v===hushOn)return;hushOn=v;clearTimeout(hushT);
-   if(v){hushWas=on;if(on)this.stop();if(ctx)hushT=setTimeout(()=>{try{if(hushOn)ctx.suspend()}catch(e){}},900)}
+  hush(v,quiet){hushSfx=!!quiet;if(v===hushOn)return;hushOn=v;clearTimeout(hushT);
+   if(v){hushWas=on;if(on)this.stop();if(ctx&&quiet)hushT=setTimeout(()=>{try{if(hushOn)ctx.suspend()}catch(e){}},900)}
    else if(hushWas&&S.music){hushWas=false;this.start(true)}},
   pause(){if(ctx)ctx.suspend()},resume(){if(ctx&&on)ctx.resume()},
   // kullanıcı kontrolleri: çal/duraklat, sonraki türkü
