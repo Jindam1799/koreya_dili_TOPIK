@@ -80,7 +80,7 @@ az:{sub:'Koreya dili söz meşəsi · A1–B2 · TOPIK Ⅰ·Ⅱ',a2hsT:'📲 Əs
  sig:'— Koreyalı dostunuz Wonju (원주)',
  thanksPre:'Hazırlayanlar',roleMake:'Oyunun hazırlanması və dizaynı',roleCheck:'Söz siyahıları, yoxlama və düzəliş',thanksPost:'Zəhmətinə görə Aslıya çox təşəkkür edirik! 💚',
  how1:'Koreyaca sözə bax, dörd variantdan onun mənasını seç.',how2:'Düzgün cavabdan sonra söz birləşməsi bonusuna qatıl. Çevrilən kartlarla da öyrənə bilərsən.',how3:'Hər düzgün cavab qida verir və bitki dostun böyüyür.',
- namePh:'Bitki dostunun adı (istəyə görə)',chromeTxt:'Bir tətbiqin içindəki brauzerdəsən. Səsli oxunuş üçün Chrome-da açmaq daha yaxşıdır.',openChrome:'Chrome-da aç',copy:'Kopyala',copied:'Kopyalandı ✓',
+ namePh:'Bitki dostunun adı (istəyə görə)',nmTitle:'Bitki dostuna ad ver',nmSub:'İstədiyin vaxt dəyişə bilərsən. Boş qoysan, adı 덩이 olacaq.',nmSave:'Yadda saxla',nmCancel:'Ləğv et',nmHint:'Toxun, ad ver!',nmEdit:'Adı dəyiş',chromeTxt:'Bir tətbiqin içindəki brauzerdəsən. Səsli oxunuş üçün Chrome-da açmaq daha yaxşıdır.',openChrome:'Chrome-da aç',copy:'Kopyala',copied:'Kopyalandı ✓',
  rights:'Bütün hüquqlar qorunur.',biz:'Əməkdaşlıq',
  credit:'Oyunun hazırlanması və dizaynı: Wonju Kim · Söz siyahıları: Aslıhan Erdoğan',
  settings:'Parametrlər',lang:'Dil',roundSize:'Bir turdakı söz sayı',sizeAll:'Hamısı',sound:'Səs',sfxOn:'Effekt səsləri: Açıq',sfxOff:'Effekt səsləri: Bağlı',autoOn:'Sözü avtomatik oxu: Açıq',autoOff:'Sözü avtomatik oxu: Bağlı',test:'Səsi yoxla',voiceH:'Səs seçimi',vAuto:'Avtomatik (qadın səsi)',vGT:'Google Tərcümə səsi (qadın · internet)',vMale:'Kişi səsi',vLow1:'Bir az qalın səs',vLow2:'Qalın səs',vHQ:'təkmilləşdirilmiş',vHQ2:'premium',vOnline:'onlayn',noVoice:'Bu brauzerdə koreyaca səs tapılmadı. Chrome-da Google 한국의 səsindən istifadə edə bilərsən.',speedH:'Oxuma sürəti',rSlow2:'Çox yavaş',rSlow:'Yavaş',rNorm:'Normal',name:'Bitki dostunun adı',
@@ -105,7 +105,7 @@ ko:{sub:'한국어 단어의 숲 · A1–B2 · TOPIK Ⅰ·Ⅱ',a2hsT:'📲 홈 �
  story2:'덩이는 한국어 단어를 먹고 자라요. 정답 하나가 양분 한 방울! 단어를 익힐수록 싹이 트고 꽃이 피고, 마침내 전설의 식물이 돼요. 콧수염은 바쿠에서 처음 사귄 친구, 엘빈 동생의 선물이에요!',
  pathH:'성장 단계',famH:'식물 계열',
  path:[['Lv.1','마음씨','여행이 시작돼요. 덩이가 땅에 떨어졌어요.'],['Lv.2','마음싹','첫 떡잎 두 장이 나왔어요!'],['Lv.3','계열 선택','6가지 식물 계열 중 하나를 골라요.'],['Lv.4–9','쑥쑥 성장','레벨마다 조금씩 커져요.'],['Lv.10','진화','계열마다 3가지 길 중 하나를 골라요.'],['Lv.15','신기한 변신','두 갈래 중 하나를 골라요.'],['Lv.20','전설의 모습','고대·전설의 식물로 변신해요.']],
- kakaoOpen:'오픈채팅 · 덩어리숲',famTxt:(f,mine)=>mine?`나의 계열: ${f}`:'다른 계열이에요 — 그림자로 보여요.',locked:'잠김',lvReq:n=>`Lv.${n}`,cur:'지금',music:'음악',musicOn:'배경 음악: 켜짐',musicOff:'배경 음악: 꺼짐',notesH:'업데이트 노트',notesBtn:'새로운 내용 보기',kakaoCopied:'복사됨 ✓',bizTitle:'비즈니스 협업 · 문의',bizText:'기관·기업 협업, 교육·콘텐츠 제휴는 아래로 연락 주세요.',myProg:'나의 진도표',stLearned:'익힘',stReview:'다시 볼 단어',stNew:'아직 안 함',learned:'익힌 단어',toReview:'복습',bestStreak:'최고 연속',
+ privacyBtn:'개인정보처리방침', kakaoOpen:'오픈채팅 · 덩어리숲',famTxt:(f,mine)=>mine?`나의 계열: ${f}`:'다른 계열이에요 — 그림자로 보여요.',locked:'잠김',lvReq:n=>`Lv.${n}`,cur:'지금',music:'음악',musicOn:'배경 음악: 켜짐',musicOff:'배경 음악: 꺼짐',notesH:'업데이트 노트',notesBtn:'새로운 내용 보기',kakaoCopied:'복사됨 ✓',bizTitle:'비즈니스 협업 · 문의',bizText:'기관·기업 협업, 교육·콘텐츠 제휴는 아래로 연락 주세요.',myProg:'나의 진도표',stLearned:'익힘',stReview:'다시 볼 단어',stNew:'아직 안 함',learned:'익힌 단어',toReview:'복습',bestStreak:'최고 연속',
  start:'시작하기',quiz:'퀴즈',cards:'카드',review:n=>`복습 ${n}`,allUnits:'전체 단원',unitN:k=>{const m=k.match(/^(.+) · (\d+)$/);return m?`${m[1]} · ${m[2]}단원`:/^\d+$/.test(k)?`${k}단원`:k},
  level:'단계',unit:'단원',timerOn:'12초',timerOff:'시간제한 없음',timeLimit:'제한 시간 (퀴즈)',
  hint:'알맞은 뜻을 누르세요 · 키보드 1–4',qWord:'이 단어의 뜻은 무엇일까요?',qPair:'이 짝꿍어휘의 뜻은 무엇일까요?',qHanja:'이 한자의 뜻은 무엇일까요?',
@@ -126,7 +126,7 @@ ko:{sub:'한국어 단어의 숲 · A1–B2 · TOPIK Ⅰ·Ⅱ',a2hsT:'📲 홈 �
  sig:'— 한국 친구 원주',
  thanksPre:'만든 사람들',roleMake:'게임 제작 및 기획',roleCheck:'단어 자료 · 검수 및 교정',thanksPost:'도와준 아슬르에게 정말 고마워요! 💚',
  how1:'한국어 단어를 보고 네 개의 보기에서 알맞은 뜻을 골라요.',how2:'맞히면 짝꿍어휘 보너스에 도전해요. 카드 뒤집기로도 공부할 수 있어요.',how3:'맞힐 때마다 양분이 쌓여 식물 친구가 자라요.',
- namePh:'식물 친구 이름 (선택)',chromeTxt:'앱 안의 브라우저에서는 음성이 안 나올 수 있어요. Chrome에서 여는 게 좋아요.',openChrome:'Chrome에서 열기',copy:'복사',copied:'복사됨 ✓',
+ namePh:'식물 친구 이름 (선택)',nmTitle:'식물 친구 이름 짓기',nmSub:'언제든지 다시 바꿀 수 있어요. 비워 두면 「덩이」가 돼요.',nmSave:'저장',nmCancel:'취소',nmHint:'눌러서 이름 짓기!',nmEdit:'이름 바꾸기',chromeTxt:'앱 안의 브라우저에서는 음성이 안 나올 수 있어요. Chrome에서 여는 게 좋아요.',openChrome:'Chrome에서 열기',copy:'복사',copied:'복사됨 ✓',
  rights:'All rights reserved.',biz:'비즈니스 협업',
  credit:'게임 제작 및 기획: Wonju Kim · 단어 자료: Aslıhan Erdoğan',
  settings:'설정',lang:'언어',roundSize:'한 판 단어 수',sizeAll:'전체',sound:'소리',sfxOn:'효과음: 켜짐',sfxOff:'효과음: 꺼짐',autoOn:'단어 자동 읽기: 켜짐',autoOff:'단어 자동 읽기: 꺼짐',test:'소리 들어 보기',voiceH:'목소리 선택',vAuto:'자동 (여성 목소리)',vGT:'구글 번역 목소리 (여성 · 인터넷)',vMale:'남자 목소리',vLow1:'조금 낮은 목소리',vLow2:'낮은 목소리',vHQ:'고음질',vHQ2:'프리미엄',vOnline:'온라인',noVoice:'이 브라우저에는 한국어 음성이 없어요. Chrome의 Google 한국의 음성을 쓸 수 있어요.',speedH:'읽기 속도',rSlow2:'아주 느리게',rSlow:'느리게',rNorm:'보통',name:'식물 친구 이름',
@@ -248,24 +248,259 @@ $('scene').innerHTML=sceneSVG();
 // ---------- ana sayfa ----------
 const curLevel=()=>lvById(S.lv);
 function pool(){const L=curLevel();return S.unit==='all'?L.words:(L.units.find(u=>u.key===S.unit)||{words:L.words}).words}
-function renderHome(){
+function renderHome(){try{npShow(npCur);renderNameTag()}catch(e){}
  const L=S.level,a=xpStart(L),b=xpStart(L+1);
  $('mascot').innerHTML=art();
- $('cName').textContent=displayName();
+ $('cName').textContent=PN();
  $('cLv').textContent='Lv.'+L;
- $('cGrowth').textContent=(S.name?growthName()+' · ':'')+t('nextGoal',L);
+ $('cGrowth').textContent=growthName()+' · '+t('nextGoal',L);
  $('xpText').textContent=t('xpLeft',S.xp-a,b-a);
  $('xpBar').style.width=Math.min(100,(S.xp-a)/(b-a)*100)+'%';
  const lw=curLevel().words,ln=lw.filter(w=>status(w)==='ok').length;
  $('progSmall').textContent=`${S.lang==='ko'&&curLevel().nameKo?curLevel().nameKo:curLevel().name} · ${ln} / ${lw.length}`;
  $('progBar').style.width=(ln/lw.length*100)+'%';
- $('selLv').innerHTML=LEVELS.map(L=>`<option value="${esc(L.id)}"${L.id===S.lv?' selected':''}>${esc(S.lang==='ko'&&L.nameKo?L.nameKo:L.name)} · ${L.words.length}</option>`).join('');
+ $('selLv').innerHTML=`<option value="__A0">${S.lang==='ko'?'A0 · 한글 (자음·모음)':'A0 · Hangıl (əlifba)'}</option>`+LEVELS.map(L=>`<option value="${esc(L.id)}"${L.id===S.lv?' selected':''}>${esc(S.lang==='ko'&&L.nameKo?L.nameKo:L.name)} · ${L.words.length}</option>`).join('');
  const units=curLevel().units;if(S.unit!=='all'&&!units.some(u=>u.key===S.unit))S.unit='all';
  $('selUnit').innerHTML=`<option value="all">${esc(t('allUnits'))}</option>`+units.map(u=>`<option value="${esc(u.key)}"${u.key===S.unit?' selected':''}>${esc(t('unitN',u.key))} · ${u.words.length}</option>`).join('');
  $('bStart').textContent=t('quiz')+' →';$('bCards').textContent=t('cards');
  $('bReview').textContent=t('review',S.retry.length);$('bReview').disabled=!S.retry.length;
 }
-$('selLv').onchange=e=>{S.lv=e.target.value;S.unit='all';save();renderHome()};
+$('selLv').onchange=e=>{if(e.target.value==='__A0'){e.target.value=S.lv;openHangul();return}S.lv=e.target.value;S.unit='all';save();renderHome()};
+// ---------- A0 · Hangul: harfler, sesler ve örnek kelimeler ----------
+const A0G=window.A0||[],A0L=[];A0G.forEach(G=>G.letters.forEach(L=>{L.g=G;A0L.push(L)}));
+const CHO='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ',JUNG='ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ',
+ JONG=['','ㄱ','ㄲ','ㄱㅅ','ㄴ','ㄴㅈ','ㄴㅎ','ㄷ','ㄹ','ㄹㄱ','ㄹㅁ','ㄹㅂ','ㄹㅅ','ㄹㅌ','ㄹㅍ','ㄹㅎ','ㅁ','ㅂ','ㅂㅅ','ㅅ','ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'];
+function jamo(ch){const c=ch.charCodeAt(0)-0xAC00;if(c<0||c>11171)return[];return[CHO[Math.floor(c/588)],JUNG[Math.floor(c%588/28)],...JONG[c%28]]}
+const hasL=(w,l)=>[...w].some(ch=>jamo(ch).includes(l));
+const hiW=(w,l)=>[...w].map(ch=>jamo(ch).includes(l)?`<em>${esc(ch)}</em>`:esc(ch)).join('');
+const isV=l=>JUNG.includes(l);
+const shufA=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const pickN=(arr,n,ex)=>shufA(arr.filter(x=>!ex.includes(x))).slice(0,n);
+const sameKind=L=>A0L.filter(x=>isV(x.l)===isV(L.l));
+const sayA=t=>{try{speak(t,true)}catch(e){}try{const bd=$('hlBody'),b=bd&&([...bd.querySelectorAll('[data-say]')].find(x=>x.dataset.say===t)||bd.querySelector('.hbigsay')||$('hlesson').querySelector('.hbigsay'));if(b&&b.offsetParent)sayOn(b)}catch(e){}};
+let HL=null;
+const tipOf=L=>{try{const r=RV.items['tip:'+L.l];if(r&&r.st==='edit'&&r.tr)return r.tr}catch(e){}return L.tr};
+function a0Stars(n){return '<span class="hst">'+[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')+'</span>'}
+function openHangul(){S.a0=S.a0||{};renderHangul();show('hangul');$('hList').scrollTop=0}
+function renderHangul(){gtPre(A0L.map(x=>x.n),40);const ko=S.lang==='ko';S.a0=S.a0||{};
+ $('hTitle').textContent=ko?'A0 · 한글':'A0 · Hangıl';
+ $('hSub').textContent=ko?'글자를 눌러 소리와 단어를 배우고, 미니 퀴즈로 확인해요.':'Bir hərfə toxun: səsini və sözlərini öyrən, sonra mini testlə möhkəmləndir.';
+ const tot=A0L.reduce((a,L)=>a+(S.a0[L.l]||0),0);$('hStars').innerHTML=`<i class="on"></i><b>${tot}</b><small>/ ${A0L.length*3}</small>`;
+ $('hList').innerHTML=A0G.map(G=>`<section class="hsec"><div class="hsh"><h3>${esc(ko?G.ko:G.tr)}</h3><button class="hsecq" type="button" data-gt="${G.id}">${ko?'단원 테스트':'Bölmə testi'}</button></div>
+  <div class="hgrid">${G.letters.map(L=>`<button class="htile${S.a0[L.l]?' done':''}" type="button" data-l="${L.l}"><b lang="ko">${L.l}</b><small lang="ko">${esc(L.n)}</small>${a0Stars(S.a0[L.l]||0)}</button>`).join('')}</div></section>`).join('')}
+function openLetter(l){$('hlesson').classList.remove('shake');const L=A0L.find(x=>x.l===l);if(!L)return;HL={L,G:L.g};show('hlesson');renderLearn();setTimeout(()=>sayA(L.n),120)}
+function renderLearn(){const L=HL.L,ko=S.lang==='ko',v=isV(L.l);gtPre([L.n,...L.w.map(w=>w[0])]);
+ $('hlProg').style.width='0%';$('hlCount').textContent='';
+ $('hlBody').innerHTML=`<div class="hcard"><span class="qkind">${ko?(v?'모음':'자음'):(v?'Sait':'Samit')} · ${esc(ko?L.g.ko:L.g.tr)}</span>
+  <div class="hbig" lang="ko">${L.l}</div>
+  <button class="hname" type="button" data-say="${esc(L.n)}">${SPK}<span lang="ko">${esc(L.n)}</span></button>
+  <p class="htip">${esc(ko?L.ko:tipOf(L))}</p></div>
+  <h3 class="hwt">${ko?'이 글자가 들어간 단어 (눌러서 듣기)':'Bu hərfin olduğu sözlər (dinləmək üçün toxun)'}</h3>
+  <div class="hwords">${L.w.map(([w,t])=>`<button class="hword" type="button" data-say="${esc(w)}"><b lang="ko">${hiW(w,L.l)}</b><small>${esc(t)}</small>${SPK}</button>`).join('')}</div>
+  <div class="hbtns"><button class="secondary" type="button" data-act="quiz">${ko?'퀴즈로 바로':'Testə keç'}</button><button class="primary" type="button" data-act="write">${ko?'써 보기':'Yazmağı sına'} →</button></div>`;
+ $('hlBody').scrollTop=0}
+// yazma ekranı: harfi vuruş vuruş yaz
+function renderWrite(){const L=HL.L,ko=S.lang==='ko',st=STK[L.l];
+ $('hlProg').style.width='0%';$('hlCount').textContent='';
+ $('hlBody').innerHTML=`<div class="hcard wcard"><span class="qkind">${ko?'써 보기':'Yazı'} · <span lang="ko">${L.l}</span></span>
+  <button class="hname" type="button" data-say="${esc(L.n)}">${SPK}<span lang="ko">${L.l} ${esc(L.n)}</span></button>
+  <div class="wbox" id="wBox"></div><p class="hfb" id="hFb"></p></div>
+  <div class="hbtns"><button class="secondary" type="button" data-act="wdemo">${ko?'순서 보기':'Ardıcıllığı göstər'}</button><button class="secondary" type="button" data-act="wreset">${ko?'다시 쓰기':'Yenidən yaz'}</button></div>
+  <button class="primary hgo" type="button" data-act="quiz" id="wGo">${ko?'미니 퀴즈 시작':'Mini testə başla'} →</button>`;
+ const fb=(t)=>$('hFb').innerHTML=t,n=st.length;
+ fb(ko?`주황색 점에서 시작해 순서대로 써요 (1/${n})`:`Narıncı nöqtədən başla, ardıcıl yaz (1/${n})`);
+ HL.w=mkWriter($('wBox'),st,{onStroke:(ok,k)=>{if(ok){if(k<n)fb(ko?`좋아요! 다음 획 (${k+1}/${n})`:`Əla! Növbəti xətt (${k+1}/${n})`)}else fb(ko?'다시 한번! 주황색 점에서 시작해요':'Yenidən cəhd et! Narıncı nöqtədən başla')},
+  onDone:m=>{try{BGM.sfx('ok')}catch(e){}sayA(L.n);fb(`<em>${ko?'완성! 잘 썼어요':'Hazırdır! Əla yazdın'}</em>`);$('wGo').classList.add('pulse')}});
+ $('hlBody').scrollTop=0}
+// soru türleri: dinle → harf, harf → ses, eşleştir, birleştir, kelimedeki harf, eksik hece, dinle → kelime, dikte (yaz)
+const syl=(c,v,j=0)=>String.fromCharCode(0xAC00+(CHO.indexOf(c)*21+JUNG.indexOf(v))*28+j);
+const rndOf=s=>s[Math.floor(Math.random()*s.length)];
+const poolOf=(L,n)=>L.g.letters.length>n?L.g.letters:sameKind(L);
+function qHearL(L){return{t:'hearL',L,say:L.n,opts:shufA([L,...pickN(poolOf(L,3),3,[L])]).map(x=>({lab:x.l,ok:x===L}))}}
+function qSeeL(L){return{t:'seeL',L,opts:shufA([L,...pickN(poolOf(L,2),2,[L])]).map(x=>({say:x.n,ok:x===L}))}}
+function qFind(L,w){const pool=sameKind(L).filter(x=>!hasL(w[0],x.l));return{t:'find',L,w,say:w[0],opts:shufA([L,...pickN(pool,3,[L])]).map(x=>({lab:x.l,ok:x===L}))}}
+function qHearW(L,w){const all=L.g.letters.flatMap(x=>x.w).filter(y=>y[0]!==w[0]);
+ const near=all.map(y=>[Math.abs(y[0].length-w[0].length)+Math.random()*1.5,y]).sort((a,b)=>a[0]-b[0]).slice(0,6).map(x=>x[1]);
+ return{t:'hearW',L,w,say:w[0],opts:shufA([w,...pickN(near,3,[])]).map(y=>({lab:y[0],ok:y===w}))}}
+// ünsüz + ünlü = hece
+function sylFor(L){return isV(L.l)?{c:rndOf('ㄱㄴㄷㅁㅂㅅㅈㅎ'),v:L.l}:{c:L.l,v:rndOf('ㅏㅓㅗㅜㅣ')}}
+function qComb(L){const{c,v}=sylFor(L),ans=syl(c,v),others=pickN(poolOf(L,3),3,[L]).map(x=>isV(L.l)?syl(c,x.l):syl(x.l,v));
+ return{t:'comb',L,parts:[c,v],hi:isV(L.l)?1:0,ans,opts:shufA([ans,...others]).map(s=>({lab:s,ok:s===ans}))}}
+// eksik hece: kelimede harfin geçtiği hece boş
+function qMiss(L,w){const ss=[...w[0]];if(ss.length<2)return qReadW(L,w);
+ const idx=ss.findIndex(ch=>{const j=jamo(ch);return isV(L.l)?j[1]===L.l:j[0]===L.l});if(idx<0)return qHearW(L,w);
+ const c=ss[idx].charCodeAt(0)-0xAC00,cho=Math.floor(c/588),jung=Math.floor(c%588/28),jong=c%28;
+ const mk=x=>String.fromCharCode(0xAC00+((isV(L.l)?cho*21+JUNG.indexOf(x.l):CHO.indexOf(x.l)*21+jung))*28+jong);
+ const ans=ss[idx],others=pickN(poolOf(L,3),3,[L]).map(mk).filter(s=>s!==ans);
+ return{t:'miss',L,w,idx,say:w[0],opts:shufA([ans,...others]).map(s=>({lab:s,ok:s===ans}))}}
+// harfin geçtiği heceyi başka harflerle değiştir (eksik hece / okuma)
+function varOf(L,w){const ss=[...w[0]];const idx=ss.findIndex(ch=>{const j=jamo(ch);return isV(L.l)?j[1]===L.l:j[0]===L.l});if(idx<0)return null;
+ const c=ss[idx].charCodeAt(0)-0xAC00,cho=Math.floor(c/588),jung=Math.floor(c%588/28),jong=c%28;
+ const mk=x=>String.fromCharCode(0xAC00+((isV(L.l)?cho*21+JUNG.indexOf(x.l):CHO.indexOf(x.l)*21+jung))*28+jong);
+ return{ss,idx,others:pickN(poolOf(L,3),3,[L]).map(mk).filter(x=>x!==ss[idx])}}
+// dinle → hece seç (가/거/고/구 gibi benzer sesler)
+function qHearS(L){const{c,v}=sylFor(L),ans=syl(c,v),others=pickN(poolOf(L,3),3,[L]).map(x=>isV(L.l)?syl(c,x.l):syl(x.l,v));
+ return{t:'hearS',L,parts:[c,v],ans,say:ans,opts:shufA([ans,...others]).map(x=>({lab:x,ok:x===ans}))}}
+// kelimeyi oku → doğru okunuşu seç (나비 / 너비 / 노비)
+function qReadW(L,w){const r=varOf(L,w);if(!r||!r.others.length)return qHearW(L,w);
+ const alts=r.others.slice(0,2).map(x=>r.ss.map((ch,i)=>i===r.idx?x:ch).join(''));
+ return{t:'readW',L,w,opts:shufA([w[0],...alts]).map(x=>({say:x,ok:x===w[0]}))}}
+function qMatch(L){const lets=[L,...pickN(poolOf(L,3),3,[L])];return{t:'match',L,lets:shufA(lets),auds:shufA(lets)}}
+function qDict(L){const{c,v}=sylFor(L),ans=syl(c,v);return{t:'dict',L,parts:[c,v],ans,say:ans}}
+const qSays=q=>q?[q.say,q.ans,q.w&&q.w[0],q.L&&q.L.n,...(q.opts||[]).map(o=>o.say),...(q.auds||[]).map(x=>x.n)]:[];
+function startLetterQuiz(){const L=HL.L,W=shufA(L.w),w=i=>W[i%W.length];
+ HL.qs=[qHearL(L),qSeeL(L),qMatch(L),qHearS(L),qReadW(L,w(0)),qMiss(L,w(1)),qHearW(L,w(2)),qDict(L)];HL.i=0;HL.score=0;renderQ()}
+function startGroupTest(id){const G=A0G.find(g=>g.id===id);if(!G)return;HL={G,L:null};const mk=[qHearL,qHearS,qReadW,qMiss,qHearW,qSeeL,qMatch,qDict];
+ HL.qs=Array.from({length:10},(_,i)=>{const L=G.letters[Math.floor(Math.random()*G.letters.length)],w=L.w[Math.floor(Math.random()*L.w.length)];return mk[i%mk.length](L,w)});
+ HL.qs=shufA(HL.qs);HL.i=0;HL.score=0;show('hlesson');renderQ()}
+// ---- Hangıl yazma: vuruş sırası (100×100 kutu, her vuruş bir çizgi) — Hanzi Writer benzeri ----
+const OC=(cx,cy,r)=>{const p=[];for(let i=0;i<=28;i++){const a=-Math.PI/2-i*2*Math.PI/28;p.push([+(cx+r*Math.cos(a)).toFixed(1),+(cy+r*Math.sin(a)).toFixed(1)])}return p};
+const STK={
+ 'ㅏ':[[[45,10],[45,90]],[[45,50],[72,50]]],'ㅓ':[[[28,50],[55,50]],[[55,10],[55,90]]],'ㅗ':[[[50,38],[50,64]],[[14,64],[86,64]]],
+ 'ㅜ':[[[14,40],[86,40]],[[50,40],[50,72]]],'ㅡ':[[[14,52],[86,52]]],'ㅣ':[[[50,10],[50,90]]],
+ 'ㅑ':[[[40,10],[40,90]],[[40,38],[66,38]],[[40,62],[66,62]]],'ㅕ':[[[30,38],[56,38]],[[30,62],[56,62]],[[56,10],[56,90]]],
+ 'ㅛ':[[[38,38],[38,64]],[[62,38],[62,64]],[[14,64],[86,64]]],'ㅠ':[[[14,40],[86,40]],[[38,40],[38,72]],[[62,40],[62,72]]],
+ 'ㅐ':[[[34,10],[34,90]],[[34,50],[54,50]],[[62,8],[62,92]]],'ㅔ':[[[22,50],[44,50]],[[44,10],[44,90]],[[66,8],[66,92]]],
+ 'ㅒ':[[[30,10],[30,90]],[[30,38],[50,38]],[[30,62],[50,62]],[[62,8],[62,92]]],'ㅖ':[[[20,38],[40,38]],[[20,62],[40,62]],[[40,10],[40,90]],[[64,8],[64,92]]],
+ 'ㅘ':[[[30,44],[30,62]],[[8,62],[52,62]],[[66,10],[66,90]],[[66,50],[86,50]]],
+ 'ㅙ':[[[24,44],[24,62]],[[5,62],[44,62]],[[56,10],[56,90]],[[56,50],[72,50]],[[80,8],[80,92]]],
+ 'ㅚ':[[[34,44],[34,62]],[[10,62],[60,62]],[[74,10],[74,90]]],
+ 'ㅝ':[[[8,40],[50,40]],[[29,40],[29,70]],[[54,54],[68,54]],[[70,10],[70,90]]],
+ 'ㅞ':[[[5,40],[44,40]],[[24,40],[24,70]],[[47,54],[60,54]],[[62,10],[62,90]],[[80,8],[80,92]]],
+ 'ㅟ':[[[10,40],[58,40]],[[34,40],[34,72]],[[74,10],[74,90]]],'ㅢ':[[[10,55],[58,55]],[[74,10],[74,90]]],
+ 'ㄱ':[[[20,24],[76,24],[76,86]]],'ㄴ':[[[24,18],[24,76],[82,76]]],'ㄷ':[[[22,24],[76,24]],[[22,24],[22,76],[80,76]]],
+ 'ㄹ':[[[20,18],[76,18],[76,48]],[[20,48],[76,48]],[[20,48],[20,82],[80,82]]],
+ 'ㅁ':[[[22,22],[22,78]],[[22,22],[78,22],[78,78]],[[22,78],[78,78]]],
+ 'ㅂ':[[[26,14],[26,86]],[[74,14],[74,86]],[[26,48],[74,48]],[[26,86],[74,86]]],
+ 'ㅅ':[[[50,16],[18,86]],[[47,46],[84,86]]],'ㅇ':[OC(50,52,32)],
+ 'ㅈ':[[[22,22],[72,22],[22,86]],[[47,52],[84,86]]],'ㅊ':[[[40,8],[60,15]],[[22,30],[72,30],[22,90]],[[47,58],[84,90]]],
+ 'ㅋ':[[[20,24],[76,24],[76,86]],[[20,55],[76,55]]],'ㅌ':[[[24,20],[76,20]],[[24,48],[72,48]],[[24,20],[24,78],[80,78]]],
+ 'ㅍ':[[[14,22],[86,22]],[[36,22],[36,76]],[[64,22],[64,76]],[[10,78],[90,78]]],
+ 'ㅎ':[[[40,6],[60,13]],[[16,27],[84,27]],OC(50,63,21)],
+ 'ㄲ':[[[8,24],[44,24],[44,86]],[[56,24],[92,24],[92,86]]],
+ 'ㄸ':[[[8,24],[44,24]],[[8,24],[8,76],[46,76]],[[56,24],[92,24]],[[56,24],[56,76],[94,76]]],
+ 'ㅃ':[[[8,14],[8,86]],[[42,14],[42,86]],[[8,48],[42,48]],[[8,86],[42,86]],[[58,14],[58,86]],[[92,14],[92,86]],[[58,48],[92,48]],[[58,86],[92,86]]],
+ 'ㅆ':[[[28,16],[8,86]],[[26,46],[46,86]],[[74,16],[54,86]],[[72,46],[94,86]]],
+ 'ㅉ':[[[6,22],[42,22],[6,86]],[[24,52],[46,86]],[[54,22],[90,22],[54,86]],[[72,52],[94,86]]]};
+const pd=p=>p.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join('');
+const plen=p=>{let s=0;for(let i=1;i<p.length;i++)s+=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);return s};
+function resample(p,n){const L=plen(p);if(!L)return Array(n).fill(p[0]);const out=[p[0]];let acc=0,j=1,step=L/(n-1),prev=p[0];
+ for(let k=1;k<n;k++){const target=step*k;while(j<p.length){const seg=Math.hypot(p[j][0]-prev[0],p[j][1]-prev[1]);if(acc+seg>=target-1e-9){const t=seg?(target-acc)/seg:0;prev=[prev[0]+(p[j][0]-prev[0])*t,prev[1]+(p[j][1]-prev[1])*t];acc=target;out.push(prev);break}acc+=seg;prev=p[j];j++}if(out.length<=k)out.push(p[p.length-1])}return out}
+function dSeg(q,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],l=dx*dx+dy*dy;let t=l?((q[0]-a[0])*dx+(q[1]-a[1])*dy)/l:0;t=Math.max(0,Math.min(1,t));return Math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)}
+const dPoly=(q,p)=>{let m=1e9;for(let i=1;i<p.length;i++)m=Math.min(m,dSeg(q,p[i-1],p[i]));return p.length===1?Math.hypot(q[0]-p[0][0],q[1]-p[0][1]):m};
+function strokeOk(U,T,sc,loose){const k=loose?1.45:1,ru0=resample(U,20),rt=resample(T,20),closed=Math.hypot(T[0][0]-T[T.length-1][0],T[0][1]-T[T.length-1][1])<3;
+ const lu=plen(U),lt=plen(T);if(lu<lt*(loose?.35:.45)||lu>lt*(loose?2.8:2.2)+10)return false;
+ // konum toleransı: çizginin ağırlık merkezini hedefe kaydır (şekil ve yön önemli, birkaç birim kayma önemli değil)
+ const cen=p=>p.reduce((a,q)=>[a[0]+q[0]/p.length,a[1]+q[1]/p.length],[0,0]),cu=cen(ru0),ct=cen(rt),off=Math.hypot(cu[0]-ct[0],cu[1]-ct[1]);
+ if(off>(loose?30:16))return false;const dx=ct[0]-cu[0],dy=ct[1]-cu[1],ru=ru0.map(q=>[q[0]+dx,q[1]+dy]),Us=U.map(q=>[q[0]+dx,q[1]+dy]);
+ if(!closed){const vu=[ru[19][0]-ru[0][0],ru[19][1]-ru[0][1]],vt=[rt[19][0]-rt[0][0],rt[19][1]-rt[0][1]],nu=Math.hypot(...vu),nt=Math.hypot(...vt);if(nu>4&&nt>4&&(vu[0]*vt[0]+vu[1]*vt[1])/(nu*nt)<(loose?.75:.82))return false}
+ if(!closed&&(Math.hypot(ru[0][0]-rt[0][0],ru[0][1]-rt[0][1])>22*k||Math.hypot(ru[19][0]-rt[19][0],ru[19][1]-rt[19][1])>22*k))return false;
+ const au=ru.reduce((a,q)=>a+dPoly(q,T),0)/20,at=rt.reduce((a,q)=>a+dPoly(q,Us),0)/20;return au<11*k&&at<13*k}
+// hece düzeni: ünsüz + ünlü kutuları
+const box=(p,b)=>p.map(([x,y])=>[b[0]+x/100*(b[2]-b[0]),b[1]+y/100*(b[3]-b[1])]);
+function sylStrokes(c,v){const H='ㅗㅛㅜㅠㅡ',V='ㅏㅐㅑㅒㅓㅔㅕㅖㅣ';let bc,bv;
+ if(V.includes(v)){bc=[5,15,50,85];bv=[38,0,100,100]}else if(H.includes(v)){bc=[20,2,80,50];bv=[0,28,100,100]}else{bc=[5,4,48,44];bv=[0,30,100,100]}
+ return{st:STK[c].map(s=>box(s,bc)).concat(STK[v].map(s=>box(s,bv))),sc:.62}}
+function mkWriter(host,strokes,opt={}){const NS='http://www.w3.org/2000/svg',sc=opt.sc||1,outline=opt.outline!==false;
+ host.innerHTML=`<svg class="wsvg" viewBox="0 0 100 100" role="img" aria-label="yazma alanı"><path class="wgrid" d="M50 0V100M0 50H100"/><g class="wg${outline?'':' off'}">${strokes.map(s=>`<path d="${pd(s)}"/>`).join('')}</g><g class="wd"></g><g class="wdemo"></g><g class="wh"></g><path class="wu" d=""/></svg>`;
+ const svg=host.querySelector('svg'),gd=svg.querySelector('.wd'),gh=svg.querySelector('.wh'),gdm=svg.querySelector('.wdemo'),wu=svg.querySelector('.wu'),gg=svg.querySelector('.wg');
+ let k=0,miss=0,tot=0,pts=null,on=false,locked=false,dT=[];
+ const hint=()=>{if(k>=strokes.length){gh.innerHTML='';return}const s=strokes[k][0];gh.innerHTML=`<circle cx="${s[0]}" cy="${s[1]}" r="4.6"/><text x="${s[0]}" y="${s[1]+1.9}">${k+1}</text>`};
+ const drawPath=(g,p,cls,dur)=>{const e=document.createElementNS(NS,'path');e.setAttribute('d',pd(p));if(cls)e.setAttribute('class',cls);g.append(e);
+  if(dur){const L=e.getTotalLength();e.style.strokeDasharray=L;e.style.strokeDashoffset=L;e.getBoundingClientRect();e.style.transition=`stroke-dashoffset ${dur}s ease-out`;e.style.strokeDashoffset=0}return e};
+ const P=e=>{const r=svg.getBoundingClientRect();return[(e.clientX-r.left)/r.width*100,(e.clientY-r.top)/r.height*100]};
+ svg.addEventListener('pointerdown',e=>{if(locked||k>=strokes.length)return;on=true;try{svg.setPointerCapture(e.pointerId)}catch(x){}pts=[P(e)];wu.setAttribute('d','');e.preventDefault()});
+ svg.addEventListener('pointermove',e=>{if(!on)return;pts.push(P(e));wu.setAttribute('d',pd(pts));e.preventDefault()});
+ const up=()=>{if(!on)return;on=false;if(plen(pts)<4){wu.setAttribute('d','');return}
+  if(strokeOk(pts,strokes[k],sc,!!opt.loose)){drawPath(gd,strokes[k],'',.3);wu.setAttribute('d','');k++;miss=0;hint();opt.onStroke&&opt.onStroke(true,k,strokes.length);
+   if(k===strokes.length){locked=true;svg.classList.add('done');opt.onDone&&opt.onDone(tot)}}
+  else{tot++;miss++;wu.classList.add('bad');setTimeout(()=>{wu.classList.remove('bad');wu.setAttribute('d','')},380);
+   if(miss>=2){const f=drawPath(gdm,strokes[k],'wflash',.6);setTimeout(()=>f.remove(),1300)}opt.onStroke&&opt.onStroke(false,k,strokes.length)}};
+ svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+ const api={reset(){dT.forEach(clearTimeout);dT=[];k=0;miss=0;tot=0;locked=false;gd.innerHTML='';gdm.innerHTML='';svg.classList.remove('done');hint();gg.classList.toggle('off',!outline)},
+  demo(){api.reset();locked=true;gh.innerHTML='';strokes.forEach((s,i)=>dT.push(setTimeout(()=>drawPath(gdm,s,'wdm',.45),i*600)));dT.push(setTimeout(()=>{gdm.innerHTML='';locked=false;hint()},strokes.length*600+700))},
+  reveal(){gg.classList.remove('off')},get misses(){return tot},get count(){return strokes.length}};
+ hint();return api}
+function renderQ(){$('hlesson').classList.remove('shake');const q=HL.qs[HL.i],ko=S.lang==='ko',n=HL.qs.length;gtPre([...qSays(q),...qSays(HL.qs[HL.i+1])]);
+ $('hlProg').style.width=(HL.i/n*100)+'%';$('hlCount').textContent=`${HL.i+1} / ${n}`;
+ const ins={hearL:ko?'소리를 듣고 글자를 고르세요':'Dinlə və hərfi seç',seeL:ko?'이 글자는 어떻게 읽을까요? 들어 보고 고르세요':'Bu hərf necə oxunur? Dinləyib seç',
+  find:ko?'이 단어에 들어 있는 글자는?':'Bu sözdə hansı hərf var?',hearW:ko?'소리를 듣고 단어를 고르세요':'Dinlə və sözü seç',
+  comb:ko?'합치면 어떤 글자가 될까요?':'Birləşdir: hansı heca alınır?',miss:ko?'들어 보고 빈칸에 들어갈 글자를 고르세요':'Dinlə və boş hecanı tap',
+  match:ko?'소리를 먼저 눌러 듣고, 그 소리의 글자를 고르세요':'Əvvəlcə bir səsə toxun və dinlə, sonra o səsin hərfini seç',
+  hearS:ko?'소리를 듣고 글자를 고르세요':'Dinlə və hecanı seç',readW:ko?'이 단어는 어떻게 읽을까요? 들어 보고 고르세요':'Bu söz necə oxunur? Dinləyib seç',
+  dict:ko?'들리는 글자를 손가락으로 써 보세요':'Eşitdiyin hecanı barmağınla yaz'}[q.t];
+ HL.lock=false;HL.sel=null;HL.m=null;
+ if(q.t==='match'){HL.m={l:null,r:null,done:0,miss:0};
+  $('hlBody').innerHTML=`<div class="hcard q"><p class="qins">${ins}</p><div class="hmatch"><div>${q.auds.map((x,i)=>`<button class="hmbtn hmR" type="button" data-mr="${i}" aria-label="${ko?'소리':'səs'} ${i+1}">${SPK}<span>${i+1}</span></button>`).join('')}</div>
+   <div class="hmlets">${q.lets.map((x,i)=>`<button class="hmbtn hmL" type="button" data-ml="${i}" lang="ko">${x.l}</button>`).join('')}</div></div><p class="hfb" id="hFb"></p></div>`;return}
+ if(q.t==='dict'){
+  $('hlBody').innerHTML=`<div class="hcard q dict"><p class="qins">${ins}</p><button class="hbigsay sm" type="button" data-say="${esc(q.say)}" aria-label="${ko?'다시 듣기':'Yenidən dinlə'}">${SPK}</button>
+   <div class="wbox" id="wBox"></div><p class="hfb" id="hFb"></p></div>
+   <div class="hbtns"><button class="secondary" type="button" data-act="wreset">${ko?'다시 쓰기':'Yenidən yaz'}</button><button class="secondary" type="button" data-act="wgive">${ko?'모르겠어요':'Bilmirəm'}</button></div>`;
+  const ss=sylStrokes(q.parts[0],q.parts[1]);$('hFb').textContent=ko?'획 순서대로 써요. 틀리면 힌트가 나와요':'Xətləri ardıcıl yaz; səhv olanda ipucu çıxır';
+  HL.w=mkWriter($('wBox'),ss.st,{sc:ss.sc,outline:false,loose:true,onDone:m=>{if(HL.lock)return;HL.lock=true;hResult(q,m<=3,`<span lang="ko">${q.parts[0]} + ${q.parts[1]} = <em>${q.ans}</em></span> · ${m<=3?(ko?'잘 썼어요!':'Gözəl yazdın!'):(ko?'완성했어요! 다음엔 더 정확하게':'Tamamladın! Növbəti dəfə daha az səhv')}`,q.ans)}});
+  setTimeout(()=>sayA(q.say),120);return}
+ let top='';
+ if(q.t==='hearL'||q.t==='hearW'||q.t==='hearS')top=`<button class="hbigsay" type="button" data-say="${esc(q.say)}" aria-label="${ko?'다시 듣기':'Yenidən dinlə'}">${SPK}</button>`;
+ else if(q.t==='seeL')top=`<div class="hbig" lang="ko">${q.L.l}</div>`;
+ else if(q.t==='readW')top=`<div class="hqword" lang="ko">${esc(q.w[0])}</div><span class="hmean">${esc(q.w[1])}</span>`;
+ else if(q.t==='comb')top=`<div class="hcomb" lang="ko"><b class="${q.hi===0?'hl':''}">${q.parts[0]}</b><i>+</i><b class="${q.hi===1?'hl':''}">${q.parts[1]}</b><i>=</i><b class="qm">?</b></div>`;
+ else if(q.t==='miss')top=`<div class="hqword" lang="ko">${[...q.w[0]].map((ch,i)=>i===q.idx?'<span class="hblank">?</span>':esc(ch)).join('')}</div><span class="hmean">${esc(q.w[1])}</span><button class="say sm" type="button" data-say="${esc(q.w[0])}" aria-label="${ko?'듣기':'Dinlə'}">${SPK}</button>`;
+ else top=`<div class="hqword" lang="ko">${esc(q.w[0])}</div><span class="hmean">${esc(q.w[1])}</span><button class="say sm" type="button" data-say="${esc(q.w[0])}" aria-label="${ko?'듣기':'Dinlə'}">${SPK}</button>`;
+ const aud=q.t==='seeL'||q.t==='readW';const opts=q.opts.map((o,i)=>aud?`<button class="answer haud" type="button" data-i="${i}">${SPK}<span>${i+1}</span></button>`
+  :`<button class="answer hopt${q.t==='hearW'?' wd':''}" type="button" data-i="${i}" lang="ko">${esc(o.lab)}</button>`).join('');
+ $('hlBody').innerHTML=`<div class="hcard q"><p class="qins">${ins}</p>${top}<p class="hfb" id="hFb"></p></div>
+  <div class="answers h${q.opts.length}">${opts}</div>${aud?`<button class="primary hgo" type="button" data-act="pick" disabled>${ko?'이 소리예요':'Bu səs'}</button>`:''}`;
+ if(q.say)setTimeout(()=>sayA(q.say),120)}
+function hResult(q,ok,fb,say){if(ok){HL.score++;try{BGM.sfx('ok')}catch(e){}}else{try{BGM.sfx('no')}catch(e){}const s=$('hlesson');s.classList.remove('shake');void s.offsetWidth;s.classList.add('shake');s.addEventListener('animationend',()=>s.classList.remove('shake'),{once:true})}
+ $('hFb').innerHTML=fb;if(say)setTimeout(()=>sayA(say),250);
+ setTimeout(()=>{if(!HL||HL.qs[HL.i]!==q)return;HL.i++;HL.i<HL.qs.length?renderQ():hFinish()},ok?1600:2600)}
+function hAnswer(i){if(HL.lock||i==null)return;const q=HL.qs[HL.i],o=q.opts[i],L=q.L;HL.lock=true;
+ [...$('hlBody').querySelectorAll('.answer')].forEach((b,k)=>{if(q.opts[k].ok)b.classList.add('ok');else if(k===i)b.classList.add('no');b.disabled=true});
+ const pk=$('hlBody').querySelector('[data-act="pick"]');if(pk)pk.disabled=true;
+ let fb=`<b lang="ko">${L.l}</b> = <span lang="ko">${esc(L.n)}</span>`+(q.w?` · <span lang="ko">${hiW(q.w[0],L.l)}</span> <small>${esc(q.w[1])}</small>`:''),say=q.w?q.w[0]:L.n;
+ if(q.t==='comb'||q.t==='hearS'){fb=`<span lang="ko">${q.parts[0]} + ${q.parts[1]} = <em>${q.ans}</em></span>`;say=q.ans}
+ if(q.t==='miss'){const b=$('hlBody').querySelector('.hblank');if(b){b.textContent=[...q.w[0]][q.idx];b.classList.add('in')}}
+ hResult(q,o.ok,fb,say)}
+function hMatchTap(side,i){const q=HL.qs[HL.i],m=HL.m;if(!m||HL.lock)return;const ko=S.lang==='ko';
+ const btn=$('hlBody').querySelector(side==='l'?`[data-ml="${i}"]`:`[data-mr="${i}"]`);if(!btn||btn.disabled)return;
+ if(side==='r'){sayA(q.auds[i].n);m.r=i;$('hlBody').querySelectorAll('.hmR').forEach(b=>b.classList.toggle('sel',b===btn));$('hlBody').querySelector('.hmlets').classList.add('ready');$('hFb').textContent='';return}
+ if(m.r==null){$('hFb').textContent=ko?'먼저 왼쪽 소리를 눌러 들어 보세요':'Əvvəlcə soldakı bir səsə toxun və dinlə';const r=$('hlBody').querySelector('.hmR:not(:disabled)');if(r){r.classList.remove('nudge');void r.offsetWidth;r.classList.add('nudge')}return}
+ const bl=btn,br=$('hlBody').querySelector(`[data-mr="${m.r}"]`);
+ if(q.lets[i]===q.auds[m.r]){[bl,br].forEach(b=>{b.classList.remove('sel');b.classList.add('ok');b.disabled=true});br.querySelector('span').textContent=q.auds[m.r].n;m.done++;try{BGM.sfx('ok')}catch(e){}}
+ else{m.miss++;bl.classList.add('no');setTimeout(()=>bl.classList.remove('no'),500);try{BGM.sfx('no')}catch(e){}$('hFb').textContent=ko?'다시 들어 보고 골라요':'Yenidən dinlə və seç';return}
+ m.r=null;$('hlBody').querySelector('.hmlets').classList.remove('ready');
+ if(m.done===q.lets.length){HL.lock=true;const ok=m.miss<=1;hResult(q,ok,m.miss?(ko?`실수 ${m.miss}번`:`${m.miss} səhv`)+(ok?(ko?' · 잘했어요!':' · Əla!'):(ko?' · 다시 연습해 봐요':' · bir az da məşq')):(ko?'모두 맞혔어요!':'Hamısı düzdür!'),null)}}
+function hFinish(){const n=HL.qs.length,sc=HL.score,st=sc>=n?3:sc>=Math.ceil(n*.7)?2:sc>0?1:0,ko=S.lang==='ko';S.a0=S.a0||{};
+ if(HL.L)S.a0[HL.L.l]=Math.max(S.a0[HL.L.l]||0,st);
+ if(sc)gain(sc);save();played=true;try{gcEv('az/a0/'+(HL.L?HL.L.l:'test-'+HL.G.id))}catch(e){}
+ const next=HL.L?A0L[A0L.indexOf(HL.L)+1]:null;
+ $('hlProg').style.width='100%';$('hlCount').textContent='';
+ const title=st===3?(ko?'완벽해요!':'Möhtəşəm!'):st===2?(ko?'잘했어요!':'Çox yaxşı!'):(ko?'조금만 더 연습해요':'Bir az da məşq edək');
+ $('hlBody').innerHTML=`<div class="hcard done"><div class="rmini">${art()}</div><h2>${title}</h2>${a0Stars(st)}
+  <p>${ko?`${n}문제 중 ${sc}개 정답 · 양분 +${sc}`:`${n} sualdan ${sc} düz · +${sc} qida`}</p></div>
+  <div class="hbtns"><button class="secondary" type="button" data-act="again">${ko?'다시 하기':'Yenidən'}</button>${next?`<button class="primary" type="button" data-act="next">${ko?'다음 글자':'Növbəti hərf'} <b lang="ko">${next.l}</b> →</button>`:`<button class="primary" type="button" data-act="hub">${ko?'목록으로':'Siyahıya qayıt'}</button>`}</div>`;
+ try{$('hlBody').querySelector('.rmini').classList.add('happy')}catch(e){}}
+$('hList').addEventListener('click',e=>{const t=e.target.closest('[data-l]');if(t){openLetter(t.dataset.l);return}const g=e.target.closest('[data-gt]');if(g)startGroupTest(g.dataset.gt)});
+$('hlBody').addEventListener('click',e=>{
+ const ml=e.target.closest('[data-ml]'),mr=e.target.closest('[data-mr]');if(ml){hMatchTap('l',+ml.dataset.ml);return}if(mr){hMatchTap('r',+mr.dataset.mr);return}
+ const a=e.target.closest('.answer');
+ if(a){const i=+a.dataset.i,q=HL.qs[HL.i];if(a.classList.contains('haud')){if(HL.lock)return;sayA(q.opts[i].say);HL.sel=i;$('hlBody').querySelectorAll('.haud').forEach(b=>b.classList.toggle('sel',b===a));const pk=$('hlBody').querySelector('[data-act="pick"]');if(pk)pk.disabled=false}else hAnswer(i);return}
+ const s=e.target.closest('[data-say]');if(s){sayA(s.dataset.say);s.classList.remove('play');void s.offsetWidth;s.classList.add('play');return}
+ const b=e.target.closest('[data-act]');if(!b)return;const act=b.dataset.act;
+ if(act==='quiz')startLetterQuiz();else if(act==='pick')hAnswer(HL.sel);
+ else if(act==='write')renderWrite();
+ else if(act==='wreset'){if(HL.w&&!HL.lock){HL.w.reset();const f=$('hFb');if(f)f.textContent=''}}
+ else if(act==='wdemo'){if(HL.w)HL.w.demo()}
+ else if(act==='wgive'){const q=HL.qs[HL.i];if(HL.lock||!q)return;HL.lock=true;HL.w.reveal();hResult(q,false,`<span lang="ko">${q.parts[0]} + ${q.parts[1]} = <em>${q.ans}</em></span>`,q.ans)}
+ else if(act==='again'){if(HL.L){HL={L:HL.L,G:HL.L.g};startLetterQuiz()}else startGroupTest(HL.G.id)}
+ else if(act==='next'){openLetter(A0L[A0L.indexOf(HL.L)+1].l)}else if(act==='hub'){HL=null;openHangul()}});
+$('hBack').onclick=()=>{show('home');renderHome();if(played){played=false;setTimeout(waterCheer,350)}};
+$('hlBack').onclick=()=>{HL=null;openHangul()};
+function openSoon(){const ko=S.lang==='ko';$('soonArt').innerHTML=art();$('soonBadge').textContent=ko?'개발 중':'Hazırlanır';$('soonTitle').textContent=ko?'A0 · 한글':'A0 · Hangıl';
+ $('soonTxt').textContent=ko?'자음·모음과 글자마다 대표 단어 5개로 소리와 발음을 익히는 새 게임을 만들고 있어요. 곧 만나요!':'Samitlər, saitlər və hər hərf üçün 5 nümunə sözlə Hangılın səslərini və tələffüzünü öyrədən yeni oyun hazırlayırıq. Tezliklə!';
+ $('soonOk').textContent=ko?'확인':'Oldu';$('mSoon').hidden=false}
+$('soonOk').onclick=()=>{$('mSoon').hidden=true};$('mSoon').addEventListener('click',e=>{if(e.target.id==='mSoon')$('mSoon').hidden=true});
 $('selUnit').onchange=e=>{S.unit=e.target.value;save();renderHome()};
 
 // ---------- seçenekler: aynı bölüm, aynı tür, birbirine yakın ----------
@@ -289,7 +524,7 @@ function optionsFor(e){
 // ---------- test ----------
 let state=null,deck=null,timer=null;
 const SECONDS=12,BONUS_EXTRA=2,BASE=5,BONUS=3,STREAK_EVERY=5,STREAK_XP=3;
-function show(id){['home','game','cards','prog','review','result'].forEach(s=>$(s).hidden=s!==id);try{BGM.study(['game','cards','review'].includes(id))}catch(e){}}
+function show(id){['home','game','cards','prog','review','result','hangul','hlesson'].forEach(s=>$(s).hidden=s!==id);try{BGM.study(['game','cards','review','hlesson'].includes(id))}catch(e){}}
 function buildQueue(){
  const score=w=>{const m=S.mem[w.id];return (m?m.c*2-m.w:-1)+Math.random()*1.5};
  // önce zayıf ve yeni kelimeler seçilir, sonra seçilen 10 kelimenin sırası tamamen karıştırılır
@@ -299,7 +534,7 @@ function start(kind,items){
  const queue=items||(kind==='review'?shuffle(S.retry.map(id=>BYID.get(id)).filter(Boolean)).slice(0,20):buildQueue());
  if(!queue.length)return;
  state={kind,queue,index:0,phase:'q',bonus:false,entry:null,options:[],correct:0,answered:0,xp:0,streak:0,bestStreak:0,mistakes:new Map(),offerBonus:false,chosen:null};
- deck=null;show('game');ask(false);
+ deck=null;gtPre(queue.slice(0,3).map(sayText));show('game');ask(false);
 }
 const sayText=e=>e.hanja?(e.ko.match(/\((.+?)\)/)||[,e.ko])[1]:e.ko;
 function ask(bonus){
@@ -316,6 +551,7 @@ function ask(bonus){
  $('tLine').hidden=!S.timer;state.secs=secs;
  if(S.timer){state.deadline=performance.now()+secs*1000;tick();timer=setInterval(tick,100)}else $('gTime').textContent='';
  if(S.auto)speak(sayText(state.entry));
+ gtPre(state.queue.slice(state.index+1,state.index+3).map(sayText));
  $('answers').querySelector('button').focus({preventScroll:true});
 }
 function renderQuestionText(){
@@ -363,7 +599,7 @@ function answer(id){
  state.gain=g;state.sb=sb;state.correctNow=correct;state.xp+=g;
  state.offerBonus=!bonus&&correct&&!item.parent&&item.pairs.length>0;
  if(correct){$('qMini').classList.add('happy');setTimeout(()=>$('qMini').classList.remove('happy'),1500)}
- BGM.sfx(correct?'ok':'no');if(!correct&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const gm=$('game');gm.classList.remove('shake');void gm.offsetWidth;gm.classList.add('shake');setTimeout(()=>gm.classList.remove('shake'),600)}
+ BGM.sfx(correct?'ok':'no');if(!correct&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const gm=$('game');gm.addEventListener('animationend',()=>gm.classList.remove('shake'),{once:true});gm.classList.remove('shake');void gm.offsetWidth;gm.classList.add('shake');setTimeout(()=>gm.classList.remove('shake'),600)}
  renderFeedback();const fbAt=state;setTimeout(()=>{if(state!==fbAt||state.phase!=='fb')return;$('fb').hidden=false;$('fNext').focus({preventScroll:true})},correct?750:650);
  gain(g);
 }
@@ -407,6 +643,7 @@ function renderCard(){
  $('cPairs').innerHTML=(w.note?`<li class="note"><div><span>${esc(w.note)}</span></div></li>`:'')+(w.pairs||[]).map(p=>`<li><div><b>${esc(p.ko)}</b><span>${esc(p.tr)}</span></div><button class="say sm" data-say="${esc(p.id)}" aria-label="${esc(t('listen'))}">${SPK}</button></li>`).join('');
  $('kNo').textContent=t('kNoBtn');$('kYes').textContent=t('kYesBtn');
  if(S.auto)speak(sayText(w));
+ gtPre([...(w.pairs||[]).map(p=>p.ko),...deck.list.slice(deck.i+1,deck.i+3).map(sayText)]);
 }
 $('flip').addEventListener('click',e=>{const s=e.target.closest('[data-say]');if(s){e.stopPropagation();speak(sayText(BYID.get(s.dataset.say)),true);return}$('flip').classList.toggle('on')});
 function cardAnswer(knew){
@@ -467,7 +704,7 @@ $('bCards').onclick=()=>startCards();
 $('bReview').onclick=()=>start('review');
 
 document.addEventListener('keydown',e=>{
- if(!$('mLv').hidden||!$('mSet').hidden||!$('mWel').hidden||!$('mNotes').hidden||!$('mBook').hidden||!introDone||!$('review').hidden||!$('guide').hidden)return;
+ if(!$('mSoon').hidden||!$('mSong').hidden||!$('mName').hidden||!$('mLv').hidden||!$('mSet').hidden||!$('mWel').hidden||!$('mNotes').hidden||!$('mBook').hidden||!introDone||!$('review').hidden||!$('guide').hidden)return;
  if(state&&!$('game').hidden){
   if(state.phase==='q'&&/^[1-4]$/.test(e.key))answer(state.options[+e.key-1].id);
   else if(state.phase==='fb'&&e.key==='Enter'&&document.activeElement.tagName!=='BUTTON')$('fNext').click();
@@ -522,7 +759,7 @@ $('bSfx').onclick=()=>{S.sfx=S.sfx===false;save();renderSettings();if(S.sfx)BGM.
 $('bTest').onclick=()=>speak('안녕하세요. 토픽 합격을 응원해요!',true);
 $('voiceSel').onchange=e=>{S.voice=e.target.value;save();pickVoice();speak('안녕하세요. 반가워요!',true)};
 $('rateChips').addEventListener('click',e=>{const b=e.target.closest('[data-rate]');if(!b)return;S.rate=+b.dataset.rate;save();renderSettings();speak('천천히 따라 읽어 보세요.',true)});
-$('nameSet').addEventListener('input',e=>{S.name=e.target.value.trim();save();renderHome();nameIntro=!!S.name});
+$('nameSet').addEventListener('input',e=>{S.name=e.target.value.trim();S.named=true;save();renderHome();nameIntro=!!S.name});
 $('bSet').onclick=()=>{renderSettings();$('mSet').hidden=false};
 $('bSetOk').onclick=()=>{$('mSet').hidden=true;if(nameIntro)setTimeout(()=>cheer(),350)};
 let resetArm=false;
@@ -577,7 +814,7 @@ function renderBook(){
  $('bkGrid').innerHTML=h;
 }
 function openBook(){bookFam=S.pet||null;$('mBook').querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));renderBook();$('mBook').hidden=false;$('mBook').querySelector('.box').scrollTop=0}
-$('bBook').onclick=openBook;$('mascot').addEventListener('click',()=>cheer(true));
+$('bBook').onclick=openBook;$('mascot').addEventListener('click',openName);$('nameTag').addEventListener('click',openName);
 $('bBookX').onclick=()=>{$('mBook').hidden=true};
 $('bkFam').addEventListener('click',e=>{const b=e.target.closest('[data-bf]');if(b){bookFam=b.dataset.bf;renderBook()}});
 
@@ -586,6 +823,9 @@ let RV={items:{}};try{RV=JSON.parse(localStorage.getItem('deongeoriReviewAZ')||'
 RV.drafts=RV.drafts||{};
 const rvSave=()=>{try{localStorage.setItem('deongeoriReviewAZ',JSON.stringify(RV))}catch(e){}};
 let rvLv=null,rvUnit='all',rvFilter='all',rvList=[],rvI=0;
+// A0 tələffüz ipucları da yoxlanıla bilər (yalnız ipucu mətni)
+const TIPLV=(()=>{const units=(window.A0||[]).map(G=>({key:G.tr,words:G.letters.map(L=>({id:'tip:'+L.l,lv:'A0-tip',ko:L.l,n:L.n,tr:L.tr,pairs:[],unit:G.tr}))}));return{id:'__TIP',name:'A0 · Tələffüz ipucları',units,words:units.flatMap(u=>u.words)}})();
+const rvL=id=>id==='__TIP'?TIPLV:lvById(id);const rvTip=()=>rvLv==='__TIP';
 const NEWSET=new Set(window.NEW_WORDS||[]);const isNew=w=>NEWSET.has(w.id);
 // nerede kaldığını hatırla
 function rvSavePos(){const w=rvList[rvI];RV.pos={lv:rvLv,unit:rvUnit,filter:rvFilter,id:w?w.id:null};rvSave()}
@@ -595,13 +835,13 @@ function rvDraft(){const w=rvList[rvI];if(!w)return;const v=rvRead(),r=RV.items[
 const rvOrig=w=>({tr:w.tr,pairs:w.pairs.map(p=>[p.ko,p.tr])});
 function rvCur(w){const r=RV.items[w.id];return r&&r.st!=='del'&&r.tr!=null?{tr:r.tr,pairs:r.pairs}:rvOrig(w)}
 function rvBuild(){
- const L=lvById(rvLv);let ws=rvUnit==='all'?L.words:(L.units.find(u=>u.key===rvUnit)||L).words;
+ const L=rvL(rvLv);let ws=rvUnit==='all'?L.words:(L.units.find(u=>u.key===rvUnit)||L).words;
  if(rvFilter==='new')ws=ws.filter(isNew);else if(rvFilter!=='all')ws=ws.filter(w=>{const st=(RV.items[w.id]||{}).st;return rvFilter==='todo'?!st:st===rvFilter});
  rvList=ws;if(rvI>=rvList.length)rvI=Math.max(0,rvList.length-1);
 }
 function rvRender(){
- const L=lvById(rvLv);
- $('rvLv').innerHTML=LEVELS.map(x=>`<option value="${esc(x.id)}"${x.id===rvLv?' selected':''}>${esc(x.name)}</option>`).join('');
+ const L=rvL(rvLv);
+ $('rvLv').innerHTML=LEVELS.concat([TIPLV]).map(x=>`<option value="${esc(x.id)}"${x.id===rvLv?' selected':''}>${esc(x.name)}</option>`).join('');
  $('rvUnit').innerHTML=`<option value="all">${esc(t('allUnits'))}</option>`+L.units.map(u=>`<option value="${esc(u.key)}"${u.key===rvUnit?' selected':''}>${esc(t('unitN',u.key))}</option>`).join('');
  $('rvFil').innerHTML=(L.words.some(isNew)?[['new','rvNewF']]:[]).concat([['all','rvAll'],['todo','rvTodo'],['ok','rvOkF'],['edit','rvEditF'],['del','rvDelF']]).map(([k,l])=>`<button data-rf="${k}" aria-pressed="${k===rvFilter}"${k==='new'?' class="rvnew"':''}>${esc(t(l))}${k==='new'?' · '+L.words.filter(isNew).length:''}</button>`).join('');
  const all=rvFilter==='new'?L.words.filter(isNew):L.words,st=all.map(w=>(RV.items[w.id]||{}).st),d=st.filter(Boolean).length;
@@ -619,6 +859,8 @@ function rvRender(){
  $('rvSt').hidden=false;if(dr){$('rvSt').className='rvst edit';$('rvSt').textContent=t('rvDraft')}
  $('rvPairs').innerHTML=c.pairs.map(([k,v],i)=>`<div class="rvpair" data-i="${i}"><input value="${esc(k)}" lang="ko"><input value="${esc(v)}"><button aria-label="sil">✕</button></div>`).join('');
  $('rvDel').textContent=r.st==='del'?t('rvUndel'):t('rvDelBtn');
+ const tip=rvTip();$('rvPairs').hidden=$('rvAdd').hidden=tip;const lb=document.querySelectorAll('#rvCard .rvl');if(lb[1])lb[1].hidden=tip;if(lb[0])lb[0].textContent=tip?(S.lang==='ko'?'아제르바이잔어 발음 팁':'Tələffüz ipucu (azərbaycanca)'):t('rvMean');$('rvDel').hidden=tip;
+ if(tip)$('rvWhere').textContent=`${w.n} · ${w.unit} · ${rvI+1}/${rvList.length}`;
  rvRefreshOk();rvSavePos();
 }
 function rvRead(){return {tr:$('rvTr').value.trim(),pairs:[...document.querySelectorAll('#rvPairs .rvpair')].map(r=>{const [a,b]=r.querySelectorAll('input');return [a.value.trim(),b.value.trim()]}).filter(p=>p[0]&&p[1]),note:$('rvNote').value.trim()}}
@@ -632,12 +874,12 @@ function rvStore(st){const w=rvList[rvI];if(!w)return;const v=rvRead();
 function rvGo(d){rvBuild();rvI=Math.max(0,Math.min(rvList.length-1,rvI+d));rvRender();$('rvCard').scrollTop=0}
 function openReview(){if(!RV.unlocked){RV.unlocked=true;rvSave()}$('rvSet').hidden=false;
  if(!RV.newStart&&NEWSET.size){RV.newStart=1;rvSave();rvLv='A1-A2';rvUnit='all';rvFilter='new';rvI=0}
- if(!rvLv&&RV.pos&&LEVELS.some(L=>L.id===RV.pos.lv)){const P=RV.pos;rvLv=P.lv;rvUnit=P.unit||'all';rvFilter=P.filter||'all';rvBuild();const i=rvList.findIndex(w=>w.id===P.id);rvI=i>=0?i:0}
+ if(!rvLv&&RV.pos&&(RV.pos.lv==='__TIP'||LEVELS.some(L=>L.id===RV.pos.lv))){const P=RV.pos;rvLv=P.lv;rvUnit=P.unit||'all';rvFilter=P.filter||'all';rvBuild();const i=rvList.findIndex(w=>w.id===P.id);rvI=i>=0?i:0}
  rvLv=rvLv||S.lv;rvBuild();show('review');rvRender()}
 $('bReview2').onclick=()=>{$('mSet').hidden=true;openReview()};
 window.addEventListener('hashchange',()=>{if(location.hash==='#kontrol'&&introDone)openReview()});
 $('rvQuit').onclick=()=>{show('home');renderHome()};
-$('rvLv').onchange=e=>{rvLv=e.target.value;rvUnit='all';rvI=0;if(rvFilter==='new'&&!lvById(rvLv).words.some(isNew))rvFilter='all';rvBuild();rvRender()};
+$('rvLv').onchange=e=>{rvLv=e.target.value;rvUnit='all';rvI=0;if(rvFilter==='new'&&!rvL(rvLv).words.some(isNew))rvFilter='all';rvBuild();rvRender()};
 $('rvUnit').onchange=e=>{rvUnit=e.target.value;rvI=0;rvBuild();rvRender()};
 $('rvFil').addEventListener('click',e=>{const b=e.target.closest('[data-rf]');if(b){rvFilter=b.dataset.rf;rvI=0;rvBuild();rvRender()}});
 $('rvPrev').onclick=()=>rvGo(-1);$('rvNext').onclick=()=>rvGo(1);
@@ -648,7 +890,7 @@ $('rvPairs').addEventListener('click',e=>{const b=e.target.closest('button');if(
 $('rvCard').addEventListener('input',()=>{rvRefreshOk();rvDraft()});
 addEventListener('pagehide',()=>{if(!$('review').hidden)rvDraft()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&!$('review').hidden)rvDraft()});
-$('rvSay').onclick=()=>{const w=rvList[rvI];if(w)speak(sayText(w),true)};
+$('rvSay').onclick=()=>{const w=rvList[rvI];if(w)speak(w.lv==='A0-tip'?w.n:sayText(w),true)};
 // gönderme
 function rvPayload(){const items=RV.items;return {app:'덩어리숲',kind:'review',reviewer:S.name||'',updated:RV.updated||new Date().toISOString(),count:Object.keys(items).length,items}}
 function rvFileName(ext){const d=new Date();return `deongeori-kontrol-${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}-${String(d.getHours()).padStart(2,'0')}${String(d.getMinutes()).padStart(2,'0')}.${ext}`}
@@ -666,6 +908,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['2.8','2026-11-29',{az:['YENİ: A0 · Hangıl! 40 hərf (saitlər və samitlər), hər hərfin oxunuşu, azərbaycanca tələffüz ipucları və 192 nümunə söz','Hər hərf üçün mini test: dinlə → hərfi seç, səs-hərf cütləşdirmə (əvvəlcə səsi dinlə), sözü oxu → düzgün tələffüzü seç, eşitdiyin hecanı barmağınla yaz; bölmə testləri və ulduzlar','Yazı: hərfi xətt-xətt düzgün ardıcıllıqla yazanda hərf tamamlanır','Yeni fon musiqisi: "Apardı selər Saranı" ilə yanaşı Koreya xalq mahnıları "Arirang", "Miryang Arirang" və "Doraji Taryeong" təsadüfi ardıcıllıqla çalır; lobbidə indi çalan mahnı görünür, toxunanda mahnı haqqında məlumat və çal / dayandır / növbəti düymələri','Bitki dostunun adı artıq lobbidə: 덩이-yə və ya kartdakı adına toxun, istədiyin vaxt adını dəyiş','Səs çalanda dinamik düyməsi işıldayır; növbəti sualların səsləri əvvəlcədən yüklənir, səs daha tez çıxır'],ko:['새 기능: A0 · 한글! 40글자(모음·자음), 글자 이름, 아제르바이잔어 발음 팁, 예시 단어 192개','글자별 미니 퀴즈(듣고 글자 고르기, 소리 먼저 듣고 짝 맞추기, 단어 읽고 발음 고르기, 받아쓰기)와 단원 테스트·별','쓰기: 획순대로 쓰면 글자가 완성돼요','새 배경음악: 「Apardı selər Saranı」와 한국 민요 아리랑·밀양아리랑·도라지타령 랜덤 재생, 로비에 지금 곡 표시 + 곡 설명/재생·일시정지·다음 곡','식물 친구 이름을 로비에서 바로 변경','소리 재생 중 스피커 버튼 표시, 다음 문제 음성 미리 받기']}],
  ['2.7','2026-11-28',{az:["Oyun bitib lobbiyə qayıdanda: suvarma animasiyası, sevinc reaksiyası və 10 fərqli danışıq balonu"],ko:['한 판을 마치고 로비로 돌아오면 물 주기 애니메이션 + 행복한 반응 + 말풍선 10종']}],
  ['2.6','2026-11-27',{az:["B1–B2 də artıq mövzulara görə: 19 mövzu, 51 bölmə (irəliləyişin qorunur)"],ko:['B1–B2도 주제별로 정리: 19개 주제, 51단원 (단어 학습 기록은 그대로)']}],
  ['2.5','2026-11-27',{az:["Yoxlama rejimində 'Yeni əlavə' filtri: yalnız yeni əlavə olunan 651 söz yoxlanıla bilər"],ko:['검수 모드에 \'새로 추가\' 필터: 새로 들어간 651개 단어만 골라서 검수할 수 있어요']}],
@@ -693,11 +936,12 @@ $('bNotesOk').onclick=()=>{$('mNotes').hidden=true};
 // ---------- arka plan müziği (WebAudio ile üretilir) ----------
 let lastSpeak=-1e9;
 const BGM=(()=>{
- // Azərbaycan xalq mahnısı "Apardı selər Saranı" — yavaş, sakit və dinləndirici düzənləmə (3/8)
- // balaban və kamança növbə ilə, tar, qanun, yumşaq qaval və Xəzər dalğalarının səsi
- let studyOn=false,duckWatch=null,ctx=null,master=null,duckG=null,bus=null,timer=null,step=0,next=0,on=false,noise=null,waves=null,pass=0;
- const E=0.42,S16=E/2;// səkkizlik 0,42 san — yavaş və rahat
- const BAR=6;// 3/8 = 6 on altılıq
+ // Rastgele sırayla çalınan xalq mahnıları (WebAudio ile üretilir):
+ //  · Azərbaycan xalq mahnısı "Apardı selər Saranı" (3/8) — balaban, kamança, tar, qanun, qaval, Xəzər dalğaları
+ //  · "아리랑 (Arirang)", "밀양아리랑 (Miryang Arirang)", "도라지타령 (Doraji Taryeong)" — Kore xalq mahnıları: daegeum, gayageum, janggu
+ let studyOn=false,duckWatch=null,ctx=null,master=null,duckG=null,bus=null,timer=null,next=0,on=false,noise=null,waves=null,pass=0,song=null,fi=0,lastSong=-1;
+ const E=0.42,S16=E/2;// Saranı: səkkizlik 0,42 san
+ const BAR=6;
  const N=m=>440*Math.pow(2,(m-69)/12);
  const Fs=66,G4=67,A4=69,B4=71,R=null;
  const UP={66:67,67:69,69:71,71:73};// trel/bəzək üçün üst qonşu nota
@@ -708,13 +952,76 @@ const BGM=(()=>{
   b0:[[A4,2],[A4,4]],b2:[[A4,3],[B4,1],[A4,2]],b3:[[G4,4,'t'],[Fs,2]],b6:[[Fs,2],[G4,4]],
   c2:[[A4,2],[A4,2],[G4,2]],r:[[R,6]]};
  M.a8=M.a2;M.b1=M.a2;M.b4=M.a5;M.b5=M.a6;M.b7=M.a2;M.b8=M.b2;M.b9=M.b3;M.b10=M.a11;M.b11=M.a12;M.c1=M.a7;M.c3=M.b2;M.c4=M.b3;M.c5=M.b2;M.c6=M.b3;M.c7=M.b2;M.c8=M.b3;M.c9=M.a11;M.c10=M.a12;
- const A=['a1','a2','a3','a4','a5','a6','a7','a8','a9','a10','a11','a12'];
- const B=['b0','b1','b2','b3','b4','b5','b6','b7','b8','b9','b10','b11'];
- const C=['c1','c2','c3','c4','c5','c6','c7','c8','c9','c10'];
- const FORM=[...A,...A,...B,...B,...C,'r','r','r','r'];
+ const SA=['a1','a2','a3','a4','a5','a6','a7','a8','a9','a10','a11','a12'];
+ const SB=['b0','b1','b2','b3','b4','b5','b6','b7','b8','b9','b10','b11'];
+ const SC=['c1','c2','c3','c4','c5','c6','c7','c8','c9','c10'];
+ const FORM=[...SA,...SA,...SB,...SB,...SC,'r','r','r','r'];
  // burdon: notaya görə Re, Mi və ya Fa# üzərində
  const CH={69:[38,45,50],67:[40,47,52],66:[42,49,54],71:[43,50,55]};
  let lead='balaban',prevM=null;
+ const G=[43,50,55],C=[36,43,48],D=[38,45,50],Bm=[35,42,47],Ems=[40,47,52];
+ // --- 3) 아리랑 (3/4, birim = sekizlik) — kaynak: geleneksel bonjo Arirang, Sol majör pentatonik ---
+ const T3=2/3;
+ const AM={
+  1:[[62,3],[64,1],[62,1],[64,1]],
+  2:[[67,3],[69,1],[67,1],[69,1]],
+  3:[[71,2],[69,T3],[71,T3],[69,T3],[67,1],[64,1]],
+  6:[[71,1],[69,1],[67,1],[64,1],[62,1],[64,1]],
+  7:[[67,3],[69,1],[67,2]],
+  8:[[67,6]],
+  9:[[74,4],[74,2]],
+  10:[[74,2],[71,2],[69,2]],
+  0:[[R,6]]};
+ AM[4]=AM[1];AM[5]=AM[2];AM[11]=AM[3];AM[12]=AM[1];AM[13]=AM[2];AM[14]=AM[6];AM[15]=AM[7];AM[16]=AM[8];
+ // --- 4) 밀양아리랑 (9/8 세마치, birim = sekizlik) — kaynak: 김경호·신인자 창, 서정매 채보 notası ---
+ const MM={
+  1:[[74,1],[74,2],[72,1],[74,1],[72,1],[69,3]],
+  3:[[74,3],[72,1],[74,1],[72,1],[69,1],[67,1],[69,1]],
+  4:[[72,3],[72,1],[74,1],[72,1],[69,3]],
+  5:[[69,1],[69,2],[67,2],[65,1],[62,1],[65,2]],
+  6:[[69,1],[69,2],[67,2],[72,1],[69,2],[67,1]],
+  7:[[65,3],[65,1],[67,1],[65,1],[62,2],[60,1]],
+  8:[[62,3],[62,2],[65,1],[62,2],[R,1]],
+  9:[[62,2],[60,1],[62,2],[64,1],[62,3]],
+  11:[[74,1],[74,2],[72,1],[74,1],[72,1],[69,1],[67,1],[69,1]],
+  13:[[69,3],[67,2],[65,1],[62,1],[65,2]],
+  14:[[69,3],[67,2],[72,1],[69,2],[67,1]],
+  0:[[R,9]]};
+ MM[2]=MM[1];MM[10]=MM[9];MM[12]=MM[4];MM[15]=MM[7];MM[16]=MM[8];
+ const Dmk=[38,45,50],Fk=[41,48,53],Ck=[36,43,48];
+ // --- 7) 도라지타령 (경기민요, 세마치 9/8, birim = sekizlik) ---
+ const TM={
+  1:[[69,3],[69,3],[69,3]],
+  2:[[69,3],[69,2],[67,1],[65,3]],
+  3:[[72,3],[72,3],[74,2],[72,1]],
+  5:[[67,2],[69,1],[69,3],[69,3]],
+  6:[[67,2],[69,1],[67,2],[65,1],[62,1],[60,2]],
+  7:[[62,3],[65,3],[65,2],[62,1]],
+  8:[[60,3],[60,3],[R,3]],
+  9:[[62,3],[62,2],[65,1],[60,3]],
+  11:[[65,3],[65,3],[65,2],[67,1]],
+  12:[[65,3],[65,3],[67,3]],
+  15:[[72,2],[72,1],[72,3],[74,2],[72,1]],
+  19:[[62,3],[65,3],[62,3]],
+  0:[[R,9]]};
+ TM[4]=TM[2];TM[10]=TM[9];TM[13]=TM[1];TM[14]=TM[2];TM[16]=TM[2];TM[17]=TM[5];TM[18]=TM[6];TM[20]=TM[8];
+ const SONGS=[
+  {name:'sarani'},
+  {name:'arirang',kit:'ko',u:.42,bar:6,M:AM,scale:[67,69,71,74,76],
+   CH:{1:G,2:G,3:G,4:D,5:G,6:Ems,7:C,8:G,9:Bm,10:D,11:G,12:D,13:G,14:Ems,15:C,16:G,0:G},
+   FORM:[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,0],
+   perc(t,u){kung(t,.09);deok(t,.02);deok(t+2*u,.018);kung(t+3*u,.06);deok(t+4*u,.016);if(Math.random()<.5)deok(t+5*u,.012)}},
+  {name:'miryang',kit:'ko',u:.28,bar:9,M:MM,scale:[62,65,67,69,72,74],
+   CH:{1:Dmk,2:Dmk,3:Dmk,4:Fk,5:Dmk,6:Ck,7:Fk,8:Dmk,9:Dmk,10:Dmk,11:Dmk,12:Fk,13:Dmk,14:Ck,15:Fk,16:Dmk,0:Dmk},
+   FORM:[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,0],
+   perc(t,u){kung(t,.08);deok(t,.018);deok(t+2*u,.014);kung(t+3*u,.05);deok(t+4*u,.016);kung(t+6*u,.05);deok(t+7*u,.016);if(Math.random()<.5)deok(t+8*u,.011)}},
+  {name:'doraji',kit:'ko',u:.26,bar:9,M:TM,scale:[60,62,65,67,69,72],
+   CH:{1:Fk,2:Fk,3:Ck,4:Fk,5:Fk,6:Ck,7:Dmk,8:Ck,9:Dmk,10:Dmk,11:Fk,12:Fk,13:Fk,14:Fk,15:Ck,16:Fk,17:Fk,18:Ck,19:Dmk,20:Ck,0:Fk},
+   FORM:[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,0],
+   perc(t,u){kung(t,.08);deok(t,.018);deok(t+2*u,.014);kung(t+3*u,.05);deok(t+4*u,.016);kung(t+6*u,.05);deok(t+7*u,.016);if(Math.random()<.5)deok(t+8*u,.011)}}
+ ];
+ function pick(){let i;do i=Math.floor(Math.random()*SONGS.length);while(i===lastSong&&SONGS.length>1);lastSong=i;song=SONGS[i];fi=0;pass++;
+  const nm=song.name,d=ctx?Math.max(0,(next-ctx.currentTime)*1000):0;setTimeout(()=>{if(song&&song.name===nm)try{npShow(nm)}catch(e){}},d)}
  function reverb(){const len=ctx.sampleRate*3.5,b=ctx.createBuffer(2,len,ctx.sampleRate);for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2.2)}const r=ctx.createConvolver();r.buffer=b;return r}
  function init(){
   ctx=new (window.AudioContext||window.webkitAudioContext)();
@@ -778,10 +1085,36 @@ const BGM=(()=>{
   g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+.5);o.connect(g);g.connect(bus);o.start(t);o.stop(t+.55)}
  function tek(t,v=.02){const n=ctx.createBufferSource(),f=ctx.createBiquadFilter(),g=ctx.createGain();n.buffer=noise;f.type='bandpass';f.frequency.value=3000;f.Q.value=1.3;
   g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+.07);n.connect(f);f.connect(g);g.connect(bus);n.start(t);n.stop(t+.09)}
- function schedule(){
-  while(next<ctx.currentTime+1.6){
-   const pos=step%BAR,bar=Math.floor(step/BAR),fi=bar%FORM.length,id=FORM[fi],t=next,notes=M[id];
-   if(fi===0&&pos===0){pass++;lead=pass%2?'balaban':'kamanca'}
+ // daegeum: derin nefesli bambu flüt, geniş vibrato ve aşağıdan kayarak giriş (sigimsae)
+ function daegeum(m,t,dur,v=.05){
+  const o=ctx.createOscillator(),o2=ctx.createOscillator(),g=ctx.createGain(),lfo=ctx.createOscillator(),lg=ctx.createGain();
+  o.type='sine';o2.type='triangle';o.frequency.value=N(m);o2.frequency.value=N(m);lfo.frequency.value=5.2;
+  lg.gain.setValueAtTime(0,t);lg.gain.linearRampToValueAtTime(4,t+Math.min(.3,dur*.4));lg.gain.linearRampToValueAtTime(14,t+Math.max(.35,dur*.9));lfo.connect(lg);lg.connect(o.detune);lg.connect(o2.detune);
+  o.detune.setValueAtTime(-70,t);o.detune.linearRampToValueAtTime(0,t+.14);o2.detune.setValueAtTime(-70,t);o2.detune.linearRampToValueAtTime(0,t+.14);
+  const g2=ctx.createGain();g2.gain.value=.3;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.1);g.gain.setValueAtTime(v,t+Math.max(.12,dur-.15));g.gain.linearRampToValueAtTime(0,t+dur+.2);
+  const n=ctx.createBufferSource(),bp=ctx.createBiquadFilter(),ng=ctx.createGain();n.buffer=noise;n.loop=true;bp.type='bandpass';bp.frequency.value=N(m)*1.5;bp.Q.value=1.6;ng.gain.value=.018;
+  o.connect(g);o2.connect(g2);g2.connect(g);n.connect(bp);bp.connect(ng);ng.connect(g);g.connect(bus);
+  [o,o2,lfo,n].forEach(x=>{x.start(t);x.stop(t+dur+.3)});
+ }
+ // gayageum: yumuşak çekilen ipek tel; sonunda hafif titreşim (nonghyeon)
+ function gayageum(m,t,v=.06,len=1.6){
+  const o=ctx.createOscillator(),o2=ctx.createOscillator(),g=ctx.createGain(),f=ctx.createBiquadFilter(),g2=ctx.createGain();
+  o.type='triangle';o2.type='sine';o.frequency.value=N(m);o2.frequency.value=N(m)*2;g2.gain.value=.25;
+  [o,o2].forEach(x=>{x.detune.setValueAtTime(0,t+.18);x.detune.linearRampToValueAtTime(35,t+.4);x.detune.linearRampToValueAtTime(-10,t+.62);x.detune.linearRampToValueAtTime(0,t+.8)});
+  f.type='lowpass';f.frequency.setValueAtTime(3000,t);f.frequency.exponentialRampToValueAtTime(700,t+.6);
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.005);g.gain.exponentialRampToValueAtTime(.0006,t+len);
+  o.connect(f);o2.connect(g2);g2.connect(f);f.connect(g);g.connect(bus);o.start(t);o2.start(t);o.stop(t+len+.1);o2.stop(t+len+.1)}
+ // janggu: kung (sol, derin) ve deok (sağ, çubuk)
+ function kung(t,v=.1){const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(120,t);o.frequency.exponentialRampToValueAtTime(70,t+.3);
+  g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+.5);o.connect(g);g.connect(bus);o.start(t);o.stop(t+.55)}
+ function deok(t,v=.02){const n=ctx.createBufferSource(),f=ctx.createBiquadFilter(),g=ctx.createGain();n.buffer=noise;f.type='bandpass';f.frequency.value=1800;f.Q.value=2.2;
+  g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+.06);n.connect(f);f.connect(g);g.connect(bus);n.start(t);n.stop(t+.08)}
+ // Saranı: bir ölçüyü (3/8 = 6 on altılıq) planla
+ function saraniBar(t0){
+  for(let k=0;k<BAR;k++){
+   const pos=k,id=FORM[fi],t=t0+k*S16,notes=M[id];
+   if(fi===0&&pos===0)lead=pass%2?'balaban':'kamanca';
    const first=(notes.find(n=>n[0]!==null)||[66])[0],ch=CH[first];
    if(pos===0)pad(ch,t,S16*BAR);
    const play=id!=='r';
@@ -797,13 +1130,29 @@ const BGM=(()=>{
      else L(m,st,dur*.97,v,o==='g'?m-2:(prevM!==null&&Math.abs(prevM-m)<=2&&Math.random()<.4?prevM:null));
      if(l>=6)qanun(m+12,t+E,.016);
      prevM=m}break}acc+=l}
-   step++;next+=S16;
+  }
+ }
+ function schedule(){
+  if(!song)pick();
+  while(next<ctx.currentTime+1.6){
+   const s=song;
+   if(s.name==='sarani'){saraniBar(next);next+=S16*BAR;fi++;if(fi>=FORM.length)pick();continue}
+   const id=s.FORM[fi],t=next,u=s.u,bd=s.bar*u,ch=s.CH[id]||s.CH[0],lead=pass%2?'a':'b';
+   pad(ch,t,bd);
+   if(id)s.perc(t,u);
+   // arpej: gayageum
+   for(let p=1;p<s.bar;p+=2)if(Math.random()<.55){const sc=s.scale;gayageum(sc[Math.random()*sc.length|0]+12,t+p*u,.018,1.1)}
+   // melodi: daegeum / gayageum
+   let acc=0;for(const[m,l]of s.M[id]){const tt=t+acc*u,dur=l*u;
+    if(m!==null){if(lead==='a'){daegeum(m,tt,dur*.97,.04);if(l>=3)gayageum(m-12,tt,.024)}else{gayageum(m,tt,.055,Math.max(1.2,dur*1.2));if(l>=3)daegeum(m-12,tt,dur*.9,.022)}}
+    acc+=l}
+   next+=bd;fi++;if(fi>=s.FORM.length)pick();
   }
  }
  function vol(){return (S.vol/100)*.8}
  return{
-  start(){if(!S.music)return;try{if(!ctx)init();ctx.resume();if(on)return;on=true;startWaves();next=ctx.currentTime+.1;schedule();timer=setInterval(schedule,300);
-   master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setValueAtTime(master.gain.value,ctx.currentTime);master.gain.linearRampToValueAtTime(vol(),ctx.currentTime+3)}catch(e){}},
+  start(fast){if(!S.music)return;try{if(!ctx)init();ctx.resume();if(on)return;on=true;startWaves();next=ctx.currentTime+.1;schedule();try{npShow(song&&song.name)}catch(e){}timer=setInterval(schedule,300);
+   master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setValueAtTime(master.gain.value,ctx.currentTime);master.gain.linearRampToValueAtTime(vol(),ctx.currentTime+(fast?.6:3))}catch(e){}},
   stop(){if(!ctx||!on)return;on=false;clearInterval(timer);master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setValueAtTime(master.gain.value,ctx.currentTime);master.gain.linearRampToValueAtTime(0,ctx.currentTime+.8)},
   setVol(){if(ctx&&on){master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setTargetAtTime(vol(),ctx.currentTime,.1)}},
   // ses/okuma sırasında müziği yumuşakça kıs, bitince yavaşça geri aç; iOS'ta bitiş olayı gelmezse kendisi fark eder
@@ -825,17 +1174,56 @@ const BGM=(()=>{
    else{pl(69,t0,.16,.5,2600,false);pl(64,t0+.17,.17,.9,1800,false);
     const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(110,t0+.17);o.frequency.exponentialRampToValueAtTime(55,t0+.4);g.gain.setValueAtTime(.18,t0+.17);g.gain.exponentialRampToValueAtTime(.001,t0+.45);o.connect(g);g.connect(out);o.start(t0+.17);o.stop(t0+.5)}
   }catch(e){}},
-  pause(){if(ctx)ctx.suspend()},resume(){if(ctx&&on)ctx.resume()}
+  pause(){if(ctx)ctx.suspend()},resume(){if(ctx&&on)ctx.resume()},
+  // kullanıcı kontrolleri: çal/duraklat, sonraki türkü
+  playing(){return on},cur(){return song&&song.name},
+  toggle(){if(on){this.stop();try{npShow(song&&song.name)}catch(e){}}else{S.music=true;save();this.start(true)}return on},
+  skip(){try{if(!ctx)init();if(on){const t=ctx.currentTime,old=bus;old.gain.cancelScheduledValues(t);old.gain.setValueAtTime(old.gain.value,t);old.gain.linearRampToValueAtTime(0,t+.35);setTimeout(()=>{try{old.disconnect()}catch(e){}},1500);
+    bus=ctx.createGain();bus.connect(duckG);next=t+.45;pick();schedule()}else{pick();this.start(true)}}catch(e){}}
  };
 })();
-$('bMusic').onclick=()=>{S.music=!S.music;save();renderSettings();S.music?BGM.start():BGM.stop()};
+$('bMusic').onclick=()=>{S.music=!S.music;save();renderSettings();if(S.music)BGM.start();else{BGM.stop();npShow(null)}};
 $('vol').addEventListener('input',e=>{S.vol=+e.target.value;save();BGM.setVol()});
 document.addEventListener('visibilitychange',()=>{document.hidden?BGM.pause():BGM.resume()});
-function voiceBusy(){try{return speechSynthesis.speaking||(!GTA.paused&&!GTA.ended)||(typeof GDA!=='undefined'&&!GDA.paused&&!GDA.ended)}catch(err){return false}}
+function voiceBusy(){try{return speechSynthesis.speaking||(!GTcur.paused&&!GTcur.ended)||(typeof GDA!=='undefined'&&!GDA.paused&&!GDA.ended)}catch(err){return false}}
 document.addEventListener('pointerdown',()=>setTimeout(()=>BGM.wake(),1500),{capture:true});
 setInterval(()=>BGM.wake(),2500);
 
-// ---------- hoş geldin ----------
+// ---------- şu an çalan türkü (küçük durum çubuğu) ----------
+const NP={sarani:["Apardı selər Saranı","Apardı selər Saranı",'az'],
+ arirang:["Arirang (아리랑)","아리랑",'ko'],miryang:["Miryang Arirang (밀양아리랑)","밀양아리랑",'ko'],doraji:["Doraji Taryeong (도라지타령)","도라지타령",'ko']};
+const songOrg=(d,ko)=>d[2]==='az'?(ko?'아제르바이잔 민요':'Azərbaycan xalq mahnısı'):(ko?'한국 민요':'Koreya xalq mahnısı');
+let npCur=null;
+function npShow(n){npCur=n;const e=$('nowPlay');if(!e)return;const d=n&&NP[n];if(!d||!S.music){e.classList.remove('on');if(!$('mSong').hidden)$('mSong').hidden=true;return}
+ const ko=S.lang==='ko',org=songOrg(d,ko),pl=BGM.playing();
+ e.innerHTML=`<i aria-hidden="true">${pl?'♪':'❚❚'}</i><b>${esc(ko?d[1]:d[0])}</b><small>· ${esc(org)}</small>`;e.classList.add('on');e.classList.toggle('paused',!pl);
+ e.setAttribute('aria-label',(ko?'곡 정보 보기: ':'Mahnı haqqında: ')+(ko?d[1]:d[0]));
+ if(!$('mSong').hidden)renderSong()}
+// mahnı izahları (öz sözlərimizlə)
+const SONG_INFO={
+ sarani:{az:"Azərbaycanın ən çox sevilən xalq mahnılarından biri. Sel sularına qapılan Sara adlı gənc qızdan bəhs edən kədərli bir sevgi mahnısıdır. Burada balaban, kamança və tarla, Xəzər dalğalarının səsi ilə çalınır.",
+  ko:"아제르바이잔에서 가장 사랑받는 민요 중 하나예요. 불어난 강물에 휩쓸려 간 사라라는 젊은 여인을 그리는 슬픈 사랑 노래예요. 여기서는 발라반·카만차·타르와 카스피해 파도 소리로 연주해요."},
+ arirang:{az:"Koreyanın ən məşhur xalq mahnısı; ona 'qeyri-rəsmi milli himn' də deyirlər. Yüzlərlə bölgə variantı var və 2012-ci ildə UNESCO-nun Qeyri-maddi Mədəni İrs siyahısına daxil edilib. Bu, Seul bölgəsinin 'bonjo' Arirangıdır.",
+  ko:"한국을 대표하는 민요로 '비공식 국가'라고도 불려요. 지역마다 수많은 아리랑이 있고, 2012년 유네스코 인류무형문화유산에 올랐어요. 이 곡은 서울·경기 지역의 본조 아리랑이에요."},
+ miryang:{az:"Jeongseon və Jindo Arirangları ilə birlikdə Koreyanın 'üç böyük Arirangı'ndan biri. Gyeongsang bölgəsindəki Miryang şəhərinin sürətli və şən mahnısıdır (9/8 semachi ritmi).",
+  ko:"정선·진도 아리랑과 함께 3대 아리랑으로 꼽혀요. 경상도 밀양의 노래로, 경쾌한 세마치장단 곡이에요."},
+ doraji:{az:"Gyeonggi bölgəsinin xalq mahnısı. Dağda doraji (zəngçiçəyi kökü) yığmağı təsvir edir. Şimali və Cənubi Koreyada, həmçinin Çin və Yaponiyada çox sevilir.",
+  ko:"경기민요예요. 깊은 산에서 도라지를 캐는 모습을 노래하고, 남북한은 물론 중국·일본에서도 널리 사랑받아요."}};
+const IC_PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',IC_PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5.5" width="4" height="13" rx="1.3" fill="currentColor"/><rect x="13.5" y="5.5" width="4" height="13" rx="1.3" fill="currentColor"/></svg>',
+ IC_NEXT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6v12l8.5-6z" fill="currentColor"/><path d="M12 6v12l8.5-6z" fill="currentColor" opacity=".55"/></svg>';
+function renderSong(){const n=npCur||BGM.cur(),d=NP[n],I=SONG_INFO[n];if(!d||!I)return;const ko=S.lang==='ko',pl=BGM.playing();
+ $('sgNow').textContent=pl?(ko?'지금 나오는 곡':'İndi çalır'):(ko?'일시정지됨':'Dayandırılıb');
+ $('sgTitle').textContent=ko?d[1]:d[0];$('sgOrg').textContent=songOrg(d,ko);
+ $('sgDesc').textContent=ko?I.ko:I.az;
+ $('sgPlay').innerHTML=pl?IC_PAUSE:IC_PLAY;$('sgPlay').setAttribute('aria-label',pl?(ko?'일시정지':'Dayandır'):(ko?'재생':'Çal'));$('sgNext').innerHTML=IC_NEXT;$('sgNext').setAttribute('aria-label',ko?'다음 곡':'Növbəti mahnı');
+
+ $('sgClose').textContent=ko?'닫기':'Bağla'}
+function openSong(){renderSong();$('mSong').hidden=false;$('mSong').querySelector('.box').scrollTop=0}
+$('nowPlay').addEventListener('click',openSong);
+$('sgPlay').onclick=()=>{BGM.toggle();renderSettings&&renderSettings();npShow(BGM.cur());renderSong()};
+$('sgNext').onclick=()=>{BGM.skip();setTimeout(()=>{npShow(BGM.cur());renderSong()},500)};
+$('sgClose').onclick=()=>{$('mSong').hidden=true};
+$('mSong').addEventListener('click',e=>{if(e.target.id==='mSong')$('mSong').hidden=true});
 // ---------- 덩이 응원 말풍선 ----------
 const CHEERS=[["오늘도 한 걸음!", "Bu gün də bir addım!"], ["TOPIK 합격을 응원해요!", "TOPIK-də uğurlar arzulayıram!"], ["천천히 해도 괜찮아요.", "Yavaş getmək də olar."], ["할 수 있어요!", "Bacararsan!"], ["꾸준함이 실력이에요.", "Davamlılıq ən böyük güçdür."], ["틀려도 괜찮아요. 다시 하면 돼요!", "Səhv etmək problem deyil, yenidən sına!"], ["오늘은 단어 10개, 어때요?", "Bu gün 10 sözə nə deyirsən?"], ["시험 잘 볼 거예요!", "İmtahanın çox yaxşı keçəcək!"], ["어제보다 오늘 더 잘하고 있어요.", "Bu gün dünənkindən daha yaxşısan."], ["한국어 실력이 쑥쑥 자라고 있어요!", "Koreya dilin sürətlə böyüyür!"], ["파이팅!", "Haydı, sən bacararsan!"], ["조금씩, 매일매일.", "Az-az, hər gün."], ["포기하지 마세요!", "Təslim olma!"], ["잠깐 쉬어도 괜찮아요.", "Bir az fasilə vermək də yaxşıdır."], ["열심히 하는 모습이 멋져요!", "Bu qədər çalışmağın əladır!"], ["시험 날까지 같이 가요!", "İmtahan gününə qədər birlikdəyik!"], ["단어 하나가 모여 문장이 돼요.", "Sözlər birləşib cümlə olur."], ["오늘의 노력이 내일의 합격!", "Bu günün zəhməti, sabahın uğurudur!"], ["{N}도 같이 공부할게요!", "{N} də səninlə oxuyur!"], ["물 한 잔 마시고 시작해요!", "Bir stəkan su iç, sonra başlayaq!"]];
 const TAPS=[["히히, 간지러워요!", "Hihi, qıdıqlanıram!", "laugh"], ["불렀어요?", "Məni çağırdın?", "jump"], ["같이 공부할까요?", "Birlikdə oxuyaq?", "bounce"], ["{N} 여기 있어요!", "{N} buradadır!", "wiggle"], ["오늘 기분 어때요?", "Bu gün necəsən?", "squish"], ["한 문제만 더 풀어요!", "Bir sual də həll edək!", "excited"], ["우와, 반가워요!", "Vay, səni görməyimə şadam!", "spin"], ["공부할수록 저도 자라요!", "Sən oxuduqca mən də böyüyürəm!", "jump"], ["데굴데굴~ 구르기 보여 줄게요!", "Bax, sənə mayallaq aşıram!", "roll"], ["콧수염 멋있죠?", "Bığım yaraşıqlı deyil?", "laugh"]];
@@ -885,9 +1273,18 @@ function cheer(tap,line){
 $('cheer').addEventListener('click',e=>{e.stopPropagation();cheer(true)});
 setInterval(()=>{if(!document.hidden&&!$('cheer').classList.contains('show'))cheer()},10000);
 
-$('bMsg').onclick=()=>{$('nameIn').value=S.name;$('mWel').hidden=false};
-$('bWel').onclick=()=>{const n=$('nameIn').value.trim();if(n&&n!==S.name)nameIntro=true;if(n)S.name=n;save();$('mWel').hidden=true;renderHome();
- setTimeout(()=>cheer(),400)};
+// ---------- isim etiketi + isim değiştirme ----------
+function renderNameTag(){const b=$('nameTag');if(!b)return;$('cName').textContent=PN();b.classList.toggle('new',!S.named);$('ntHint').textContent=t('nmHint');b.setAttribute('aria-label',t('nmEdit')+': '+PN())}
+function openName(){const m=$('mName');m.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));$('nmIn').value=S.name;$('nmIn').placeholder='덩이';$('nmArt').innerHTML=art();
+ $('cheer').classList.remove('show');m.hidden=false;setTimeout(()=>{try{$('nmIn').focus({preventScroll:true})}catch(e){}},80)}
+function saveName(){const n=$('nmIn').value.trim().slice(0,14),changed=n!==S.name;S.name=n;S.named=true;save();$('mName').hidden=true;renderHome();
+ if(changed)nameIntro=!!n;setTimeout(()=>cheer(),350)}
+$('nmOk').onclick=saveName;$('nmNo').onclick=()=>{$('mName').hidden=true};
+$('nmIn').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();saveName()}});
+$('mName').addEventListener('click',e=>{if(e.target.id==='mName')$('mName').hidden=true});
+// ---------- hoş geldin ----------
+$('bMsg').onclick=()=>{$('mWel').hidden=false};
+$('bWel').onclick=()=>{$('mWel').hidden=true;renderHome();setTimeout(()=>cheer(),400)};
 
 // ---------- ses (kadın sesi öncelikli) ----------
 let voice=null,KOV=[],maleReal=null;
@@ -914,6 +1311,13 @@ try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice;setTimeout(pickVoice,8
 // Google Çeviri sesi (internet gerekir; olmazsa cihaz sesine döner)
 const GTA=new Audio();GTA.preload='auto';try{GTA.referrerPolicy='no-referrer';GTA.crossOrigin=null}catch(e){}
 let gtUnlocked=false;
+// Google ses önbelleği: sıradaki sesleri önceden indir, dokununca hemen çal
+const GTC=new Map();let GTcur=GTA;
+const gtSrc=t=>'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ko&q='+encodeURIComponent(String(t).slice(0,190));
+function gtPre(list,max){try{if(S.voice!=='gt'||navigator.onLine===false)return;
+ [...new Set((list||[]).filter(Boolean).map(String))].slice(0,max||14).forEach((t,i)=>{const src=gtSrc(t);if(GTC.has(src)){const a=GTC.get(src);GTC.delete(src);GTC.set(src,a);return}
+  const a=new Audio();a.preload='auto';try{a.referrerPolicy='no-referrer'}catch(e){}GTC.set(src,a);setTimeout(()=>{if(GTC.get(src)!==a)return;a.src=src;try{a.load()}catch(e){}},i*60);
+  while(GTC.size>90){const k=GTC.keys().next().value,o=GTC.get(k);if(o===GTcur)break;GTC.delete(k);try{o.removeAttribute('src');o.load()}catch(e){}}})}catch(e){}}
 const SILENT=(()=>{const n=800,b=new ArrayBuffer(44+n),d=new DataView(b),w=(o,t)=>{for(let k=0;k<t.length;k++)d.setUint8(o+k,t.charCodeAt(k))};
  w(0,'RIFF');d.setUint32(4,36+n,true);w(8,'WAVE');w(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,8000,true);d.setUint32(28,8000,true);d.setUint16(32,1,true);d.setUint16(34,8,true);w(36,'data');d.setUint32(40,n,true);for(let k=0;k<n;k++)d.setUint8(44+k,128);
  return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))})();
@@ -927,25 +1331,29 @@ document.addEventListener('pointerdown',()=>ttsWarmUp(),{capture:true,once:true}
 let sayBtn=null,sayPoll=null;
 function sayOn(btn){if(sayBtn)sayBtn.classList.remove('on');sayBtn=btn;btn.classList.add('on');clearInterval(sayPoll);const t0=performance.now();
  sayPoll=setInterval(()=>{const el=performance.now()-t0;if(el>8000||(el>700&&!voiceBusy())){clearInterval(sayPoll);btn.classList.remove('on');if(sayBtn===btn)sayBtn=null}},150)}
-document.addEventListener('click',e=>{const b=e.target.closest('.say');if(b)sayOn(b)},true);
+document.addEventListener('click',e=>{const b=e.target.closest('.say,.hbigsay,.haud,.hmR');if(b&&!b.disabled)sayOn(b)},true);
 let ttsT=null;function ttsWait(on){clearTimeout(ttsT);document.body.classList.toggle('tts-wait',on);if(on)ttsT=setTimeout(()=>document.body.classList.remove('tts-wait'),2500)}
 function speakDevice(text,male){
- if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='ko-KR';
+ const busy=speechSynthesis.speaking||speechSynthesis.pending;if(busy)speechSynthesis.cancel();try{if(speechSynthesis.paused)speechSynthesis.resume()}catch(e){}const u=new SpeechSynthesisUtterance(text);u.lang='ko-KR';
  const v=male?(maleReal||voice):voice;if(v)u.voice=v;
  const r=+S.rate||1;u.rate=r;
  u.pitch=male?(maleReal?1:.65):S.voice==='low1'?.8:S.voice==='low2'?.62:(v&&FEMALE.test(v.name)||S.voice)?1:1.15;
- window.__utt=u;BGM.duck(true);ttsWait(true);u.onstart=()=>ttsWait(false);u.onend=u.onerror=()=>{if(window.__utt===u)window.__utt=null;ttsWait(false);BGM.duck(false)};speechSynthesis.speak(u)}
+ window.__utt=u;BGM.duck(true);ttsWait(true);u.onstart=()=>ttsWait(false);u.onend=u.onerror=()=>{if(window.__utt===u)window.__utt=null;ttsWait(false);BGM.duck(false)};
+ if(busy)setTimeout(()=>{if(window.__utt===u)speechSynthesis.speak(u)},60);else speechSynthesis.speak(u)}
 function speakGT(text){
  try{if(speechSynthesis.speaking)speechSynthesis.cancel()}catch(e){}
- let done=false;const fail=()=>{if(done)return;done=true;BGM.duck(false);try{speakDevice(text,false)}catch(e){}};
- GTA.onended=()=>{done=true;BGM.duck(false)};GTA.onerror=fail;
- const src='https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ko&q='+encodeURIComponent(text.slice(0,190));
- if(GTA.src===src&&GTA.readyState>=2){try{GTA.currentTime=0}catch(e){}}else GTA.src=src;
- const r=+S.rate||1;try{GTA.preservesPitch=true;GTA.playbackRate=Math.max(.35,r)}catch(e){}
- BGM.duck(true);const p=GTA.play();if(p&&p.catch)p.catch(fail)}
+ const src=gtSrc(text),r=+S.rate||1;let done=false;
+ const fail=()=>{if(done)return;done=true;BGM.duck(false);try{speakDevice(text,false)}catch(e){}};
+ const playOn=(a,onFail)=>{GTcur=a;a.onended=()=>{done=true;BGM.duck(false)};a.onerror=onFail;
+  try{a.preservesPitch=true;a.playbackRate=Math.max(.35,r)}catch(e){}try{a.currentTime=0}catch(e){}
+  BGM.duck(true);const p=a.play();if(p&&p.catch)p.catch(onFail)};
+ const pre=GTC.get(src);
+ // önceden indirilmiş ses varsa onu çal (iOS engellerse normal yola dön)
+ if(pre&&pre.readyState>=2&&!pre.error){playOn(pre,()=>{if(done)return;pre.onerror=null;GTA.src=src;playOn(GTA,fail)});return}
+ if(GTA.src!==src||GTA.readyState<2)GTA.src=src;playOn(GTA,fail)}
 function speak(text,force){
  if(!S.auto&&!force)return;lastSpeak=performance.now();
- try{try{GTA.pause()}catch(e){}
+ try{try{GTA.pause();if(GTcur!==GTA)GTcur.pause()}catch(e){}
   if(S.voice==='gt'&&navigator.onLine!==false)speakGT(text);else speakDevice(text,S.voice==='male')}catch(e){}
 }
 
@@ -973,7 +1381,7 @@ if(standalone)$('a2hs').hidden=true;
 // ---------- başlat ----------
 S.level=Math.max(S.level,levelOf(S.xp));
 applyLang();
-$('nameIn').value=S.name;
+
 $('iScene').innerHTML=sceneSVG();$('iMascot').innerHTML=art();
 /* ── 오프닝 안내 (덩이의 소개) ── */
 const GD={"az": {"ui": {"skip": "Ötür ›", "tap": "toxun ›", "start": "Başla! 🌱", "l1": "başlanğıc", "l2": "orta", "l3": "yüksək", "soon": "tezliklə!", "sun": "gün · günəş"}, "s": [["hello", "Hamıya salam! <b>덩어리숲</b>-a xoş gəlmisiniz!", "jump"], ["wonju", "<b>덩어리숲</b> Azərbaycanda Koreya dilini öyrənən hər kəs üçün <b>Wonju</b> tərəfindən yaradılmış Koreya dili öyrənmə tətbiqidir.", "wave"], ["roof", "<b>Koreya dili öyrənmə yolunuzda ehtiyac duya biləcəyiniz hər şey bir dam altında!</b> Bu şüarla yola çıxaraq tətbiqimizdəki məzmunu müxtəlif öyrənmə məqsədlərinə görə bölmələrə ayırdıq.", "squish"], ["levels", "Koreya dilini yeni öyrənməyə başlayanlar və hobbi kimi öyrənənlər üçün <b>A1-A2, B1-B2</b> və <b>C1-C2</b> səviyyələrində söz məşqləri hazırladıq. (C1-C2 tezliklə!)", "bounce"], ["topik", "TOPIK imtahanına hazırlaşanlar, Koreyada oxumaq və ya işləmək istəyənlər üçün isə <b>TOPIK I (1-2급)</b> və <b>TOPIK II (3-6급)</b> söz bölmələrini yaratdıq.", "jump"], ["hanja", "Həmçinin TOPIK II-də 5-ci və 6-cı səviyyələrə çatmaq istəyənlər üçün <b>Hanca (한자)</b> məşqlərinə də yer verdik.", "wiggle"], ["grow", "Üstəlik, məzmunumuz <b>daim yenilənir</b> və hər gün təkmilləşir.", "spin"], ["all", "Koreya dilini öyrənmək üçün ehtiyac duya biləcəyiniz belə geniş məzmunu əvvəllər bir yerdə görmüşdünüzmü?", "wave"], ["end", "İndi kəşf etmə növbəsi sizdədir! Koreya dili öyrənmə yolunuzda yeni yol yoldaşınız: <b>덩어리숲</b>!", "spin"]]}, "ko": {"ui": {"skip": "건너뛰기 ›", "tap": "터치 ›", "start": "시작! 🌱", "l1": "입문", "l2": "중급", "l3": "고급", "soon": "곧 출시!", "sun": "날 · 해"}, "s": [["hello", "여러분 안녕하세요. <b>덩어리숲</b>에 오신 것을 환영합니다.", "jump"], ["wonju", "<b>덩어리숲</b>은 아제르바이잔에 살면서 한국어 공부에 마음을 쏟는 모든 분들을 위해 제가 만든 한국어 학습 앱입니다.", "wave"], ["roof", "<b>한국어 공부 여정에 필요한 모든 것을 한곳에 넣었습니다.</b> 이 모토로 출발해서 앱의 내용을 학습 목적에 따라 나눴어요.", "squish"], ["levels", "한국어를 처음 시작하거나 취미로 배우는 분들을 위해 <b>A1, A2, B1, B2, C1, C2</b> 단어를 준비했습니다. (C1, C2는 곧 업데이트돼요!)", "bounce"], ["topik", "TOPIK을 준비하거나 한국에서 공부하고 일하고 싶은 분들을 위해 <b>TOPIK Ⅰ</b>과 <b>TOPIK Ⅱ</b> 단어를 만들었어요.", "jump"], ["hanja", "고급 한국어를 배우고 TOPIK Ⅱ 5, 6급을 목표로 하는 분들을 위해 <b>한자</b> 공부도 넣었습니다.", "wiggle"], ["grow", "게다가 내용은 계속 업데이트될 거고요. 날마다 저희가 개선하고 수정하고 있습니다.", "spin"], ["all", "한국어 공부에 필요한 이렇게 풍부한 내용을 한곳에서 보기가 쉽지 않거든요. 특히 아제르바이잔어로 된 자료는 많이 없을 거예요.", "wave"], ["end", "자, 이제 여러분이 한국어 탐험을 할 차례입니다. 한국어 여정의 친구가 되어 드리겠습니다. <b>덩어리숲!</b>", "spin"]]}};
