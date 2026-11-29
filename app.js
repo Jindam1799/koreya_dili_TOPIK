@@ -928,6 +928,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['2.15','2026-11-29',{az:["Windows kompüterdə səs düzəldi: avtomatik rejimdə birbaşa Google-un Koreya dili səsi çalır (qəribə və ya robot səsi yoxdur); başqa səs istəsən, Ayarlardan seçə bilərsən"],ko:['윈도우 PC 음성 개선: 자동 모드에서 Google 한국어 음성 파일을 바로 재생 (이상한 소리·로봇 음성 방지), 다른 음성은 설정에서 선택 가능']}],
  ['2.14','2026-11-29',{az:["ㅙ/ㅞ/ㅚ üçün də fərqləndirmə (yazılış) sualı çıxarıldı; eyni oxunan saitlər səs suallarında birlikdə çıxmır"],ko:['ㅙ/ㅞ/ㅚ 구별(철자 고르기) 문제도 제외 — 소리가 같은 모음은 이제 구별 문제 없음']}],
  ['2.13','2026-11-29',{az:["ㅐ/ㅔ üçün də fərqləndirmə (yazılış) sualı çıxarıldı; bu hərflər səs suallarında yenə birlikdə çıxmır"],ko:['ㅐ/ㅔ 구별(철자 고르기) 문제도 제외, 소리 문제 보기에 함께 나오지 않는 것은 유지']}],
  ['2.12','2026-11-29',{az:["Hangıl (A0) ekranlarında fon musiqisi artıq tamamilə bağlıdır; lobbiyə qayıdanda musiqi geri gəlir"],ko:['A0 한글 화면에서는 배경음악을 끔 (로비로 나오면 다시 재생)']}],
@@ -1322,11 +1323,13 @@ $('bWel').onclick=()=>{$('mWel').hidden=true;renderHome();setTimeout(()=>cheer()
 let voice=null,KOV=[],maleReal=null;
 const RATES=[[.4,'rSlow2'],[.65,'rSlow'],[1,'rNorm']];
 if(!RATES.some(([r])=>r===S.rate))S.rate=S.rate<.6?.4:S.rate<.8?.65:1;
+// doğal/kaliteli sesler önce (Windows'taki eski Microsoft Heami sesi robotik ve garip duyulur)
+const GOODV=/google|online|natural|premium|enhanced|neural/i;
 const FEMALE=/yuna|sora|sunhi|heami|jimin|seoyeon|female|여성|google 한국의|standard-a|wavenet-a|neural2-a/i;
 const MALE=/injoon|minsu|hyunsu|bongjin|gookmin|\bmale\b|남성|standard-c|standard-d|wavenet-c|wavenet-d|neural2-c/i;
 function pickVoice(){try{KOV=speechSynthesis.getVoices().filter(v=>/^ko/i.test(v.lang));
  maleReal=KOV.find(v=>MALE.test(v.name))||null;
- const fem=KOV.find(v=>FEMALE.test(v.name))||KOV.find(v=>!MALE.test(v.name))||KOV[0]||null;
+ const fem=KOV.find(v=>GOODV.test(v.name+' '+v.voiceURI)&&!MALE.test(v.name))||KOV.find(v=>FEMALE.test(v.name))||KOV.find(v=>!MALE.test(v.name))||KOV[0]||null;
  voice=S.voice==='male'?(maleReal||fem):(S.voice&&KOV.find(v=>v.voiceURI===S.voice||v.name===S.voice))||fem}catch(e){}
  if($('mSet')&&!$('mSet').hidden)renderVoices()}
 function voiceLabel(v){let n=v.name.replace(/^Microsoft\s+/,'').replace(/\s*\(.*?\)\s*/g,' ').replace(/Online|Natural/g,'').replace(/\s*-\s*Korean.*$/i,'').replace(/\s+/g,' ').trim();
@@ -1346,8 +1349,11 @@ let gtUnlocked=false;
 // Google ses önbelleği: sıradaki sesleri önceden indir, dokununca hemen çal
 const GTC=new Map();let GTcur=GTA;
 const gtSrc=t=>'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ko&q='+encodeURIComponent(String(t).slice(0,190));
+// otomatik modda yalnızca eski/robotik bir Korece ses varsa (ör. Windows Heami) Google sesini kullan
+// Windows'ta otomatik mod: Chrome'un çevrimiçi sesi bazen takılıp İngilizce sese düşer → doğrudan Google ses dosyası (daha kararlı)
+function weakAuto(){try{return !S.voice&&/Windows/i.test(navigator.userAgent)}catch(e){return false}}
 function noKoVoice(){try{return speechSynthesis.getVoices().length>0&&!KOV.length||!('speechSynthesis' in window)}catch(e){return true}}
-function gtPre(list,max){try{if((S.voice!=='gt'&&!noKoVoice())||navigator.onLine===false)return;
+function gtPre(list,max){try{if((S.voice!=='gt'&&!noKoVoice()&&!weakAuto())||navigator.onLine===false)return;
  [...new Set((list||[]).filter(Boolean).map(String))].slice(0,max||14).forEach((t,i)=>{const src=gtSrc(t);if(GTC.has(src)){const a=GTC.get(src);GTC.delete(src);GTC.set(src,a);return}
   const a=new Audio();a.preload='auto';try{a.referrerPolicy='no-referrer'}catch(e){}GTC.set(src,a);setTimeout(()=>{if(GTC.get(src)!==a)return;a.src=src;try{a.load()}catch(e){}},i*60);
   while(GTC.size>90){const k=GTC.keys().next().value,o=GTC.get(k);if(o===GTcur)break;GTC.delete(k);try{o.removeAttribute('src');o.load()}catch(e){}}})}catch(e){}}
@@ -1388,7 +1394,7 @@ function speak(text,force){
  if(!S.auto&&!force)return;lastSpeak=performance.now();
  try{try{GTA.pause();if(GTcur!==GTA)GTcur.pause()}catch(e){}
   // cihazda Korece ses yoksa (ör. Windows'ta Firefox) yabancı ses Hangıl'ı garip okur → Google sesine geç
-  if((S.voice==='gt'||noKoVoice())&&navigator.onLine!==false)speakGT(text);else speakDevice(text,S.voice==='male')}catch(e){}
+  if((S.voice==='gt'||noKoVoice()||weakAuto())&&navigator.onLine!==false)speakGT(text);else speakDevice(text,S.voice==='male')}catch(e){}
 }
 
 // ---------- uygulama içi tarayıcı → Chrome ----------
