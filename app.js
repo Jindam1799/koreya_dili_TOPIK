@@ -325,7 +325,7 @@ const homOf=l=>HOM.find(g=>g.includes(l))||[l];
 const homSib=L=>homOf(L.l).filter(x=>x!==L.l).map(x=>A0L.find(y=>y.l===x)).filter(Boolean);
 const same=(a,b)=>homOf(a).includes(b);
 // ㅒ/ㅖ: kelime az ve ayırt etmek çok zor → yazılış sorusu yok (yalnızca ses sorularında birlikte çıkmazlar)
-const canSpell=L=>homSib(L).length>0&&!['ㅒ','ㅖ','ㅐ','ㅔ'].includes(L.l);
+const canSpell=L=>false;// sesteş ünlüler için ayırt etme sorusu yok (ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ)
 // ex: hariç; seçilenlerin hiçbiri birbirinin "sesteşi" değil
 function pickD(arr,n,ex){const out=[];for(const x of shufA(arr.filter(y=>!ex.includes(y)))){if(out.length>=n)break;if(ex.concat(out).some(y=>same(y.l,x.l)))continue;out.push(x)}return out}
 // kelimenin sesi (sesteş ünlüleri tek biçime indir)
@@ -928,6 +928,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['2.14','2026-11-29',{az:["ㅙ/ㅞ/ㅚ üçün də fərqləndirmə (yazılış) sualı çıxarıldı; eyni oxunan saitlər səs suallarında birlikdə çıxmır"],ko:['ㅙ/ㅞ/ㅚ 구별(철자 고르기) 문제도 제외 — 소리가 같은 모음은 이제 구별 문제 없음']}],
  ['2.13','2026-11-29',{az:["ㅐ/ㅔ üçün də fərqləndirmə (yazılış) sualı çıxarıldı; bu hərflər səs suallarında yenə birlikdə çıxmır"],ko:['ㅐ/ㅔ 구별(철자 고르기) 문제도 제외, 소리 문제 보기에 함께 나오지 않는 것은 유지']}],
  ['2.12','2026-11-29',{az:["Hangıl (A0) ekranlarında fon musiqisi artıq tamamilə bağlıdır; lobbiyə qayıdanda musiqi geri gəlir"],ko:['A0 한글 화면에서는 배경음악을 끔 (로비로 나오면 다시 재생)']}],
  ['2.11','2026-11-29',{az:["Cihazda Koreya dili səsi yoxdursa (məs. bəzi Windows brauzerləri) tətbiq artıq qəribə səs çıxarmır, avtomatik olaraq Google-un Koreya dili səsindən istifadə edir"],ko:['기기에 한국어 음성이 없으면(일부 윈도우 브라우저 등) 이상한 소리 대신 자동으로 Google 한국어 음성 사용']}],
