@@ -324,6 +324,8 @@ const HOM=[['ㅐ','ㅔ'],['ㅒ','ㅖ'],['ㅙ','ㅞ','ㅚ']];
 const homOf=l=>HOM.find(g=>g.includes(l))||[l];
 const homSib=L=>homOf(L.l).filter(x=>x!==L.l).map(x=>A0L.find(y=>y.l===x)).filter(Boolean);
 const same=(a,b)=>homOf(a).includes(b);
+// ㅒ/ㅖ: kelime az ve ayırt etmek çok zor → yazılış sorusu yok (yalnızca ses sorularında birlikte çıkmazlar)
+const canSpell=L=>homSib(L).length>0&&!['ㅒ','ㅖ'].includes(L.l);
 // ex: hariç; seçilenlerin hiçbiri birbirinin "sesteşi" değil
 function pickD(arr,n,ex){const out=[];for(const x of shufA(arr.filter(y=>!ex.includes(y)))){if(out.length>=n)break;if(ex.concat(out).some(y=>same(y.l,x.l)))continue;out.push(x)}return out}
 // kelimenin sesi (sesteş ünlüleri tek biçime indir)
@@ -366,9 +368,9 @@ function qMatch(L){const lets=[L,...pickD(poolOf(L,3),3,[L])];return{t:'match',L
 function qDict(L){const{c,v}=sylFor(L),ans=syl(c,v);return{t:'dict',L,parts:[c,v],ans,say:ans}}
 const qSays=q=>q?[q.say,q.ans,q.w&&q.w[0],q.L&&q.L.n,...(q.opts||[]).map(o=>o.say),...(q.auds||[]).map(x=>x.n)]:[];
 function startLetterQuiz(){const L=HL.L,W=shufA(L.w),w=i=>W[i%W.length];
- HL.qs=homSib(L).length?[qHearL(L),qSeeL(L),qMatch(L),qSpell(L,w(0)),qReadW(L,w(1)),qSpell(L,w(2)),qHearW(L,w(3)),qDict(L)]:[qHearL(L),qSeeL(L),qMatch(L),qHearS(L),qReadW(L,w(0)),qMiss(L,w(1)),qHearW(L,w(2)),qDict(L)];HL.i=0;HL.score=0;renderQ()}
+ HL.qs=canSpell(L)?[qHearL(L),qSeeL(L),qMatch(L),qSpell(L,w(0)),qReadW(L,w(1)),qSpell(L,w(2)),qHearW(L,w(3)),qDict(L)]:[qHearL(L),qSeeL(L),qMatch(L),qHearS(L),qReadW(L,w(0)),qMiss(L,w(1)),qHearW(L,w(2)),qDict(L)];HL.i=0;HL.score=0;renderQ()}
 function startGroupTest(id){const G=A0G.find(g=>g.id===id);if(!G)return;HL={G,L:null};const mk=[qHearL,qHearS,qReadW,qMiss,qHearW,qSeeL,qMatch,qDict];
- HL.qs=Array.from({length:10},(_,i)=>{const L=G.letters[Math.floor(Math.random()*G.letters.length)],w=L.w[Math.floor(Math.random()*L.w.length)];const f=mk[i%mk.length];return(homSib(L).length&&(f===qHearS||f===qMiss)?qSpell:f)(L,w)});
+ HL.qs=Array.from({length:10},(_,i)=>{const L=G.letters[Math.floor(Math.random()*G.letters.length)],w=L.w[Math.floor(Math.random()*L.w.length)];const f=mk[i%mk.length];return(canSpell(L)&&(f===qHearS||f===qMiss)?qSpell:f)(L,w)});
  HL.qs=shufA(HL.qs);HL.i=0;HL.score=0;show('hlesson');renderQ()}
 // ---- Hangıl yazma: vuruş sırası (100×100 kutu, her vuruş bir çizgi) — Hanzi Writer benzeri ----
 const OC=(cx,cy,r)=>{const p=[];for(let i=0;i<=28;i++){const a=-Math.PI/2-i*2*Math.PI/28;p.push([+(cx+r*Math.cos(a)).toFixed(1),+(cy+r*Math.sin(a)).toFixed(1)])}return p};
@@ -926,7 +928,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
- ['2.9','2026-11-29',{az:['Hangıl: bu gün eyni oxunan saitlər (ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ) səs suallarında artıq birlikdə çıxmır','Bu hərflər üçün yeni sual: mənasına bax, düzgün yazılışı seç (개 it / 게 krab); öyrənmə kartında müqayisə sözləri, diktədə sait ipucu'],ko:['한글: 소리가 같은 모음(ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ)은 소리 문제에서 함께 나오지 않음','이 글자들은 뜻을 보고 철자 고르기 문제(개/게)로 연습, 배우기 카드에 비교 단어, 받아쓰기에 모음 힌트']}],
+ ['2.9','2026-11-29',{az:['Hangıl: bu gün eyni oxunan saitlər (ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ) səs suallarında artıq birlikdə çıxmır','ㅐ/ㅔ və ㅙ/ㅞ/ㅚ üçün yeni sual: mənasına bax, düzgün yazılışı seç (개 it / 게 krab); ㅒ/ㅖ fərqləndirmə sualı yoxdur; öyrənmə kartında müqayisə sözləri, diktədə sait ipucu'],ko:['한글: 소리가 같은 모음(ㅐ/ㅔ, ㅒ/ㅖ, ㅙ/ㅞ/ㅚ)은 소리 문제에서 함께 나오지 않음','ㅐ/ㅔ, ㅙ/ㅞ/ㅚ는 뜻을 보고 철자 고르기 문제(개/게)로 연습(ㅒ/ㅖ 구별 문제는 없음), 배우기 카드에 비교 단어, 받아쓰기에 모음 힌트']}],
  ['2.8','2026-11-29',{az:['YENİ: A0 · Hangıl! 40 hərf (saitlər və samitlər), hər hərfin oxunuşu, azərbaycanca tələffüz ipucları və 192 nümunə söz','Hər hərf üçün mini test: dinlə → hərfi seç, səs-hərf cütləşdirmə (əvvəlcə səsi dinlə), sözü oxu → düzgün tələffüzü seç, eşitdiyin hecanı barmağınla yaz; bölmə testləri və ulduzlar','Yazı: hərfi xətt-xətt düzgün ardıcıllıqla yazanda hərf tamamlanır','Yeni fon musiqisi: "Apardı selər Saranı" ilə yanaşı Koreya xalq mahnıları "Arirang", "Miryang Arirang" və "Doraji Taryeong" təsadüfi ardıcıllıqla çalır; lobbidə indi çalan mahnı görünür, toxunanda mahnı haqqında məlumat və çal / dayandır / növbəti düymələri','Bitki dostunun adı artıq lobbidə: 덩이-yə və ya kartdakı adına toxun, istədiyin vaxt adını dəyiş','Səs çalanda dinamik düyməsi işıldayır; növbəti sualların səsləri əvvəlcədən yüklənir, səs daha tez çıxır'],ko:['새 기능: A0 · 한글! 40글자(모음·자음), 글자 이름, 아제르바이잔어 발음 팁, 예시 단어 192개','글자별 미니 퀴즈(듣고 글자 고르기, 소리 먼저 듣고 짝 맞추기, 단어 읽고 발음 고르기, 받아쓰기)와 단원 테스트·별','쓰기: 획순대로 쓰면 글자가 완성돼요','새 배경음악: 「Apardı selər Saranı」와 한국 민요 아리랑·밀양아리랑·도라지타령 랜덤 재생, 로비에 지금 곡 표시 + 곡 설명/재생·일시정지·다음 곡','식물 친구 이름을 로비에서 바로 변경','소리 재생 중 스피커 버튼 표시, 다음 문제 음성 미리 받기']}],
  ['2.7','2026-11-28',{az:["Oyun bitib lobbiyə qayıdanda: suvarma animasiyası, sevinc reaksiyası və 10 fərqli danışıq balonu"],ko:['한 판을 마치고 로비로 돌아오면 물 주기 애니메이션 + 행복한 반응 + 말풍선 10종']}],
  ['2.6','2026-11-27',{az:["B1–B2 də artıq mövzulara görə: 19 mövzu, 51 bölmə (irəliləyişin qorunur)"],ko:['B1–B2도 주제별로 정리: 19개 주제, 51단원 (단어 학습 기록은 그대로)']}],
