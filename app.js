@@ -505,19 +505,24 @@ function hFinish(){const n=HL.qs.length,sc=HL.score,st=sc>=n?3:sc>=Math.ceil(n*.
   <div class="hbtns"><button class="secondary" type="button" data-act="again">${ko?'다시 하기':'Yenidən'}</button>${next?`<button class="primary" type="button" data-act="next">${ko?'다음 글자':'Növbəti hərf'} <b lang="ko">${next.l}</b> →</button>`:`<button class="primary" type="button" data-act="hub">${ko?'목록으로':'Siyahıya qayıt'}</button>`}</div>`;
  try{$('hlBody').querySelector('.rmini').classList.add('happy')}catch(e){}}
 
-// ---------- Hece sekmesi: 가나다라마바사아자차카타파하 ----------
-const GANADA=['가','나','다','라','마','바','사','아','자','차','카','타','파','하'];
-let gnT=null;
-function ganadaHTML(ko){return `<section class="hsec gnd"><div class="hsh"><h3>${ko?'가나다 · 자음 + ㅏ':'Ga-na-da: hər samit + ㅏ'}</h3><button class="hsecq" type="button" id="gnAll">${ko?'▶ 전체 듣기':'▶ Hamısını dinlə'}</button></div>
- <p class="tiny gnsub">${ko?'음절을 눌러 들어 보세요. ▶로 가나다 노래처럼 차례로 들을 수 있어요':'Bir hecaya toxun və dinlə. ▶ ilə hamısını ardıcıl dinlə (Koreya əlifba mahnısı kimi)'}</p>
- <div class="gngrid">${GANADA.map((g,i)=>{const j=jamo(g);return `<button class="gnt" type="button" data-gn="${i}"><b lang="ko">${g}</b><span class="gnp" lang="ko"><i class="c">${j[0]}</i>+<i class="v">${j[1]}</i></span></button>`}).join('')}</div>
+// ---------- Hece sekmesi: ünsüz × ünlü birleştir (가나다… / 아야어여… / 고노도… / 갸냐댜…) ----------
+const GN_C=['ㄱ','ㄴ','ㄷ','ㄹ','ㅁ','ㅂ','ㅅ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ'],GN_V=['ㅏ','ㅑ','ㅓ','ㅕ','ㅗ','ㅛ','ㅜ','ㅠ','ㅡ','ㅣ'];
+let gnT=null,GANADA=[];
+function gnList(){const m=S.gnMode==='v'?'v':'c';return m==='c'?GN_C.map(c=>syl(c,S.gnV||'ㅏ')):GN_V.map(v=>syl(S.gnC||'ㅇ',v))}
+function ganadaHTML(ko){const m=S.gnMode==='v'?'v':'c',fixV=S.gnV||'ㅏ',fixC=S.gnC||'ㅇ';GANADA=gnList();
+ const chips=(m==='c'?GN_V:GN_C).map(x=>`<button class="gnchip${(m==='c'?fixV:fixC)===x?' on':''} ${m==='c'?'v':'c'}" type="button" data-gfix="${x}" lang="ko">${x}</button>`).join('');
+ return `<section class="hsec gnd"><div class="gnmode"><button type="button" class="${m==='c'?'on':''}" data-gmode="c"><b lang="ko">가나다</b><small>${ko?'자음 바꾸기':'Samitləri dəyiş'}</small></button><button type="button" class="${m==='v'?'on':''}" data-gmode="v"><b lang="ko">아야어여</b><small>${ko?'모음 바꾸기':'Saitləri dəyiş'}</small></button></div>
+ <p class="tiny gnlab">${m==='c'?(ko?'모음을 고르세요':'Bir sait seç'):(ko?'자음을 고르세요':'Bir samit seç')}</p><div class="gnchips">${chips}</div>
+ <div class="hsh gnh"><h3 lang="ko">${GANADA.slice(0,4).join(' ')} …</h3><button class="hsecq" type="button" id="gnAll">${ko?'▶ 전체 듣기':'▶ Hamısını dinlə'}</button></div>
+ <div class="gngrid${m==='v'?' g5':''}">${GANADA.map((g,i)=>{const j=jamo(g);return `<button class="gnt" type="button" data-gn="${i}"><b lang="ko">${g}</b><span class="gnp" lang="ko"><i class="c">${j[0]}</i>+<i class="v">${j[1]}</i></span></button>`}).join('')}</div>
  <p class="tiny gntip">${ko?'자음(분홍) + 모음(파랑) = 한 글자. ㅇ은 앞에서 소리가 없어요: ㅇ + ㅏ = 아':'Samit (çəhrayı) + sait (mavi) = bir heca. ㅇ əvvəldə səs vermir: ㅇ + ㅏ = 아 (a)'}</p></section>`}
 function gnStop(){clearTimeout(gnT);gnT=null;document.querySelectorAll('.gnt.on').forEach(b=>b.classList.remove('on'));const a=$('gnAll');if(a)a.textContent=S.lang==='ko'?'▶ 전체 듣기':'▶ Hamısını dinlə'}
 function gnSay(i){document.querySelectorAll('.gnt.on').forEach(b=>b.classList.remove('on'));const b=document.querySelector(`.gnt[data-gn="${i}"]`);if(b){b.classList.add('on');b.scrollIntoView({block:'nearest',behavior:'smooth'})}try{speak(GANADA[i],true)}catch(e){}}
 function gnPlayAll(){if(gnT){gnStop();return}const a=$('gnAll');if(a)a.textContent=S.lang==='ko'?'■ 멈추기':'■ Dayandır';let i=0;
  const step=()=>{if($('hangul').hidden||!document.querySelector('.gnd')){gnStop();return}if(i>=GANADA.length){gnT=setTimeout(gnStop,700);return}gnSay(i++);gnT=setTimeout(step,820)};step()}
+function gnRefresh(){gnStop();const ko=S.lang==='ko';$('hList').innerHTML=ganadaHTML(ko);gtPre(GANADA,14)}
 $('hTabs').addEventListener('click',e=>{gnStop();const b=e.target.closest('[data-ht]');if(!b)return;S.a0tab=b.dataset.ht;save();renderHangul();$('hList').scrollTop=0});
-$('hList').addEventListener('click',e=>{const gn=e.target.closest('[data-gn]');if(gn){if(gnT)gnStop();gnSay(+gn.dataset.gn);return}if(e.target.closest('#gnAll')){gnPlayAll();return}const t=e.target.closest('[data-l]');if(t){openLetter(t.dataset.l);return}const g=e.target.closest('[data-gt]');if(g)startGroupTest(g.dataset.gt)});
+$('hList').addEventListener('click',e=>{const gm=e.target.closest('[data-gmode]');if(gm){S.gnMode=gm.dataset.gmode;save();gnRefresh();return}const gf=e.target.closest('[data-gfix]');if(gf){if(S.gnMode==='v')S.gnC=gf.dataset.gfix;else S.gnV=gf.dataset.gfix;save();gnRefresh();return}const gn=e.target.closest('[data-gn]');if(gn){if(gnT)gnStop();gnSay(+gn.dataset.gn);return}if(e.target.closest('#gnAll')){gnPlayAll();return}const t=e.target.closest('[data-l]');if(t){openLetter(t.dataset.l);return}const g=e.target.closest('[data-gt]');if(g)startGroupTest(g.dataset.gt)});
 $('hlBody').addEventListener('click',e=>{
  const ml=e.target.closest('[data-ml]'),mr=e.target.closest('[data-mr]');if(ml){hMatchTap('l',+ml.dataset.ml);return}if(mr){hMatchTap('r',+mr.dataset.mr);return}
  const a=e.target.closest('.answer');
@@ -1075,6 +1080,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['3.9','2026-12-01',{az:["Heca bölməsi böyüdü: '가나다' rejimində bir sait seç (가나다… 고노도… 갸냐댜…), '아야어여' rejimində bir samit seç (아야어여… 가갸거겨…); hər birini dinlə və ya ▶ ilə ardıcıl dinlə"],ko:['음절 탭 확장: 가나다 모드(모음 골라 가나다/고노도/갸냐댜…), 아야어여 모드(자음 골라 아야어여/가갸거겨…), 눌러 듣기·전체 듣기']}],
  ['3.8','2026-12-01',{az:["Hangıla yeni bölmə: Heca · 가나다라마바사아자차카타파하 — hər hecaya toxun və dinlə, ▶ ilə hamısını ardıcıl dinlə; samit + sait rəngli göstərilir"],ko:['한글에 음절 탭 추가: 가나다라마바사아자차카타파하, 눌러서 듣기·전체 듣기, 자음+모음 색깔 표시']}],
  ['3.7','2026-12-01',{az:["Hangıl ekranı səliqəyə salındı: Saitlər və Samitlər ayrı bölmələrdə (uzun sürüşdürmə yoxdur)"],ko:['한글 화면 정리: 모음 탭 / 자음 탭으로 나눔 (긴 스크롤 없음)']}],
  ['3.6','2026-11-30',{az:["Düzəliş: 배탈 = mədə pozğunluğu, həzm pozğunluğu (ishal deyil; ishal = 설사)"],ko:['수정: 배탈 뜻에서 ishal(설사) 삭제 → 배가 아픔·소화불량']}],
