@@ -834,7 +834,7 @@ function renderBook(){
  $('bkGrid').innerHTML=h;
 }
 function openBook(){bookFam=S.pet||null;$('mBook').querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));renderBook();$('mBook').hidden=false;$('mBook').querySelector('.box').scrollTop=0}
-$('bBook').onclick=openBook;$('mascot').addEventListener('click',openName);$('nameTag').addEventListener('click',openName);
+$('bBook').onclick=openBook;$('mascot').addEventListener('click',()=>cheer(true));$('nameTag').addEventListener('click',openName);
 $('bBookX').onclick=()=>{$('mBook').hidden=true};
 $('bkFam').addEventListener('click',e=>{const b=e.target.closest('[data-bf]');if(b){bookFam=b.dataset.bf;renderBook()}});
 
@@ -928,6 +928,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['2.16','2026-11-30',{az:["Deongi-yə toxunanda yenə danışıq balonu və hərəkət çıxır; adı dəyişmək üçün kartdakı ada toxun"],ko:['덩이를 누르면 다시 말풍선과 동작이 나옴, 이름 변경은 카드의 이름을 눌러서']}],
  ['2.15','2026-11-29',{az:["Windows kompüterdə səs düzəldi: avtomatik rejimdə birbaşa Google-un Koreya dili səsi çalır (qəribə və ya robot səsi yoxdur); başqa səs istəsən, Ayarlardan seçə bilərsən"],ko:['윈도우 PC 음성 개선: 자동 모드에서 Google 한국어 음성 파일을 바로 재생 (이상한 소리·로봇 음성 방지), 다른 음성은 설정에서 선택 가능']}],
  ['2.14','2026-11-29',{az:["ㅙ/ㅞ/ㅚ üçün də fərqləndirmə (yazılış) sualı çıxarıldı; eyni oxunan saitlər səs suallarında birlikdə çıxmır"],ko:['ㅙ/ㅞ/ㅚ 구별(철자 고르기) 문제도 제외 — 소리가 같은 모음은 이제 구별 문제 없음']}],
  ['2.13','2026-11-29',{az:["ㅐ/ㅔ üçün də fərqləndirmə (yazılış) sualı çıxarıldı; bu hərflər səs suallarında yenə birlikdə çıxmır"],ko:['ㅐ/ㅔ 구별(철자 고르기) 문제도 제외, 소리 문제 보기에 함께 나오지 않는 것은 유지']}],
