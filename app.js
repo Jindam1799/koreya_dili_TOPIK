@@ -286,8 +286,9 @@ function renderHangul(){gtPre(A0L.map(x=>x.n),40);const ko=S.lang==='ko';S.a0=S.
  $('hTitle').textContent=ko?'A0 · 한글':'A0 · Hangıl';
  $('hSub').textContent=ko?'글자를 눌러 소리와 단어를 배우고, 미니 퀴즈로 확인해요.':'Bir hərfə toxun: səsini və sözlərini öyrən, sonra mini testlə möhkəmləndir.';
  const tot=A0L.reduce((a,L)=>a+(S.a0[L.l]||0),0);$('hStars').innerHTML=`<i class="on"></i><b>${tot}</b><small>/ ${A0L.length*3}</small>`;
- const tab=S.a0tab==='c'?'c':'v',gs=A0G.filter(G=>G.id[0]===tab),cnt=k=>A0G.filter(G=>G.id[0]===k).reduce((a,G)=>a+G.letters.length,0),st=k=>A0G.filter(G=>G.id[0]===k).reduce((a,G)=>a+G.letters.reduce((b,L)=>b+(S.a0[L.l]||0),0),0);
- $('hTabs').innerHTML=[['v',ko?'모음':'Saitlər','ㅏ'],['c',ko?'자음':'Samitlər','ㄱ']].map(([k,n,ic])=>`<button class="htab${k===tab?' on':''}" type="button" data-ht="${k}" aria-pressed="${k===tab}"><b lang="ko">${ic}</b><span>${n}</span><small>${cnt(k)} · ⭐${st(k)}</small></button>`).join('');
+ const tab=['c','h'].includes(S.a0tab)?S.a0tab:'v',gs=A0G.filter(G=>G.id[0]===tab),cnt=k=>A0G.filter(G=>G.id[0]===k).reduce((a,G)=>a+G.letters.length,0),st=k=>A0G.filter(G=>G.id[0]===k).reduce((a,G)=>a+G.letters.reduce((b,L)=>b+(S.a0[L.l]||0),0),0);
+ $('hTabs').innerHTML=[['v',ko?'모음':'Saitlər','ㅏ'],['c',ko?'자음':'Samitlər','ㄱ'],['h',ko?'음절':'Heca','가']].map(([k,n,ic])=>`<button class="htab${k===tab?' on':''}" type="button" data-ht="${k}" aria-pressed="${k===tab}"><b lang="ko">${ic}</b><span>${n}</span><small>${k==='h'?'14':cnt(k)+' · ⭐'+st(k)}</small></button>`).join('');
+ if(tab==='h'){$('hList').innerHTML=ganadaHTML(ko);gtPre(GANADA,14);return}
  $('hList').innerHTML=gs.map(G=>`<section class="hsec"><div class="hsh"><h3>${esc(ko?G.ko:G.tr)}</h3><button class="hsecq" type="button" data-gt="${G.id}">${ko?'단원 테스트':'Bölmə testi'}</button></div>
   <div class="hgrid">${G.letters.map(L=>`<button class="htile${S.a0[L.l]?' done':''}" type="button" data-l="${L.l}"><b lang="ko">${L.l}</b><small lang="ko">${esc(L.n)}</small>${a0Stars(S.a0[L.l]||0)}</button>`).join('')}</div></section>`).join('')}
 function openLetter(l){$('hlesson').classList.remove('shake');const L=A0L.find(x=>x.l===l);if(!L)return;HL={L,G:L.g};show('hlesson');renderLearn();setTimeout(()=>sayA(L.n),120)}
@@ -503,8 +504,20 @@ function hFinish(){const n=HL.qs.length,sc=HL.score,st=sc>=n?3:sc>=Math.ceil(n*.
   <p>${ko?`${n}문제 중 ${sc}개 정답 · 양분 +${sc}`:`${n} sualdan ${sc} düz · +${sc} qida`}</p></div>
   <div class="hbtns"><button class="secondary" type="button" data-act="again">${ko?'다시 하기':'Yenidən'}</button>${next?`<button class="primary" type="button" data-act="next">${ko?'다음 글자':'Növbəti hərf'} <b lang="ko">${next.l}</b> →</button>`:`<button class="primary" type="button" data-act="hub">${ko?'목록으로':'Siyahıya qayıt'}</button>`}</div>`;
  try{$('hlBody').querySelector('.rmini').classList.add('happy')}catch(e){}}
-$('hTabs').addEventListener('click',e=>{const b=e.target.closest('[data-ht]');if(!b)return;S.a0tab=b.dataset.ht;save();renderHangul();$('hList').scrollTop=0});
-$('hList').addEventListener('click',e=>{const t=e.target.closest('[data-l]');if(t){openLetter(t.dataset.l);return}const g=e.target.closest('[data-gt]');if(g)startGroupTest(g.dataset.gt)});
+
+// ---------- Hece sekmesi: 가나다라마바사아자차카타파하 ----------
+const GANADA=['가','나','다','라','마','바','사','아','자','차','카','타','파','하'];
+let gnT=null;
+function ganadaHTML(ko){return `<section class="hsec gnd"><div class="hsh"><h3>${ko?'가나다 · 자음 + ㅏ':'Ga-na-da: hər samit + ㅏ'}</h3><button class="hsecq" type="button" id="gnAll">${ko?'▶ 전체 듣기':'▶ Hamısını dinlə'}</button></div>
+ <p class="tiny gnsub">${ko?'음절을 눌러 들어 보세요. ▶로 가나다 노래처럼 차례로 들을 수 있어요':'Bir hecaya toxun və dinlə. ▶ ilə hamısını ardıcıl dinlə (Koreya əlifba mahnısı kimi)'}</p>
+ <div class="gngrid">${GANADA.map((g,i)=>{const j=jamo(g);return `<button class="gnt" type="button" data-gn="${i}"><b lang="ko">${g}</b><span class="gnp" lang="ko"><i class="c">${j[0]}</i>+<i class="v">${j[1]}</i></span></button>`}).join('')}</div>
+ <p class="tiny gntip">${ko?'자음(분홍) + 모음(파랑) = 한 글자. ㅇ은 앞에서 소리가 없어요: ㅇ + ㅏ = 아':'Samit (çəhrayı) + sait (mavi) = bir heca. ㅇ əvvəldə səs vermir: ㅇ + ㅏ = 아 (a)'}</p></section>`}
+function gnStop(){clearTimeout(gnT);gnT=null;document.querySelectorAll('.gnt.on').forEach(b=>b.classList.remove('on'));const a=$('gnAll');if(a)a.textContent=S.lang==='ko'?'▶ 전체 듣기':'▶ Hamısını dinlə'}
+function gnSay(i){document.querySelectorAll('.gnt.on').forEach(b=>b.classList.remove('on'));const b=document.querySelector(`.gnt[data-gn="${i}"]`);if(b){b.classList.add('on');b.scrollIntoView({block:'nearest',behavior:'smooth'})}try{speak(GANADA[i],true)}catch(e){}}
+function gnPlayAll(){if(gnT){gnStop();return}const a=$('gnAll');if(a)a.textContent=S.lang==='ko'?'■ 멈추기':'■ Dayandır';let i=0;
+ const step=()=>{if($('hangul').hidden||!document.querySelector('.gnd')){gnStop();return}if(i>=GANADA.length){gnT=setTimeout(gnStop,700);return}gnSay(i++);gnT=setTimeout(step,820)};step()}
+$('hTabs').addEventListener('click',e=>{gnStop();const b=e.target.closest('[data-ht]');if(!b)return;S.a0tab=b.dataset.ht;save();renderHangul();$('hList').scrollTop=0});
+$('hList').addEventListener('click',e=>{const gn=e.target.closest('[data-gn]');if(gn){if(gnT)gnStop();gnSay(+gn.dataset.gn);return}if(e.target.closest('#gnAll')){gnPlayAll();return}const t=e.target.closest('[data-l]');if(t){openLetter(t.dataset.l);return}const g=e.target.closest('[data-gt]');if(g)startGroupTest(g.dataset.gt)});
 $('hlBody').addEventListener('click',e=>{
  const ml=e.target.closest('[data-ml]'),mr=e.target.closest('[data-mr]');if(ml){hMatchTap('l',+ml.dataset.ml);return}if(mr){hMatchTap('r',+mr.dataset.mr);return}
  const a=e.target.closest('.answer');
@@ -1062,6 +1075,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['3.8','2026-12-01',{az:["Hangıla yeni bölmə: Heca · 가나다라마바사아자차카타파하 — hər hecaya toxun və dinlə, ▶ ilə hamısını ardıcıl dinlə; samit + sait rəngli göstərilir"],ko:['한글에 음절 탭 추가: 가나다라마바사아자차카타파하, 눌러서 듣기·전체 듣기, 자음+모음 색깔 표시']}],
  ['3.7','2026-12-01',{az:["Hangıl ekranı səliqəyə salındı: Saitlər və Samitlər ayrı bölmələrdə (uzun sürüşdürmə yoxdur)"],ko:['한글 화면 정리: 모음 탭 / 자음 탭으로 나눔 (긴 스크롤 없음)']}],
  ['3.6','2026-11-30',{az:["Düzəliş: 배탈 = mədə pozğunluğu, həzm pozğunluğu (ishal deyil; ishal = 설사)"],ko:['수정: 배탈 뜻에서 ishal(설사) 삭제 → 배가 아픔·소화불량']}],
  ['3.5','2026-11-30',{az:["Yazı sadələşdi: avtomatik yoxlama yoxdur; sözü rahat yaz, sonra 'Növbəti →' ilə davam et"],ko:['쓰기 단순화: 자동 판정 없이 자유롭게 써 보고 「다음 →」으로 넘기기']}],
