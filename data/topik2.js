@@ -497,7 +497,7 @@
 복용법|qəbul qaydası (dərman)|약의 복용법=dərmanın qəbul qaydası;복용법을 지키다=qəbul qaydasına əməl etmək
 용량|doza, tutum|용량을 지키다=dozaya riayət etmək;저장 용량=yaddaş tutumu
 어질어질하다|başı gicəllənmək|머리가 어질어질하다=başı gicəllənmək;어질어질한 느낌=başgicəllənmə hissi
-배탈|mədə pozğunluğu|배탈이 나다=mədəsi pozulmaq;배탈약=mədə dərmanı|mədə pozğunluğu, ishal, həzm pozğunluğu
+배탈|mədə pozğunluğu|배탈이 나다=mədəsi pozulmaq;배탈약=mədə dərmanı|mədə pozğunluğu, həzm pozğunluğu
 진단하다|diaqnoz qoymaq|병을 진단하다=xəstəliyə diaqnoz qoymaq;문제를 진단하다=problemi müəyyənləşdirmək
 붕대|sarğı, bint|붕대를 감다=sarğı bağlamaq;붕대를 풀다=sarğını açmaq
 독|zəhər|독이 있다=zəhərli olmaq;독버섯=zəhərli göbələk|= 독성
