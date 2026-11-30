@@ -286,7 +286,9 @@ function renderHangul(){gtPre(A0L.map(x=>x.n),40);const ko=S.lang==='ko';S.a0=S.
  $('hTitle').textContent=ko?'A0 · 한글':'A0 · Hangıl';
  $('hSub').textContent=ko?'글자를 눌러 소리와 단어를 배우고, 미니 퀴즈로 확인해요.':'Bir hərfə toxun: səsini və sözlərini öyrən, sonra mini testlə möhkəmləndir.';
  const tot=A0L.reduce((a,L)=>a+(S.a0[L.l]||0),0);$('hStars').innerHTML=`<i class="on"></i><b>${tot}</b><small>/ ${A0L.length*3}</small>`;
- $('hList').innerHTML=A0G.map(G=>`<section class="hsec"><div class="hsh"><h3>${esc(ko?G.ko:G.tr)}</h3><button class="hsecq" type="button" data-gt="${G.id}">${ko?'단원 테스트':'Bölmə testi'}</button></div>
+ const tab=S.a0tab==='c'?'c':'v',gs=A0G.filter(G=>G.id[0]===tab),cnt=k=>A0G.filter(G=>G.id[0]===k).reduce((a,G)=>a+G.letters.length,0),st=k=>A0G.filter(G=>G.id[0]===k).reduce((a,G)=>a+G.letters.reduce((b,L)=>b+(S.a0[L.l]||0),0),0);
+ $('hTabs').innerHTML=[['v',ko?'모음':'Saitlər','ㅏ'],['c',ko?'자음':'Samitlər','ㄱ']].map(([k,n,ic])=>`<button class="htab${k===tab?' on':''}" type="button" data-ht="${k}" aria-pressed="${k===tab}"><b lang="ko">${ic}</b><span>${n}</span><small>${cnt(k)} · ⭐${st(k)}</small></button>`).join('');
+ $('hList').innerHTML=gs.map(G=>`<section class="hsec"><div class="hsh"><h3>${esc(ko?G.ko:G.tr)}</h3><button class="hsecq" type="button" data-gt="${G.id}">${ko?'단원 테스트':'Bölmə testi'}</button></div>
   <div class="hgrid">${G.letters.map(L=>`<button class="htile${S.a0[L.l]?' done':''}" type="button" data-l="${L.l}"><b lang="ko">${L.l}</b><small lang="ko">${esc(L.n)}</small>${a0Stars(S.a0[L.l]||0)}</button>`).join('')}</div></section>`).join('')}
 function openLetter(l){$('hlesson').classList.remove('shake');const L=A0L.find(x=>x.l===l);if(!L)return;HL={L,G:L.g};show('hlesson');renderLearn();setTimeout(()=>sayA(L.n),120)}
 function homNote(L,ko){const sib=homSib(L);if(!sib.length)return'';const o=sib.map(x=>x.l).join(', ');
@@ -501,6 +503,7 @@ function hFinish(){const n=HL.qs.length,sc=HL.score,st=sc>=n?3:sc>=Math.ceil(n*.
   <p>${ko?`${n}문제 중 ${sc}개 정답 · 양분 +${sc}`:`${n} sualdan ${sc} düz · +${sc} qida`}</p></div>
   <div class="hbtns"><button class="secondary" type="button" data-act="again">${ko?'다시 하기':'Yenidən'}</button>${next?`<button class="primary" type="button" data-act="next">${ko?'다음 글자':'Növbəti hərf'} <b lang="ko">${next.l}</b> →</button>`:`<button class="primary" type="button" data-act="hub">${ko?'목록으로':'Siyahıya qayıt'}</button>`}</div>`;
  try{$('hlBody').querySelector('.rmini').classList.add('happy')}catch(e){}}
+$('hTabs').addEventListener('click',e=>{const b=e.target.closest('[data-ht]');if(!b)return;S.a0tab=b.dataset.ht;save();renderHangul();$('hList').scrollTop=0});
 $('hList').addEventListener('click',e=>{const t=e.target.closest('[data-l]');if(t){openLetter(t.dataset.l);return}const g=e.target.closest('[data-gt]');if(g)startGroupTest(g.dataset.gt)});
 $('hlBody').addEventListener('click',e=>{
  const ml=e.target.closest('[data-ml]'),mr=e.target.closest('[data-mr]');if(ml){hMatchTap('l',+ml.dataset.ml);return}if(mr){hMatchTap('r',+mr.dataset.mr);return}
@@ -1059,6 +1062,7 @@ $('rvxShare').onclick=async()=>{const f=new File([JSON.stringify(rvPayload(),nul
 
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['3.7','2026-12-01',{az:["Hangıl ekranı səliqəyə salındı: Saitlər və Samitlər ayrı bölmələrdə (uzun sürüşdürmə yoxdur)"],ko:['한글 화면 정리: 모음 탭 / 자음 탭으로 나눔 (긴 스크롤 없음)']}],
  ['3.6','2026-11-30',{az:["Düzəliş: 배탈 = mədə pozğunluğu, həzm pozğunluğu (ishal deyil; ishal = 설사)"],ko:['수정: 배탈 뜻에서 ishal(설사) 삭제 → 배가 아픔·소화불량']}],
  ['3.5','2026-11-30',{az:["Yazı sadələşdi: avtomatik yoxlama yoxdur; sözü rahat yaz, sonra 'Növbəti →' ilə davam et"],ko:['쓰기 단순화: 자동 판정 없이 자유롭게 써 보고 「다음 →」으로 넘기기']}],
  ['3.4','2026-11-30',{az:["Yazı: X düyməsi artıq həmişə birbaşa lobbiyə qayıdır (yazdığın sözlərin qidası saxlanılır)"],ko:['쓰기: X 버튼을 누르면 항상 바로 로비로 (쓴 단어의 양분은 유지)']}],
