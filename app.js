@@ -772,7 +772,7 @@ return{
 // konulara göre yazma kelimeleri
 const YZT=[{id:'animals',pic:'강아지',ko:'동물',tr:'Heyvanlar',w:[['강아지','it balası'],['고양이','pişik'],['토끼','dovşan'],['호랑이','pələng'],['사자','şir'],['코끼리','fil'],['원숭이','meymun'],['곰','ayı'],['여우','tülkü'],['거북이','tısbağa']]}];
 function startYaz(){const ko=S.lang==='ko';YZ=null;show('yaz');$('yBody').hidden=true;$('yEnd').hidden=false;$('yCount').textContent='';$('yProg').style.width='0%';
- $('yEnd').innerHTML=`<div class="hcard ytopics"><h3>${ko?'주제 고르기':'Mövzu seç'}</h3><p class="ysub">${ko?'회색 글씨 위에 단어를 따라 써요. 순서는 상관없어요 ✍️':'Sözü boz hərflərin üzərindən yaz. Ardıcıllıq önəmli deyil ✍️'}</p>
+ $('yEnd').innerHTML=`<div class="hcard ytopics"><h3>${ko?'주제 고르기':'Mövzu seç'}</h3><p class="ysub">${ko?'회색 글씨 위에 단어를 따라 써요 ✍️':'Sözü boz hərflərin üzərindən yaz ✍️'}</p>
   <p class="ytip">${standalone?(ko?'✍️ 태블릿·터치펜을 쓰면 더 편하게 쓸 수 있어요':'✍️ Planşet və qələmlə daha rahat yazarsan'):(ko?'📱↔️ 폰을 가로로 돌리거나 태블릿·터치펜을 쓰면 더 편하게 쓸 수 있어요':'📱↔️ Telefonu yana çevirsən və ya planşet və qələm istifadə etsən, daha rahat yazarsan')}</p>
   <div class="ytgrid">${YZT.map(tp=>`<button class="ytbtn" type="button" data-yt="${tp.id}"><span class="yti">${YZPIC[tp.pic]||''}</span><b>${esc(ko?tp.ko:tp.tr)}</b><small>${tp.w.length} ${ko?'단어':'söz'}</small></button>`).join('')}</div></div>`;
  $('yEnd').querySelectorAll('[data-yt]').forEach(b=>b.onclick=()=>startYazTopic(b.dataset.yt))}
@@ -783,7 +783,7 @@ function yzSize(){const pad=$('yPad'),r=pad.getBoundingClientRect();return{W:Mat
 function renderYaz(){const ko=S.lang==='ko',w=YZ.list[YZ.i],word=sayText(w);
  $('yCount').textContent=`${YZ.i+1} / ${YZ.list.length}`;$('yProg').style.width=(YZ.i/YZ.list.length*100)+'%';
  $('yMean').textContent=w.tr;$('yPic').innerHTML=YZPIC[word]||'';$('yPic').hidden=!YZPIC[word];$('yStep').textContent=ko?'회색 글씨를 따라 쓰고 「다음」을 눌러요':'Boz hərflərin üzərindən yaz, sonra \'Növbəti\' düyməsinə bas';
- $('yFb').textContent=ko?'순서는 상관없어요. 편하게 써 봐요 ✍️':'Ardıcıllıq önəmli deyil, rahat yaz ✍️';$('yFb').className='hfb';
+ $('yFb').textContent='';$('yFb').className='hfb';
  $('yClear').textContent=ko?'지우기':'Sil';$('ySkip').textContent=ko?'다음 →':'Növbəti →';
  $('yBody').hidden=false;$('yEnd').hidden=true;$('ySay').innerHTML=SPK;
  requestAnimationFrame(()=>{yzSetup(word);if(!YZ.stage)setTimeout(()=>{try{speak(word,true);sayOn($('ySay'))}catch(e){}},200)})}
