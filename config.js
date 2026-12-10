@@ -12,6 +12,8 @@ window.SITE_CONFIG = {
   instagram: 'turkce_gunlugum52',
   asliYoutube: 'https://www.youtube.com/@gumguri_korean',
   // Google Play 링크 줄 (아제르바이잔판은 Play 앱이 없어서 false)
+  // 공유 카드 QR/링크: playLive:true 이고 storeUrl 이 있으면 Google Play 페이지로, 아니면 웹에서 고양이 게임 바로 시작(#cat)
+  storeUrl: '',
   playLive: false,
   // 지붕 고양이: true = 하루 1판 무료(그다음은 광고 보고 한 판 더). 테스트 중에는 false (무제한)
   catDaily: false,
