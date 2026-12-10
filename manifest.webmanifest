@@ -1,7 +1,7 @@
 {
-  "name": "덩어리숲 · Koreya Dili Söz Meşəsi",
-  "short_name": "덩어리숲",
-  "description": "A1–B2 və TOPIK üçün Koreya dili söz oyunu · Azərbaycanlı dostlar üçün",
+  "name": "Deongi: Koreya dilini öyrən & TOPIK",
+  "short_name": "Deongi",
+  "description": "Koreya dilini oyunla öyrən: Hangıldan TOPIK Ⅱ-yə · Azərbaycanlı dostlar üçün",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

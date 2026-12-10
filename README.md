@@ -5,18 +5,24 @@ Azərbaycanlı dostlar üçün Koreya dili söz oyunu.
 
 ▶ https://jindam1799.github.io/koreya_dili_TOPIK/
 
-튀르키예 버전(https://jindam1799.github.io/korece_Turkce_TOPIK/)과 같은 프로그램이에요. 화면·팝업은 아제르바이잔어, 배경은 바쿠(불꽃 타워·처녀의 탑·카스피해)예요.
+튀르키예 버전(https://jindam1799.github.io/korece_Turkce_TOPIK/) v348(2026-12-10)을 그대로 옮긴 프로그램이에요. 화면·팝업은 아제르바이잔어, 배경은 바쿠(불꽃 타워·처녀의 탑·카스피해·TV 타워), 고양이 이름은 다르친(Darçın)이에요.
+
+- 단어 음성(선희·지민·인준)은 튀르키예판의 `audio/v1` 파일을 같이 써요 (`config.js` → `aiVoice`).
+- 기록 저장 키: `deongeoriForestAZ`, Google 기록은 Firestore `games/az` 칸.
 
 ## 내용
 | 단계 | 단어 수 | 파일 |
 |---|---|---|
-| A1–A2 | 1000 | `data/a12.js` |
-| B1–B2 | 2000 | `data/b11.js` `b12.js` `b21.js` `b22.js` |
+| A1–A2 | 1500 | `data/a12.js` |
+| B1–B2 | 1791 | `data/b11.js` `b12.js` `b21.js` `b22.js` |
 | TOPIK Ⅰ | 2000 | `data/topik1.js` (`tools/build_topik1.py`) |
-| TOPIK Ⅱ | 3500 | `data/topik2.js` — 20 mövzu, 82 bölmə |
-| 한자 (Hanca) | 400 | `data/hanja.js` |
+| TOPIK Ⅱ | 10 (무료 체험, 전체 3500은 비공개 유료 팩) | `data/topik2.js` |
+| 한자 (Hanca) | 10 (무료 체험, 전체 400은 비공개 유료 팩) | `data/hanja.js` |
+| 사자성어·속담 | 10 · 5 (무료 체험) | `data/deyim.js` |
+| 오늘의 퀴즈 | 96 | `data/daily.js` |
 
-- **단어 뜻은 아직 튀르키예어예요.** 아제르바이잔어 검수자가 검수 모드에서 고쳐 나가면 돼요.
+- 단어 뜻은 아제르바이잔어예요. 2026-12-10에 새로 번역한 단어(A1–A2 추가분, B2.2 추가분)는 검수 모드에서 “새로 추가”로 보여요 (`data/new_words.js`).
+- C1–C2는 아직 번역 전이라 아제르바이잔판에는 없어요.
 - 단어 자료: Aslıhan Erdoğan
 - 식물 친구 그림: `char.js`
 
