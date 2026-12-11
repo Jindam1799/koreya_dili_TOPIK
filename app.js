@@ -2482,6 +2482,7 @@ async function offerRestore(){try{if(DBK.has()||S.wiped||S.noRest)return;const a
  if(confirm(L2('Bu telefonda köhnə bir qeydin var. Ehtiyat siyahısını açaq?','이 휴대폰에 이전 기록이 있어요. 백업 목록을 열까요?')))BK.open()}catch(e){}}
 // ---------- güncelleme notları ----------
 const NOTES=[
+ ['4.9','2026-12-12',{tr:['Hangıl · Quruluş: izah etiketlərindəki oxlar artıq qutunun içində'],ko:['한글 · 구조: 설명 칸의 화살표가 칸 밖으로 튀어나오던 문제 수정']},126],
  ['4.8','2026-12-11',{tr:['Dam pişiyi: telefon dik olanda nəticə kartı ekrana sığır (sürüşdürmə zolağı yoxdur, Paylaş və Çıx düymələri görünür)'],ko:['지붕 고양이: 휴대폰을 세워서 할 때 결과 카드가 화면에 딱 맞게 (스크롤 없이 공유·나가기 버튼까지 보여요)']},125],
  ['4.7','2026-12-11',{tr:["Dam pişiyi (Android): ekranın üstündəki qara bildiriş artıq çıxmır","Telefon dik olanda da oyun ekranı yana çevrilmiş açılır (avtomatik fırlanma bağlı olsa belə)","Qısa toxunuşda da tam tullanma; sürət artanda da damlar arasından keçmək olur; dam kənarına enmə daha rahat","Tullanma səsi daha ucadır, düşəndə yeni səs","Yeniliklərdə versiya nömrəsi (v124 kimi)"],ko:['지붕 고양이(안드로이드): 화면 위 검은 안내창이 더 이상 안 떠요','휴대폰을 세워 둬도 게임 화면이 가로로 돌아가서 바로 할 수 있어요 (자동 회전이 꺼져 있어도)','살짝 눌러도 항상 끝까지 점프, 빨라져도 지붕 사이를 건널 수 있게 지붕 넓이 조정, 지붕 끝 착지를 넉넉하게','점프 소리를 더 크게, 떨어질 때 "휘이잉 쿵" 소리 추가','업데이트 노트에 버전 번호(v124 같은) 표시']},124],
  ['4.6','2026-12-11',{tr:["Deongini xilas et (şarlar): Hangıl hərf düymələri daha böyük"],ko:['덩이맨: 한글 자모 자판을 더 크게']},119],
