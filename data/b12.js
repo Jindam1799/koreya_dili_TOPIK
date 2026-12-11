@@ -388,7 +388,7 @@
 고유의|özünəməxsus|한국 고유의 음식=Koreyaya xas yemək;고유의 문화=özünəməxsus mədəniyyət
 표현|ifadə|감정 표현=hisslərin ifadəsi;표현이 다양하다=ifadələr müxtəlifdir
 사상|fikir, ideologiya|동양 사상=Şərq fəlsəfəsi;자유 사상=azad fikir
-가지|növ, çeşid; badımcan|가지를 볶다=badımcan qovurmaq;가지 요리=badımcan yeməyi
+가지|badımcan|가지를 볶다=badımcan qovurmaq;가지 요리=badımcan yeməyi
 법칙|qanun, qayda|자연의 법칙=təbiət qanunu;법칙을 따르다=qaydaya əməl etmək
 모든|bütün|모든 사람=bütün insanlar;모든 것=hər şey
 단점|çatışmazlıq, mənfi cəhət|단점을 고치다=çatışmazlığı düzəltmək;장단점=müsbət və mənfi cəhətlər
@@ -396,7 +396,7 @@
 조언|məsləhət|조언을 구하다=məsləhət istəmək;조언을 해 주다=məsləhət vermək
 추세|meyil, tendensiya|증가 추세=artım meyli;요즘 추세=son tendensiya
 한가운데|lap orta|방 한가운데=otağın lap ortası;길 한가운데=yolun ortası
-가지|növ, çeşid; badımcan|여러 가지=müxtəlif;두 가지 방법=iki üsul
+가지|növ, çeşid|여러 가지=müxtəlif;두 가지 방법=iki üsul
 영향|təsir|영향을 주다=təsir etmək;영향을 받다=təsirlənmək
 일부|bir hissə|일부 사람들=bəzi insanlar;일부를 차지하다=bir hissəsini təşkil etmək
 시기|dövr, vaxt|중요한 시기=vacib dövr;시기를 놓치다=vaxtı qaçırmaq

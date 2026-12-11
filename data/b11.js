@@ -161,7 +161,7 @@
 안 어울리다|yaraşmamaq|색깔이 안 어울리다=rəngi yaraşmır;나한테 안 어울리다=mənə yaraşmır
 끈이 떨어지다|qayışı qopmaq|가방 끈이 떨어지다=çantanın qayışı qopur;신발 끈이 풀리다=ayaqqabı bağı açılır
 장식이 떨어지다|bəzəyi düşmək|단추 장식이 떨어지다=düymə bəzəyi düşür;장식이 많다=bəzəyi çoxdur
-상품|məhsul, mal; mükafat (əşya)|상품을 고르다=məhsul seçmək;인기 상품=məşhur məhsul
+상품|məhsul, mal|상품을 고르다=məhsul seçmək;인기 상품=məşhur məhsul
 돌려받다|geri almaq|돈을 돌려받다=pulu geri almaq;빌려준 책을 돌려받다=borc verdiyi kitabı geri almaq
 태그|etiket|태그를 떼다=etiketi qoparmaq;가격 태그=qiymət etiketi
 바가지를 쓰다|aldanmaq (baha qiymətə)|관광지에서 바가지를 쓰다=turistik yerdə aldanmaq;바가지 요금=şişirdilmiş qiymət
@@ -171,7 +171,7 @@
 건강식품을 선물하다|sağlam qida hədiyyə etmək|부모님께 건강식품을 선물하다=valideynlərə sağlam qida hədiyyə etmək;홍삼을 선물하다=qırmızı jenşen hədiyyə etmək
 상품권을 선물하다|hədiyyə sertifikatı vermək|백화점 상품권을 선물하다=univermaq sertifikatı hədiyyə etmək;문화 상품권=mədəniyyət hədiyyə kartı
 장바구니|bazar səbəti|장바구니를 들고 가다=bazar səbəti ilə getmək;장바구니에 담다=səbətə qoymaq
-상품|məhsul, mal; mükafat (əşya)|상품을 받다=mükafat almaq;푸짐한 상품=bol hədiyyələr
+상품|mükafat (əşya)|상품을 받다=mükafat almaq;푸짐한 상품=bol hədiyyələr
 장보기|bazarlıq|주말 장보기=həftəsonu bazarlığı;장을 보다=bazarlıq etmək
 #교육·학교 (təhsil və məktəb)
 입학하다|məktəbə daxil olmaq|대학교에 입학하다=universitetə daxil olmaq;입학 시험=qəbul imtahanı

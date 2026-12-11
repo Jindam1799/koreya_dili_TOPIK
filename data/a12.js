@@ -241,13 +241,13 @@
 아홉|doqquz (xalis koreya)|아홉 시=saat doqquz;아홉 살=doqquz yaş
 열|on (xalis koreya)|열 시=saat on;열 개=on dənə
 일|bir (Çin mənşəli)|일월=yanvar;일 층=birinci mərtəbə
-이#2|diş|이월=fevral;이 층=ikinci mərtəbə
+이#2|iki (Çin mənşəli)|이월=fevral;이 층=ikinci mərtəbə
 삼|üç (Çin mənşəli)|삼월=mart;삼 년=üç il
 사|dörd (Çin mənşəli)|사월=aprel;사 층=dördüncü mərtəbə
 오|beş (Çin mənşəli)|오월=may;오 분=beş dəqiqə
 육|altı (Çin mənşəli)|유월=iyun;육 개월=altı ay
 칠|yeddi (Çin mənşəli)|칠월=iyul;칠 일=yeddi gün
-팔#2|qol|팔월=avqust;팔 층=səkkizinci mərtəbə
+팔#2|səkkiz (Çin mənşəli)|팔월=avqust;팔 층=səkkizinci mərtəbə
 구|doqquz (Çin mənşəli)|구월=sentyabr;구 번=doqquz nömrə
 십|on (Çin mənşəli)|십 분=on dəqiqə;십 년=on il
 백|yüz|백 원=yüz von;백 명=yüz nəfər
@@ -324,7 +324,7 @@
 반#2|yarım|세 시 반=üçün yarısı;반으로 자르다=yarıya bölmək
 시간|vaxt, saat (müddət)|시간이 없다=vaxt yoxdur;두 시간=iki saat
 시|saat (saat neçədir)|몇 시예요?=Saat neçədir?;한 시=saat bir
-분#2|nəfər, şəxs (hörmətlə · 사람)|십 분=on dəqiqə;몇 분 걸려요?=Neçə dəqiqə çəkir?
+분#2|dəqiqə|십 분=on dəqiqə;몇 분 걸려요?=Neçə dəqiqə çəkir?
 날|gün|좋은 날=gözəl bir gün;날을 잡다=gün təyin etmək
 일#2|gün (rəqəmlə)|삼 일=üç gün;며칠=neçə gün
 월|ay (rəqəmlə)|삼월=mart;몇 월=hansı ay
@@ -357,7 +357,7 @@
 햇빛|günəş işığı|햇빛이 비치다=günəş işığı düşür;햇빛을 쬐다=günəşlənmək
 구름|bulud|구름이 끼다=hava buludlanır;먹구름=qara bulud
 비|yağış|비가 오다=yağış yağmaq;비를 맞다=yağışa düşmək
-눈#2|göz|눈이 오다=qar yağmaq;눈사람=qar adam
+눈#2|qar|눈이 오다=qar yağmaq;눈사람=qar adam
 바람|külək|바람이 불다=külək əsir;바람이 세다=külək güclüdür
 안개|duman|안개가 끼다=duman çökmək;짙은 안개=qatı duman
 무지개|göy qurşağı|무지개가 뜨다=göy qurşağı çıxmaq;무지개 색=göy qurşağının rəngləri
@@ -471,7 +471,7 @@
 교통사고|yol qəzası|교통사고가 나다=yol qəzası baş verir;교통사고를 당하다=qəzaya düşmək
 고속열차|sürət qatarı|고속열차를 타다=sürət qatarına minmək;고속열차 표=sürət qatarı bileti
 KTX|Koreya sürət qatarı|KTX를 타다=KTX-ə minmək;KTX로 부산에 가다=KTX ilə Pusana getmək
-차#2|maşın; çay|차를 운전하다=maşın sürmək;차가 막히다=tıxac olmaq
+차#2|maşın|차를 운전하다=maşın sürmək;차가 막히다=tıxac olmaq
 선박|gəmi|선박이 들어오다=gəmi limana girmək;화물 선박=yük gəmisi
 화물차|yük maşını|화물차를 운전하다=yük maşını sürmək;큰 화물차=böyük yük maşını
 구급차|təcili yardım maşını|구급차를 부르다=təcili yardım çağırmaq;구급차에 실려 가다=təcili yardımla aparılmaq
@@ -627,14 +627,14 @@ PC방|internet kafe|PC방에 가다=internet kafeyə getmək;PC방에서 게임�
 수박|qarpız|수박을 자르다=qarpız kəsmək;수박 한 통=bir qarpız
 참외|Koreya qovunu|참외를 깎다=Koreya qovununu soymaq;달콤한 참외=şirin Koreya qovunu
 복숭아|şaftalı|복숭아를 깎다=şaftalı soymaq;복숭아 맛=şaftalı dadı
-배#3|gəmi|배를 깎다=armud soymaq;시원한 배=şirəli armud
+배#3|armud|배를 깎다=armud soymaq;시원한 배=şirəli armud
 레몬|limon|레몬을 짜다=limon sıxmaq;레몬차=limonlu çay
 체리|gilas|체리를 먹다=gilas yemək;빨간 체리=qırmızı gilas
 망고|manqo|망고 주스=manqo şirəsi;잘 익은 망고=yetişmiş manqo
 파인애플|ananas|파인애플을 자르다=ananas kəsmək;파인애플 주스=ananas şirəsi
 물|su|물 한 잔=bir stəkan su;물을 마시다=su içmək
 커피|qəhvə|커피 한 잔=bir fincan qəhvə;커피를 타다=qəhvə hazırlamaq
-차|maşın; çay|차를 끓이다=çay dəmləmək;차를 마시다=çay içmək
+차|çay|차를 끓이다=çay dəmləmək;차를 마시다=çay içmək
 녹차|yaşıl çay|녹차를 마시다=yaşıl çay içmək;녹차 아이스크림=yaşıl çaylı dondurma
 홍차|qara çay|홍차를 마시다=qara çay içmək;홍차 한 잔=bir fincan qara çay
 주스|meyvə şirəsi|주스를 마시다=şirə içmək;사과 주스=alma şirəsi
@@ -823,15 +823,15 @@ PC방|internet kafe|PC방에 가다=internet kafeyə getmək;PC방에서 게임�
 얼굴|üz|얼굴이 빨개지다=üzü qızarır;얼굴을 씻다=üzünü yumaq
 머리카락|saç (tük)|머리카락이 빠지다=saçı tökülür;긴 머리카락=uzun saç
 이마|alın|이마가 넓다=alnı genişdir;이마에 땀이 나다=alnı tərləyir
-눈|qar|눈이 크다=gözləri böyük olmaq;눈을 감다=gözlərini yummaq
+눈|göz|눈이 크다=gözləri böyük olmaq;눈을 감다=gözlərini yummaq
 코|burun|코를 풀다=burnunu silmək;코가 막히다=burnu tutulub
 입|ağız|입을 열다=ağzını açmaq;입을 다물다=ağzını yummaq
 귀|qulaq|귀가 아프다=qulağı ağrıyır;귀를 기울이다=qulaq asmaq
-이|iki (Çin mənşəli)|이를 닦다=diş fırçalamaq;이가 아프다=dişi ağrıyır
+이|diş|이를 닦다=diş fırçalamaq;이가 아프다=dişi ağrıyır
 혀|dil (orqan)|혀를 내밀다=dilini çıxarmaq;혀를 데다=dilini yandırmaq
 목|boğaz, boyun|목이 아프다=boğazı ağrıyır;목이 마르다=susamaq
 어깨|çiyin|어깨가 넓다=çiyinləri genişdir;어깨를 주무르다=çiyinlərini ovmaq
-팔|səkkiz (Çin mənşəli)|팔을 다치다=qolunu zədələmək;팔이 아프다=qolu ağrıyır
+팔|qol|팔을 다치다=qolunu zədələmək;팔이 아프다=qolu ağrıyır
 팔꿈치|dirsək|팔꿈치를 부딪치다=dirsəyini vurmaq;팔꿈치가 아프다=dirsəyi ağrıyır
 손|əl|손을 씻다=əllərini yumaq;손을 잡다=əlindən tutmaq
 손가락|barmaq|손가락으로 가리키다=barmaqla göstərmək;손가락을 다치다=barmağını zədələmək
@@ -862,7 +862,7 @@ PC방|internet kafe|PC방에 가다=internet kafeyə getmək;PC방에서 게임�
 약|dərman|약을 먹다=dərman içmək;감기약=soyuqdəymə dərmanı
 감기|soyuqdəymə|감기에 걸리다=soyuqlamaq;감기약=soyuqdəymə dərmanı
 독감|qrip|독감에 걸리다=qripə yoluxmaq;독감 예방 주사=qrip peyvəndi
-열#2|on (xalis koreya)|열을 재다=hərarəti ölçmək;열이 오르다=hərarəti qalxmaq
+열#2|hərarət, qızdırma|열을 재다=hərarəti ölçmək;열이 오르다=hərarəti qalxmaq
 기침|öskürək|기침을 하다=öskürmək;기침이 심하다=öskürəyi şiddətlidir
 콧물|burun axması|콧물이 나다=burnu axır;콧물을 닦다=burnunu silmək
 두통|baş ağrısı|두통이 있다=başı ağrıyır;두통약=baş ağrısı dərmanı
@@ -989,7 +989,7 @@ PC방|internet kafe|PC방에 가다=internet kafeyə getmək;PC방에서 게임�
 진지|yemək (hörmətlə · 밥)|진지 드세요=buyurun, yeməyinizi yeyin;진지를 잡수시다=yemək buyurmaq
 생신|ad günü (hörmətlə · 생일)|할머니 생신=nənənin ad günü;생신을 축하드리다=ad gününü təbrik etmək (hörmətlə)
 댁|ev (hörmətlə · 집)|선생님 댁=müəllimin evi;댁에 계시다=evdədir (hörmətlə)
-분|dəqiqə|두 분=iki nəfər (hörmətlə);이 분=bu şəxs
+분|nəfər, şəxs (hörmətlə · 사람)|두 분=iki nəfər (hörmətlə);이 분=bu şəxs
 말씀|söz (hörmətlə · 말)|말씀 많이 들었어요=sizin haqqınızda çox eşitmişəm;좋은 말씀=gözəl söz
 아드님|oğlunuz (hörmətlə)|아드님이 몇 살이에요?=oğlunuz neçə yaşındadır?;아드님은 잘 지내세요?=oğlunuz yaxşıdır?
 따님|qızınız (hörmətlə)|따님이 몇 살이에요?=Qızınız neçə yaşındadır?;따님이 예뻐요=qızınız çox gözəldir
@@ -1131,7 +1131,7 @@ PC방|internet kafe|PC방에 가다=internet kafeyə getmək;PC방에서 게임�
 말하다|danışmaq, demək|한국어로 말하다=koreyaca danışmaq;천천히 말하다=yavaş danışmaq
 읽다|oxumaq|책을 읽다=kitab oxumaq;소리 내어 읽다=səsli oxumaq
 공부하다|oxumaq, dərs öyrənmək|한국어를 공부하다=Koreya dilini öyrənmək;열심히 공부하다=çox çalışmaq
-쓰다#2|taxmaq (papaq, eynək)|편지를 쓰다=məktub yazmaq;돈을 쓰다=pul xərcləmək
+쓰다#2|yazmaq, istifadə etmək|편지를 쓰다=məktub yazmaq;돈을 쓰다=pul xərcləmək
 질문하다|sual vermək|선생님께 질문하다=müəllimə sual vermək;자주 질문하다=tez-tez sual vermək
 대답하다|cavab vermək|질문에 대답하다=suala cavab vermək;크게 대답하다=ucadan cavab vermək
 배우다|öyrənmək|한국어를 배우다=Koreya dilini öyrənmək;요리를 배우다=yemək bişirməyi öyrənmək
