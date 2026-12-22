@@ -1836,7 +1836,7 @@
 유명하다|məşhur olmaq|유명한 가수=məşhur müğənni;음식으로 유명하다=yeməkləri ilə məşhurdur
 이상하다|qəribə olmaq|맛이 이상하다=dadı qəribədir;이상한 사람=qəribə adam
 작다|kiçik olmaq|키가 작다=alçaqboydur;작은 가방=kiçik çanta
-적|dəfə, təcrübə (-ㄴ 적이 있다)|간 적이 있다=getdiyim olub;본 적이 없다=heç görməmişəm
+적|dəfə, təcrübə|간 적이 있다=getdiyim olub;본 적이 없다=heç görməmişəm
 제일|ən|제일 좋아하다=ən çox sevmək;제일 크다=ən böyük
 좁다|dar olmaq|방이 좁다=otaq darısqaldır;좁은 골목=dar döngə
 좋다|yaxşı olmaq|날씨가 좋다=hava yaxşıdır;기분이 좋다=əhvalı yaxşı olmaq

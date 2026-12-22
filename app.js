@@ -2482,6 +2482,7 @@ async function offerRestore(){try{if(DBK.has()||S.wiped||S.noRest)return;const a
  if(confirm(L2('Bu telefonda köhnə bir qeydin var. Ehtiyat siyahısını açaq?','이 휴대폰에 이전 기록이 있어요. 백업 목록을 열까요?')))BK.open()}catch(e){}}
 // ---------- güncelleme notları ----------
 const NOTES=[
+['4.14','2026-12-22',{tr:['Günün sualı: variantlardakı ipucu verən mötərizələr silindi'],ko:['오늘의 퀴즈: 정답이 티 나던 보기의 괄호를 모두 지웠어요']},132],
  ['4.13','2026-12-12',{tr:['Dam pişiyi: oyun bitəndə nəticə kartı da dik ekranda açılır; “Yenidən” deyəndə oyun yenə üfüqi'],ko:['지붕 고양이: 게임이 끝나면 결과 카드도 세로로 나와요. 「다시 하기」를 누르면 다시 가로로 게임']},131],
  ['4.12','2026-12-12',{tr:['Dam pişiyi: paylaşma kartı artıq dik ekranda açılır (telefonu çevirmək kifayətdir)'],ko:['지붕 고양이: 공유 화면은 세로로 나와요 (휴대폰을 다시 세워서 보면 돼요)']},130],
  ['4.11','2026-12-12',{tr:['Dam pişiyi: paylaşma ekranı yeni dizayn (gecə mavisi kart, böyük “Paylaş” düyməsi)'],ko:['지붕 고양이: 공유 화면 새 디자인 (밤하늘 카드, 큰 공유 버튼)']},129],
