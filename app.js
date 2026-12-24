@@ -579,7 +579,7 @@ function renderTab(t){const ko=S.lang==='ko';
  if(t==='gram'){$('tabGram').innerHTML=grTab();$('tabGram').querySelectorAll('[data-gr]').forEach(b=>b.onclick=()=>grOpen(b.dataset.gr));$('tabGram').querySelectorAll('.grgrp>.grsec').forEach(b=>b.onclick=()=>{const d=b.parentNode,o=!d.classList.contains('open');d.classList.toggle('open',o);b.setAttribute('aria-expanded',o);GR_OPEN[d.dataset.grg]=o})}
  if(t==='more'){const it=(id,i,b,s,tag)=>`<button class="mitem" type="button" data-mo="${id}"><span class="mi">${i}</span><span><b>${b}</b><small>${s}</small></span>${tag?`<span class="tag">${tag}</span>`:''}</button>`;
   $('tabMore').innerHTML=`<h2 class="hph">${L2('Daha çox','더보기')}</h2><p class="msec">${L2('Oyunlar','게임')}</p><div class="mlist">
-   ${it('hman','🎈',L2("Deongini xilas et",'덩이맨'),L2('Hər gün bir söz','매일 단어 하나'))}
+   ${it('hman','🎈',L2("Deongini xilas et",'풍선 탄 덩이'),L2('Hər gün bir söz','매일 단어 하나'))}
    ${it('daily','📜',L2('Günün sualı','오늘의 퀴즈'),L2('Hər gün yeni bir sual','매일 새 문제'))}
    ${it('cat','🐱',L2('Dam pişiyi Darçın','지붕 고양이 다르친'),L2('Günün mini oyunu · hər gün 1 pulsuz tur','오늘의 미니게임 · 하루 1판 무료'),crFree()?'🆓':'🎬')}</div>
    <p class="msec">${L2('Xüsusi bölmələr','특별 코너')}</p><div class="mlist">
@@ -2230,7 +2230,7 @@ $('bSetOk').onclick=()=>{$('mSet').hidden=true;if(nameIntro)setTimeout(()=>cheer
 $('bReset').onclick=()=>{
  if(!confirm(L2('Bütün irəliləyişin (səviyyə, sözlər, qida) sıfırlanacaq. Əminsən?','레벨, 단어, 양분 기록이 모두 초기화돼요. 정말 초기화할까요?')))return;DBK.put(true);
  Object.assign(S,{xp:0,level:1,pet:'',route:'',branch:'',mem:{},retry:[],best:0,
-  // günün sorusu, 덩이맨, seri, günlük hedef, çalışma günleri/süresi ve tekrar takvimi de sıfırlanır (hedef ayarı korunur)
+  // günün sorusu, 풍선 탄 덩이, seri, günlük hedef, çalışma günleri/süresi ve tekrar takvimi de sıfırlanır (hedef ayarı korunur)
   gq:null,gqn:0,gqp:0,hm:null,hmw:0,days:[],dd:{d:dayNo(),n:0},act:[],tsec:0,since:dayNo(),rq:{},wiped:1});goalJust=false;
  save();$('mSet').hidden=true;renderHome();try{CATS.mount($('scene'),2,$('mascot'))}catch(e){}};
 
@@ -2482,6 +2482,7 @@ async function offerRestore(){try{if(DBK.has()||S.wiped||S.noRest)return;const a
  if(confirm(L2('Bu telefonda köhnə bir qeydin var. Ehtiyat siyahısını açaq?','이 휴대폰에 이전 기록이 있어요. 백업 목록을 열까요?')))BK.open()}catch(e){}}
 // ---------- güncelleme notları ----------
 const NOTES=[
+['4.15','2026-12-25',{tr:['Deongini xilas et oyununun koreyaca adı dəyişdi: 풍선 탄 덩이'],ko:['덩이맨의 새 이름: 풍선 탄 덩이']},133],
 ['4.14','2026-12-22',{tr:['Günün sualı: variantlardakı ipucu verən mötərizələr silindi'],ko:['오늘의 퀴즈: 정답이 티 나던 보기의 괄호를 모두 지웠어요']},132],
  ['4.13','2026-12-12',{tr:['Dam pişiyi: oyun bitəndə nəticə kartı da dik ekranda açılır; “Yenidən” deyəndə oyun yenə üfüqi'],ko:['지붕 고양이: 게임이 끝나면 결과 카드도 세로로 나와요. 「다시 하기」를 누르면 다시 가로로 게임']},131],
  ['4.12','2026-12-12',{tr:['Dam pişiyi: paylaşma kartı artıq dik ekranda açılır (telefonu çevirmək kifayətdir)'],ko:['지붕 고양이: 공유 화면은 세로로 나와요 (휴대폰을 다시 세워서 보면 돼요)']},130],
@@ -2490,7 +2491,7 @@ const NOTES=[
  ['4.9','2026-12-12',{tr:['Hangıl · Quruluş: izah etiketlərindəki oxlar artıq qutunun içində'],ko:['한글 · 구조: 설명 칸의 화살표가 칸 밖으로 튀어나오던 문제 수정']},126],
  ['4.8','2026-12-11',{tr:['Dam pişiyi: telefon dik olanda nəticə kartı ekrana sığır (sürüşdürmə zolağı yoxdur, Paylaş və Çıx düymələri görünür)'],ko:['지붕 고양이: 휴대폰을 세워서 할 때 결과 카드가 화면에 딱 맞게 (스크롤 없이 공유·나가기 버튼까지 보여요)']},125],
  ['4.7','2026-12-11',{tr:["Dam pişiyi (Android): ekranın üstündəki qara bildiriş artıq çıxmır","Telefon dik olanda da oyun ekranı yana çevrilmiş açılır (avtomatik fırlanma bağlı olsa belə)","Qısa toxunuşda da tam tullanma; sürət artanda da damlar arasından keçmək olur; dam kənarına enmə daha rahat","Tullanma səsi daha ucadır, düşəndə yeni səs","Yeniliklərdə versiya nömrəsi (v124 kimi)"],ko:['지붕 고양이(안드로이드): 화면 위 검은 안내창이 더 이상 안 떠요','휴대폰을 세워 둬도 게임 화면이 가로로 돌아가서 바로 할 수 있어요 (자동 회전이 꺼져 있어도)','살짝 눌러도 항상 끝까지 점프, 빨라져도 지붕 사이를 건널 수 있게 지붕 넓이 조정, 지붕 끝 착지를 넉넉하게','점프 소리를 더 크게, 떨어질 때 "휘이잉 쿵" 소리 추가','업데이트 노트에 버전 번호(v124 같은) 표시']},124],
- ['4.6','2026-12-11',{tr:["Deongini xilas et (şarlar): Hangıl hərf düymələri daha böyük"],ko:['덩이맨: 한글 자모 자판을 더 크게']},119],
+ ['4.6','2026-12-11',{tr:["Deongini xilas et (şarlar): Hangıl hərf düymələri daha böyük"],ko:['풍선 탄 덩이: 한글 자모 자판을 더 크게']},119],
  ['4.5','2026-12-11',{tr:["Test variantları daha öyrədici: düzgün cavabla eyni növdə (isim, feil, ifadə), oxşar formada və uzunluqda; -maq/-mək feilləri düzgün tanınır"],ko:['퀴즈 보기가 엉뚱하지 않게: 정답과 같은 종류(명사·동사·표현), 비슷한 모양과 길이의 보기가 나와요 (-maq/-mək 동사도 정확히 구분)']},118],
  ['4.4','2026-12-11',{tr:["Qrammatika bölməsi səviyyələrə bölündü (A1, A2, B1, B2, C1–C2); toxunub açıb-bağlaya bilərsən","Kartların arxa üzündə də dörd hecalı ifadə və atalar sözü şəkilləri","Qrammatika ekranının boş görünməsi düzəldildi"],ko:['문법 탭을 A1, A2, B1, B2, C1–C2 단계별로 나누고, 눌러서 접고 펼 수 있어요','플래시카드 뒷면에도 사자성어·속담 그림','문법 화면이 하얗게 비어 보이던 문제 수정']},116],
  ['4.3','2026-12-11',{tr:["Say sözlərinə (say) etiketi","Qarışıq düşmüş omonim mənaları düzəldildi (이, 팔, 눈, 열, 분, 배, 차, 쓰다, 상품, 가지)"],ko:['숫자 단어에 (숫자) 표시','뜻이 서로 바뀌어 있던 동음이의어 고침 (이, 팔, 눈, 열, 분, 배, 차, 쓰다, 상품, 가지)']},111],
@@ -2696,7 +2697,7 @@ function cheer(tap,line){
  else if(tap&&S.name&&Math.random()<.35)[ko,tr,act]=NM_TAP[Math.floor(Math.random()*NM_TAP.length)];
  if(line)[ko,tr,act]=line;
  let inv=false,invH=false;if(!tap&&!line&&dqInviteOn()){inv=true;[ko,tr,act]=['오늘의 퀴즈 풀고 공부 시작해 봐~','Günün sualını həll et, sonra dərsə başlayaq!','excited']}
- else if(!tap&&!line&&hmInviteOn()){inv=invH=true;[ko,tr,act]=['풍선이 날 기다려! 오늘의 덩이맨 할래?','Şarlar məni gözləyir! Bugünkü Deongi oyununu oynayaq?','excited']}
+ else if(!tap&&!line&&hmInviteOn()){inv=invH=true;[ko,tr,act]=['풍선이 날 기다려! 오늘의 풍선 탄 덩이 할래?','Şarlar məni gözləyir! Bugünkü Deongi oyununu oynayaq?','excited']}
  ko=ko.split('{N}').join(PN());tr=tr.split('{N}').join(PN());
  b.innerHTML=`<b>${esc(ko)}</b>`+(S.lang==='ko'?'':`<small>${esc(tr)}</small>`)+(inv?`<span class="dqgo">${invH?'🎈':'📜'} ${L2('Toxun, başla','눌러서 시작')} ›</span>`:'');b.classList.toggle('dq',inv);b.classList.toggle('hm',invH);
  b.style.bottom=cheerY()+'px';requestAnimationFrame(()=>{b.style.bottom=cheerY()+'px'});
@@ -2861,15 +2862,15 @@ const NOTICES=[
 <li><b>🪪 Deongi kartım</b> — Parametrlərdən və ya hədəf halqasından: öyrəndiyin sözlər, çalışdığın günlər və vaxt bir kartda. Kartda <b>QR kod</b> var; paylaşanda keçid də kopyalanır, Instagram hekayəsində <b>Keçid stikerinə</b> yapışdıra bilərsən.</li>
 <li><b>💬 Fikir bildir</b> — Parametrlərdən Instagram və ya e-poçtla bizə yaz. Testdə bir sözdə xəta görsən, <b>⚑ Bu sözdə xəta var?</b> ilə bildir.</li>
 </ul><p>Günün sualı və Deongini xilas et <b>bonus oyunlardır</b>: qida vermir, hədəfə sayılmır. Sadəcə əylən! 😊</p>`},
-  ko:{t:'새 기능: 오늘의 퀴즈, 덩이맨 그리고 더 많은 것 🎉',b:`<p>오늘 덩이에 새 기능이 많이 생겼어요:</p><ul>
+  ko:{t:'새 기능: 오늘의 퀴즈, 풍선 탄 덩이 그리고 더 많은 것 🎉',b:`<p>오늘 덩이에 새 기능이 많이 생겼어요:</p><ul>
 <li><b>📜 오늘의 퀴즈</b> — 덩이 <b>오른쪽 두루마리</b>를 눌러요. 매일 모두에게 같은 1문제: 한국과 아제르바이잔의 역사, 예술, 문화, 인물, 사회·정치에 관한 재미있는 상식. 푼 뒤에도 두루마리를 펼쳐 해설을 다시 볼 수 있어요.</li>
-<li><b>🎈 덩이맨</b> — 덩이 <b>왼쪽 풍선</b>을 눌러요. 오늘의 단어를 자모로 맞혀요. 틀릴 때마다 풍선이 터지고 덩이가 내려가요! 마지막 풍선에서 아제르바이잔어 힌트가 나와요.</li>
+<li><b>🎈 풍선 탄 덩이</b> — 덩이 <b>왼쪽 풍선</b>을 눌러요. 오늘의 단어를 자모로 맞혀요. 틀릴 때마다 풍선이 터지고 덩이가 내려가요! 마지막 풍선에서 아제르바이잔어 힌트가 나와요.</li>
 <li><b>🎯 오늘의 목표</b> — 오른쪽 위 동그라미가 오늘 퀴즈를 몇 문제 풀었는지 보여 줘요. 목표는 하루 20문제예요.</li>
 <li><b>↺ 똑똑한 복습</b> — 틀린 단어는 <b>복습</b> 목록으로 가고, 내일과 3일 뒤에 다시 나와요. 3번 맞히면 목록에서 빠져요. 때가 된 단어 1~2개는 일반 퀴즈에도 섞여요.</li>
 <li><b>⚔️ 도전장</b> — 퀴즈를 <b>10/10</b>으로 끝내면 같은 10문제를 링크로 친구에게 보내 승부해요.</li>
 <li><b>🪪 내 덩이 카드</b> — 설정이나 목표 고리에서: 익힌 단어, 공부한 날, 공부 시간을 한 장에. 카드에 <b>QR 코드</b>가 있고, 공유하면 링크도 복사돼서 인스타 스토리 <b>링크 스티커</b>에 붙일 수 있어요.</li>
 <li><b>💬 의견 보내기</b> — 설정에서 인스타그램이나 이메일로 보내요. 퀴즈에서 단어 오류를 보면 <b>⚑ 이 단어에 오류가 있나요?</b>로 알려 주세요.</li>
-</ul><p>오늘의 퀴즈와 덩이맨은 <b>보너스 게임</b>이라 양분과 목표에는 들어가지 않아요. 즐겁게만 해요! 😊</p>`}}
+</ul><p>오늘의 퀴즈와 풍선 탄 덩이는 <b>보너스 게임</b>이라 양분과 목표에는 들어가지 않아요. 즐겁게만 해요! 😊</p>`}}
 ];
 function ntcSeen(){return S.ntcSeen||(S.ntcSeen=[])}
 function renderNotices(){try{const ko=S.lang==='ko',seen=ntcSeen(),list=NOTICES.filter(n=>!n.only||n.only());
@@ -3181,7 +3182,7 @@ $('mScroll').addEventListener('click',e=>{if(e.target.id==='mScroll'||e.target.c
  const b=e.target.closest('[data-j]');if(b){dqAnswer(+b.dataset.j);return}
  const sp=e.target.closest('[data-say]');if(sp){speak(sp.dataset.say,true);return}
  if(e.target.closest('.dqok'))closeScroll()});
-// ---------- 덩이맨 (Deongi'yi Kurtar): harf (자모) tahmin et; her yanlışta bir balon patlar, son balonda Türkçe ipucu ----------
+// ---------- 풍선 탄 덩이 (Deongi'yi Kurtar): harf (자모) tahmin et; her yanlışta bir balon patlar, son balonda Türkçe ipucu ----------
 const HM_VS={'ㅘ':'ㅗㅏ','ㅙ':'ㅗㅐ','ㅚ':'ㅗㅣ','ㅝ':'ㅜㅓ','ㅞ':'ㅜㅔ','ㅟ':'ㅜㅣ','ㅢ':'ㅡㅣ'};
 const HM_KEYS=[['ㅂ','ㅈ','ㄷ','ㄱ','ㅅ','ㅛ','ㅕ','ㅑ','ㅐ','ㅔ'],['ㅁ','ㄴ','ㅇ','ㄹ','ㅎ','ㅗ','ㅓ','ㅏ','ㅣ'],['ㅋ','ㅌ','ㅊ','ㅍ','ㅠ','ㅜ','ㅡ'],['ㄲ','ㄸ','ㅃ','ㅆ','ㅉ','ㅒ','ㅖ']];
 const HM_MAX=6,HM_COL=['#e8554e','#f0a030','#ffd54a','#5cb85c','#4aa3df','#9b6bd6'];
@@ -3237,7 +3238,7 @@ function hmSceneUpdate(popIdx){const left=HM_MAX-HM.bad.length;
  $('hmRope').style.display=left>0||HM.win?'':'none';
  $('hmDeo').classList.toggle('happy',HM.done&&HM.win)}
 function hmUI(){const left=HM_MAX-HM.bad.length,showHint=!HM.done&&left<=1;
- $('hmTitle').textContent=L2("Deongini xilas et",'덩이맨');$('hmWins').textContent='';
+ $('hmTitle').textContent=L2("Deongini xilas et",'풍선 탄 덩이');$('hmWins').textContent='';
  const sylTxt=[...HM.ko],bx=HM.syl.map((p,i)=>{const all=[p.c,...p.v,...p.j];
   if(all.every(x=>HM.got.has(x)))return `<span class="hmbox full" lang="ko">${esc(sylTxt[i])}</span>`;
   if(HM.done&&HM.show&&!hmOffer())return `<span class="hmbox rev" lang="ko">${esc(sylTxt[i])}</span>`;
@@ -3270,7 +3271,7 @@ let hmAC=null;function hmSplashSfx(){if(S.sfx===false)return;try{const c=hmAC||(
  const g=c.createGain();g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.55,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.85);src.connect(f);f.connect(g);g.connect(c.destination);src.start(t);
  [0,.12,.22,.36].forEach((dt,i)=>{const o=c.createOscillator(),og=c.createGain(),s0=t+.18+dt,f0=700-i*90;o.type='sine';o.frequency.setValueAtTime(f0,s0);o.frequency.exponentialRampToValueAtTime(f0*1.9,s0+.08);
   og.gain.setValueAtTime(.0001,s0);og.gain.exponentialRampToValueAtTime(.16,s0+.01);og.gain.exponentialRampToValueAtTime(.0001,s0+.11);o.connect(og);og.connect(c.destination);o.start(s0);o.stop(s0+.13)})}catch(e){}}
-// 덩이맨 müziği: Hicaz makamında saz + darbuka (9/8 aksak), yanlış sayısı arttıkça hızlanır. Sonuç penceresinde susar.
+// 풍선 탄 덩이 müziği: Hicaz makamında saz + darbuka (9/8 aksak), yanlış sayısı arttıkça hızlanır. Sonuç penceresinde susar.
 const HMM=(()=>{let c=null,master=null,timer=0,next=0,step=0,on=false;
  const HZ=[0,1,4,5,7,8,10,12,13,16],root=146.83;// D3 tabanlı Hicaz (D Eb F# G A Bb C D Eb F#)
  const MEL=[7,null,8,7,5,null,4,5,4, 2,null,4,5,7,null,5,4,2, 0,2,1,null,0,null,2,4,5, 7,8,9,8,7,5,4,2,1];
@@ -3347,13 +3348,13 @@ function hmWhoosh(){if(S.sfx===false)return;try{const c=hmAC||(hmAC=new (window.
 function hmAt(el){try{const a=document.querySelector('.app').getBoundingClientRect(),r=el.getBoundingClientRect();return [r.left-a.left+r.width/2,r.top-a.top+r.height/2]}catch(e){return [innerWidth/2,innerHeight/2]}}
 // giriş animasyonu her zaman ekranın ortasından (düğmenin yeri fark etmez)
 function crEnter(){if(CR.on&&!$('catrun').hidden)return;const a=document.querySelector('.app');hmPortal(a?a.clientWidth/2:innerWidth/2,a?a.clientHeight/2:innerHeight/2,'지붕 고양이',crOpen,'cat')}
-function hmEnter(){const a=document.querySelector('.app');hmPortal(a?a.clientWidth/2:innerWidth/2,a?a.clientHeight/2:innerHeight/2,'덩이맨 🎈',hmOpen)}
+function hmEnter(){const a=document.querySelector('.app');hmPortal(a?a.clientWidth/2:innerWidth/2,a?a.clientHeight/2:innerHeight/2,'풍선 탄 덩이 🎈',hmOpen)}
 function hmClose(){const a=document.querySelector('.app');hmPortal(a?a.clientWidth/2:innerWidth/2,a?a.clientHeight/2:innerHeight/2,'덩이 🏠',hmCloseNow)}
 $('hmQuit').onclick=hmClose;
 // lobide Deongi'nin solunda balon düğmesi
 function renderHmBtn(){const b=$('bHman');if(!b)return;const on=!!(window.NOUNS&&window.NOUNS.length);b.hidden=!on;if(!on)return;
  b.innerHTML=`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 22Q18 34 24 40M24 20v20M34 22Q30 34 24 40" stroke="#5b6b85" stroke-width="1.4" fill="none"/><ellipse cx="14" cy="14" rx="8" ry="10" fill="#e8554e" stroke="#1f2d4a" stroke-width="1.4"/><ellipse cx="34" cy="14" rx="8" ry="10" fill="#4aa3df" stroke="#1f2d4a" stroke-width="1.4"/><ellipse cx="24" cy="11" rx="8.5" ry="10.5" fill="#ffd54a" stroke="#1f2d4a" stroke-width="1.4"/><ellipse cx="21" cy="7" rx="2.2" ry="3.2" fill="#fff" opacity=".6"/><rect x="17" y="38" width="14" height="8" rx="3" fill="#fffaf0" stroke="#1f4f8f" stroke-width="1.5"/><text x="24" y="44.5" text-anchor="middle" font-size="6.5" font-weight="900" fill="#1f4f8f" font-family="Noto Sans KR,sans-serif">ㄱㅏ</text></svg>`+(hmDone()?`<span class="ck ${S.hm.win?'':'no'}">${S.hm.win?'✓':'✗'}</span>`:'<span class="ck new">?</span>');
- b.setAttribute('aria-label',L2("Deongini xilas et",'덩이맨'));
+ b.setAttribute('aria-label',L2("Deongini xilas et",'풍선 탄 덩이'));
  requestAnimationFrame(()=>{try{const m=$('mascot'),hab=m.parentElement,hr=hab.getBoundingClientRect(),mr=m.getBoundingClientRect();if(!mr.width||!hr.width)return;
   b.style.left=Math.max(6,mr.left-hr.left+mr.width/2-52-50)+'px';b.style.bottom=Math.max(64,cheerY()-78)+'px'}catch(e){}})}
 window.addEventListener('resize',()=>{if(!$('home').hidden)renderHmBtn()});
