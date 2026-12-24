@@ -2482,6 +2482,7 @@ async function offerRestore(){try{if(DBK.has()||S.wiped||S.noRest)return;const a
  if(confirm(L2('Bu telefonda köhnə bir qeydin var. Ehtiyat siyahısını açaq?','이 휴대폰에 이전 기록이 있어요. 백업 목록을 열까요?')))BK.open()}catch(e){}}
 // ---------- güncelleme notları ----------
 const NOTES=[
+['4.16','2026-12-25',{tr:['Şar oyununda qalib pəncərəsinin tünd fonu artıq bütün ekranı örtür'],ko:['풍선 게임: 이겼을 때 나오는 창의 어두운 배경이 화면 끝까지 덮여요']},134],
 ['4.15','2026-12-25',{tr:['Deongini xilas et oyununun koreyaca adı dəyişdi: 풍선 탄 덩이'],ko:['덩이맨의 새 이름: 풍선 탄 덩이']},133],
 ['4.14','2026-12-22',{tr:['Günün sualı: variantlardakı ipucu verən mötərizələr silindi'],ko:['오늘의 퀴즈: 정답이 티 나던 보기의 괄호를 모두 지웠어요']},132],
  ['4.13','2026-12-12',{tr:['Dam pişiyi: oyun bitəndə nəticə kartı da dik ekranda açılır; “Yenidən” deyəndə oyun yenə üfüqi'],ko:['지붕 고양이: 게임이 끝나면 결과 카드도 세로로 나와요. 「다시 하기」를 누르면 다시 가로로 게임']},131],
